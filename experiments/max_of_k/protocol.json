@@ -1,0 +1,60 @@
+{
+  "protocol_id": "phase2-max-of-k-v2",
+  "architecture": {
+    "attention_heads": 1,
+    "attention_layers": 1,
+    "embedding_width": 12,
+    "mlp": false,
+    "normalization": false,
+    "positions": "zero",
+    "query_key_width": 4,
+    "readout": "last residual plus single softmax attention, linear readout",
+    "vocab": 8
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.015,
+    "weight_decay": 0.002,
+    "batch_size": 128,
+    "steps": 700,
+    "length": 3,
+    "split_seed": 1024,
+    "training_count": 384,
+    "calibration_count": 64,
+    "holdout_count": 64,
+    "model_seeds": [17, 29, 43]
+  },
+  "model_semantics": {
+    "score_ticks": "round(score/ln(2)) and clip to [-20, 20]",
+    "scale": 65536,
+    "score_normalizer": "exact sum of positive dyadic softmax weights",
+    "tie": "smallest token index",
+    "proxy_svd_input": "exported value-to-logit table",
+    "proxy_factor_rounding": "round both SVD factors after applying sqrt(singular_value * scale)",
+    "gate_rank": 4,
+    "diagnostic_ranks": [3, 4, 5],
+    "epsilon": "exact max absolute residual over allowed token rows and all output classes",
+    "margin_rule": "integer lower-bound claim (2*epsilon_units+1)/scale, verified over whole group"
+  },
+  "domain": {
+    "lengths": [3, 4, 5],
+    "enumerate": "all length-K token tuples in lexicographic order",
+    "B_groups": "maximum token, last token, count of smaller tokens before last",
+    "C_groups": "maximum token, last token, position of first maximum",
+    "coverage": "count of inputs in accepted disjoint groups, before fallback",
+    "small_margin_threshold": "target gap between zero (exclusive) and one (inclusive) in exact logit units"
+  },
+  "benchmark": {
+    "device": "local Windows CPU",
+    "threads": 1,
+    "enumeration_batch": 1024,
+    "warmups": 2,
+    "repetitions": 21,
+    "order": "rotate A/B/C by repetition",
+    "primary_statistic": "median of paired same-process per-method wall time samples",
+    "scope": "from already loaded raw common model bytes to result; B/C include proof serialization and independent checking; include all fallback",
+    "memory": "one fresh process per method, seed and length; Windows process peak working set plus traced active Python/NumPy allocation",
+    "threshold_savings": 0.20,
+    "threshold_seeds": 2
+  }
+}

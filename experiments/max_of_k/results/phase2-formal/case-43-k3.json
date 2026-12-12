@@ -1,0 +1,476 @@
+{
+  "input_count": 512,
+  "length": 3,
+  "methods": {
+    "A": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 0,
+      "certificate_fraction": 0.0,
+      "certificate_inputs": 0,
+      "correct": 512,
+      "direct_inputs": 512,
+      "exact_bound_units": 1737048642537127936,
+      "fallback_inputs": 0,
+      "false_accepts": 0,
+      "integer_dtype": "int64",
+      "medians_ms": {
+        "exhaustive": 0.1654,
+        "prepare": 0.1187,
+        "total_ms": 0.2934
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189353984,
+        "peak_traced_allocated_bytes": 38931,
+        "validated_inputs": 512,
+        "windows_peak_working_set_bytes": 190877696,
+        "working_set_before_bytes": 189353984
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "1986b5ce64241e0351e99a8a0bf59c99020b65f74ee58df6a447f01aa70b06e3",
+      "proof_bytes": 0,
+      "timings": [
+        {
+          "exhaustive": 0.2061,
+          "prepare": 0.1381,
+          "total_ms": 0.3472
+        },
+        {
+          "exhaustive": 0.2941,
+          "prepare": 0.1775,
+          "total_ms": 0.4769
+        },
+        {
+          "exhaustive": 0.1655,
+          "prepare": 0.125,
+          "total_ms": 0.2944
+        },
+        {
+          "exhaustive": 0.1156,
+          "prepare": 0.1195,
+          "total_ms": 0.2382
+        },
+        {
+          "exhaustive": 0.2363,
+          "prepare": 0.1366,
+          "total_ms": 0.3764
+        },
+        {
+          "exhaustive": 0.1578,
+          "prepare": 0.1349,
+          "total_ms": 0.2956
+        },
+        {
+          "exhaustive": 0.1285,
+          "prepare": 0.1083,
+          "total_ms": 0.2396
+        },
+        {
+          "exhaustive": 0.2302,
+          "prepare": 0.1187,
+          "total_ms": 0.3525
+        },
+        {
+          "exhaustive": 0.1425,
+          "prepare": 0.1114,
+          "total_ms": 0.257
+        },
+        {
+          "exhaustive": 0.0871,
+          "prepare": 0.0989,
+          "total_ms": 0.1887
+        },
+        {
+          "exhaustive": 0.3366,
+          "prepare": 0.1926,
+          "total_ms": 0.5367
+        },
+        {
+          "exhaustive": 0.1654,
+          "prepare": 0.1086,
+          "total_ms": 0.277
+        },
+        {
+          "exhaustive": 0.0857,
+          "prepare": 0.1011,
+          "total_ms": 0.1894
+        },
+        {
+          "exhaustive": 0.2165,
+          "prepare": 0.1866,
+          "total_ms": 0.4066
+        },
+        {
+          "exhaustive": 0.1773,
+          "prepare": 0.1128,
+          "total_ms": 0.2934
+        },
+        {
+          "exhaustive": 0.1254,
+          "prepare": 0.1134,
+          "total_ms": 0.2418
+        },
+        {
+          "exhaustive": 0.2216,
+          "prepare": 0.1225,
+          "total_ms": 0.3476
+        },
+        {
+          "exhaustive": 0.0995,
+          "prepare": 0.1032,
+          "total_ms": 0.2053
+        },
+        {
+          "exhaustive": 0.0821,
+          "prepare": 0.1005,
+          "total_ms": 0.1851
+        },
+        {
+          "exhaustive": 0.2355,
+          "prepare": 0.1205,
+          "total_ms": 0.3595
+        },
+        {
+          "exhaustive": 0.1064,
+          "prepare": 0.105,
+          "total_ms": 0.2142
+        }
+      ],
+      "unknown_inputs": 0
+    },
+    "B": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 41,
+      "certificate_fraction": 1.0,
+      "certificate_inputs": 512,
+      "correct": 512,
+      "direct_inputs": 0,
+      "exact_bound_units": null,
+      "fallback_inputs": 0,
+      "false_accepts": 0,
+      "integer_dtype": null,
+      "medians_ms": {
+        "check": 0.3921,
+        "fallback": 0.0144,
+        "generate": 0.5964,
+        "total_ms": 1.0204
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189222912,
+        "peak_traced_allocated_bytes": 139272,
+        "validated_inputs": 512,
+        "windows_peak_working_set_bytes": 189255680,
+        "working_set_before_bytes": 189222912
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "1986b5ce64241e0351e99a8a0bf59c99020b65f74ee58df6a447f01aa70b06e3",
+      "proof_bytes": 13894,
+      "proof_sha256": "b06aaabc2f9ebe73d3d8e8e5a0c7e1bf38b6cecefc3531d4db8ea876a29eec6e",
+      "rejected_mutations": {
+        "duplicate_group": "duplicate group: [0, 0, 0]",
+        "missing_competitor": "group [0, 0, 0] must list all other classes in ascending order",
+        "wrong_model_bytes": "model_sha256 does not match the model bytes"
+      },
+      "timings": [
+        {
+          "check": 0.4042,
+          "fallback": 0.0142,
+          "generate": 0.6398,
+          "total_ms": 1.0606
+        },
+        {
+          "check": 0.5151,
+          "fallback": 0.0231,
+          "generate": 0.862,
+          "total_ms": 1.404
+        },
+        {
+          "check": 0.3901,
+          "fallback": 0.0153,
+          "generate": 0.8643,
+          "total_ms": 1.2725
+        },
+        {
+          "check": 0.3797,
+          "fallback": 0.013,
+          "generate": 0.5955,
+          "total_ms": 0.9906
+        },
+        {
+          "check": 0.3766,
+          "fallback": 0.0126,
+          "generate": 0.5914,
+          "total_ms": 0.9832
+        },
+        {
+          "check": 0.4137,
+          "fallback": 0.0186,
+          "generate": 0.6325,
+          "total_ms": 1.0684
+        },
+        {
+          "check": 0.385,
+          "fallback": 0.0135,
+          "generate": 0.5981,
+          "total_ms": 0.999
+        },
+        {
+          "check": 0.4761,
+          "fallback": 0.031,
+          "generate": 0.5759,
+          "total_ms": 1.088
+        },
+        {
+          "check": 0.3939,
+          "fallback": 0.0145,
+          "generate": 0.6095,
+          "total_ms": 1.0204
+        },
+        {
+          "check": 0.3815,
+          "fallback": 0.0131,
+          "generate": 0.5859,
+          "total_ms": 0.9829
+        },
+        {
+          "check": 0.3805,
+          "fallback": 0.0131,
+          "generate": 0.5827,
+          "total_ms": 0.9786
+        },
+        {
+          "check": 0.3921,
+          "fallback": 0.0136,
+          "generate": 0.5954,
+          "total_ms": 1.0034
+        },
+        {
+          "check": 0.3836,
+          "fallback": 0.0135,
+          "generate": 0.5801,
+          "total_ms": 0.9798
+        },
+        {
+          "check": 0.533,
+          "fallback": 0.0213,
+          "generate": 0.5842,
+          "total_ms": 1.1429
+        },
+        {
+          "check": 0.42,
+          "fallback": 0.0198,
+          "generate": 0.6191,
+          "total_ms": 1.063
+        },
+        {
+          "check": 0.3883,
+          "fallback": 0.0142,
+          "generate": 0.6082,
+          "total_ms": 1.0131
+        },
+        {
+          "check": 0.624,
+          "fallback": 0.0193,
+          "generate": 0.733,
+          "total_ms": 1.3801
+        },
+        {
+          "check": 0.3821,
+          "fallback": 0.0132,
+          "generate": 0.5941,
+          "total_ms": 0.9918
+        },
+        {
+          "check": 0.4056,
+          "fallback": 0.0176,
+          "generate": 0.7946,
+          "total_ms": 1.2214
+        },
+        {
+          "check": 0.5608,
+          "fallback": 0.039,
+          "generate": 0.5921,
+          "total_ms": 1.1977
+        },
+        {
+          "check": 0.388,
+          "fallback": 0.0144,
+          "generate": 0.5964,
+          "total_ms": 1.0013
+        }
+      ],
+      "unknown_inputs": 0
+    },
+    "C": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 74,
+      "certificate_fraction": 1.0,
+      "certificate_inputs": 512,
+      "correct": 512,
+      "direct_inputs": 0,
+      "exact_bound_units": null,
+      "fallback_inputs": 0,
+      "false_accepts": 0,
+      "integer_dtype": null,
+      "medians_ms": {
+        "check": 0.9206,
+        "fallback": 0.0452,
+        "generate": 1.371,
+        "total_ms": 2.4029
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189140992,
+        "peak_traced_allocated_bytes": 161629,
+        "validated_inputs": 512,
+        "windows_peak_working_set_bytes": 189616128,
+        "working_set_before_bytes": 189140992
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "1986b5ce64241e0351e99a8a0bf59c99020b65f74ee58df6a447f01aa70b06e3",
+      "proof_bytes": 19232,
+      "proof_sha256": "20985eb33af4c08e7266f1fad050fe3c26a05fdda13f1f399306bdddc2fe490d",
+      "rejected_mutations": {
+        "duplicate_group": "duplicate group: [0, 0, 0]",
+        "missing_competitor": "group [0, 0, 0] must list all other classes in ascending order",
+        "overstated_margin": "C group (0, 0, 0) overstates the proxy margin against class 1",
+        "understated_residual": "C group (0, 0, 0) understates the value residual",
+        "wrong_model_bytes": "model_sha256 does not match the model bytes"
+      },
+      "timings": [
+        {
+          "check": 0.9384,
+          "fallback": 0.0404,
+          "generate": 1.2334,
+          "total_ms": 2.2145
+        },
+        {
+          "check": 1.1934,
+          "fallback": 0.0549,
+          "generate": 1.6498,
+          "total_ms": 2.9034
+        },
+        {
+          "check": 0.8985,
+          "fallback": 0.0426,
+          "generate": 1.6772,
+          "total_ms": 2.6215
+        },
+        {
+          "check": 0.8587,
+          "fallback": 0.0391,
+          "generate": 1.2377,
+          "total_ms": 2.1381
+        },
+        {
+          "check": 1.3027,
+          "fallback": 0.0521,
+          "generate": 1.7027,
+          "total_ms": 3.0619
+        },
+        {
+          "check": 1.0465,
+          "fallback": 0.054,
+          "generate": 1.2986,
+          "total_ms": 2.4029
+        },
+        {
+          "check": 0.8886,
+          "fallback": 0.0409,
+          "generate": 1.3361,
+          "total_ms": 2.2687
+        },
+        {
+          "check": 1.2581,
+          "fallback": 0.0506,
+          "generate": 1.5353,
+          "total_ms": 2.8494
+        },
+        {
+          "check": 0.9177,
+          "fallback": 0.0474,
+          "generate": 1.371,
+          "total_ms": 2.3398
+        },
+        {
+          "check": 0.8942,
+          "fallback": 0.0404,
+          "generate": 1.2086,
+          "total_ms": 2.1457
+        },
+        {
+          "check": 1.5112,
+          "fallback": 0.1093,
+          "generate": 1.6049,
+          "total_ms": 3.24
+        },
+        {
+          "check": 0.8918,
+          "fallback": 0.0451,
+          "generate": 1.6745,
+          "total_ms": 2.616
+        },
+        {
+          "check": 0.8316,
+          "fallback": 0.0389,
+          "generate": 1.2093,
+          "total_ms": 2.0823
+        },
+        {
+          "check": 1.2151,
+          "fallback": 0.0558,
+          "generate": 1.6605,
+          "total_ms": 2.9377
+        },
+        {
+          "check": 0.9657,
+          "fallback": 0.0467,
+          "generate": 1.6144,
+          "total_ms": 2.6297
+        },
+        {
+          "check": 0.9206,
+          "fallback": 0.0452,
+          "generate": 1.2179,
+          "total_ms": 2.1868
+        },
+        {
+          "check": 1.0422,
+          "fallback": 0.0533,
+          "generate": 1.6036,
+          "total_ms": 2.7049
+        },
+        {
+          "check": 0.8494,
+          "fallback": 0.0419,
+          "generate": 1.2441,
+          "total_ms": 2.1382
+        },
+        {
+          "check": 0.9118,
+          "fallback": 0.0414,
+          "generate": 1.2295,
+          "total_ms": 2.1852
+        },
+        {
+          "check": 1.2264,
+          "fallback": 0.0537,
+          "generate": 1.8064,
+          "total_ms": 3.0923
+        },
+        {
+          "check": 0.8759,
+          "fallback": 0.0418,
+          "generate": 1.2877,
+          "total_ms": 2.2084
+        }
+      ],
+      "unknown_inputs": 0
+    }
+  },
+  "scalar_audit": {
+    "low_positive_gap": 0,
+    "prediction_error": 0,
+    "target_tie": 0,
+    "top_tie": 0
+  },
+  "seed": 43
+}

@@ -1,0 +1,12 @@
+{"from":"d-alman2023","to":"ab-castin2024","type":"compare","evidence":"项目对照。逐项 attention 近似算法与映射的 Lipschitz 常数控制不同环节，二者需统一范数和输入域才可组合。","locator":"https://arxiv.org/pdf/2302.13214v2 · Theorem 1.4；Castin 原文关于 Lipschitz 的定理与输入条件"}
+{"from":"ce-ataei2026","to":"d-alman2023","type":"compare","evidence":"项目对照。前者考虑注意力对输入扰动的精确极值/松弛误差，后者考虑一次 attention 计算的逐项近似复杂度。","locator":"https://arxiv.org/abs/2611.00585 · 摘要；https://arxiv.org/pdf/2302.13214v2 · §1.1"}
+{"from":"ce-wu2025","to":"d-deim2012","type":"hypothesis","evidence":"项目假设。可将近似离散群行为与状态误差传播结合，需分别在同一模型与输入域核验对称分解和在线误差。","locator":"https://arxiv.org/abs/2410.07476 · 摘要；https://doi.org/10.1137/110822724 · §1"}
+{"from":"ce-gross2024","to":"ab-nanda2023","type":"compare","evidence":"项目对照。紧凑性能证明有定量覆盖，Fourier 机制精析有训练与消融证据，前提、模型和认证对象不同。","locator":"https://arxiv.org/abs/2406.11779 · 摘要；Nanda 等 Reverse Engineering"}
+{"from":"ce-fable2026","to":"ab-yang2026","type":"limit","evidence":"项目分析。全长度的单一量化模型工件不给出任意权重模型的统一长度判据，复杂性障碍应保留其模型范围。","locator":"Fable 原文的量化模型与正确/错误域；Yang 原文有限长度界问题定义"}
+{"from":"ab-lindner2023","to":"ce-geiger2025","type":"method","evidence":"项目方法联系。编译所得已知算法及中间变量可做因果抽象验证的正对照，干预语义须先对齐。","locator":"Tracr 原文编译与中间值；Geiger 等 causal abstraction 交换性"}
+{"from":"ab-lindner2023","to":"fg-ibm-circuit","type":"compare","evidence":"项目对照。两个构造性方向为精确算法提供人工权重及架构假设，可用于训练网络的正对照。","locator":"各自的构造方法；https://research.ibm.com/publications/specifying-exact-circuit-algorithms-in-universal-transformers"}
+{"from":"fg-metapcr","to":"ce-somani2026","type":"compare","evidence":"项目分析。两个形式化流程均使用局部义务，形式证明组合和校准电路的 semantics bridge 分别由不同工具与条件检查。","locator":"MetaPCR 原文框架；Somani 原文 solver-checkable 模块及校准范围"}
+{"from":"fg-semanteq","to":"ce-wu2025","type":"compare","evidence":"项目分析。有限群规格有清楚的独立真值，自动形式化系统还面对自然语言意图与形式命题等价性。","locator":"SemantEq 原文评估协议；https://arxiv.org/abs/2410.07476 · 摘要和任务"}
+{"from":"fg-flashprove","to":"ce-somani2026","type":"compare","evidence":"项目对照。密码学证明执行了指定模型；求解器电路证明针对给定模型计算图的具体谓词。","locator":"各原文的证明陈述与模型编码"}
+{"from":"ce-ladner2026","to":"ab-zhang2026","type":"support","evidence":"项目分析。形式 faithfulness gap 和带解析余项的消融误差界都要求明确数学误差对象；样本残差不足以给全域忠实保证。","locator":"Ladner 原文 IRN reachability 的误差定义；Zhang §4.3"}
+{"from":"d-conangla2026","to":"ce-girard2007","type":"hypothesis","evidence":"项目假设。若将概率/分数误差加强到统一转移距离，或可选 approximate simulation 的关系阈值，期望 KL 单独不能代替状态仿真。","locator":"https://arxiv.org/html/2608.26052v1 · §2–5；Girard/Pappas 原文 approximation metric 定义"}

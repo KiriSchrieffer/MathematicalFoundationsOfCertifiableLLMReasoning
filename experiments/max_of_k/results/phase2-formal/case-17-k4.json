@@ -1,0 +1,458 @@
+{
+  "input_count": 4096,
+  "length": 4,
+  "methods": {
+    "A": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 0,
+      "certificate_fraction": 0.0,
+      "certificate_inputs": 0,
+      "correct": 4096,
+      "direct_inputs": 4096,
+      "exact_bound_units": 3672427200419725312,
+      "fallback_inputs": 0,
+      "false_accepts": 0,
+      "integer_dtype": "int64",
+      "medians_ms": {
+        "exhaustive": 0.4,
+        "prepare": 0.1145,
+        "total_ms": 0.5152
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189427712,
+        "peak_traced_allocated_bytes": 180391,
+        "validated_inputs": 4096,
+        "windows_peak_working_set_bytes": 191266816,
+        "working_set_before_bytes": 189427712
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "62625e14951f154de14bedf1c566ecd8d03137a46bcca69a74d2ed9f18d58047",
+      "proof_bytes": 0,
+      "timings": [
+        {
+          "exhaustive": 0.5484,
+          "prepare": 0.1517,
+          "total_ms": 0.7038
+        },
+        {
+          "exhaustive": 0.5461,
+          "prepare": 0.1424,
+          "total_ms": 0.6939
+        },
+        {
+          "exhaustive": 0.6174,
+          "prepare": 0.1495,
+          "total_ms": 0.774
+        },
+        {
+          "exhaustive": 0.4019,
+          "prepare": 0.1106,
+          "total_ms": 0.5152
+        },
+        {
+          "exhaustive": 0.5351,
+          "prepare": 0.1437,
+          "total_ms": 0.6819
+        },
+        {
+          "exhaustive": 0.3199,
+          "prepare": 0.1078,
+          "total_ms": 0.4304
+        },
+        {
+          "exhaustive": 0.3416,
+          "prepare": 0.1078,
+          "total_ms": 0.4521
+        },
+        {
+          "exhaustive": 0.3315,
+          "prepare": 0.1093,
+          "total_ms": 0.4439
+        },
+        {
+          "exhaustive": 0.5752,
+          "prepare": 0.1638,
+          "total_ms": 0.7437
+        },
+        {
+          "exhaustive": 0.6936,
+          "prepare": 0.1436,
+          "total_ms": 0.8412
+        },
+        {
+          "exhaustive": 0.3294,
+          "prepare": 0.1125,
+          "total_ms": 0.4454
+        },
+        {
+          "exhaustive": 0.3206,
+          "prepare": 0.1106,
+          "total_ms": 0.434
+        },
+        {
+          "exhaustive": 0.4655,
+          "prepare": 0.1171,
+          "total_ms": 0.5858
+        },
+        {
+          "exhaustive": 0.3251,
+          "prepare": 0.1145,
+          "total_ms": 0.4425
+        },
+        {
+          "exhaustive": 0.6168,
+          "prepare": 0.1641,
+          "total_ms": 0.786
+        },
+        {
+          "exhaustive": 0.4,
+          "prepare": 0.1168,
+          "total_ms": 0.52
+        },
+        {
+          "exhaustive": 0.5671,
+          "prepare": 0.209,
+          "total_ms": 0.7815
+        },
+        {
+          "exhaustive": 0.3288,
+          "prepare": 0.1101,
+          "total_ms": 0.4416
+        },
+        {
+          "exhaustive": 0.3463,
+          "prepare": 0.109,
+          "total_ms": 0.458
+        },
+        {
+          "exhaustive": 0.3219,
+          "prepare": 0.1106,
+          "total_ms": 0.4357
+        },
+        {
+          "exhaustive": 0.3274,
+          "prepare": 0.1052,
+          "total_ms": 0.4354
+        }
+      ],
+      "unknown_inputs": 0
+    },
+    "B": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 76,
+      "certificate_fraction": 1.0,
+      "certificate_inputs": 4096,
+      "correct": 4096,
+      "direct_inputs": 0,
+      "exact_bound_units": null,
+      "fallback_inputs": 0,
+      "false_accepts": 0,
+      "integer_dtype": null,
+      "medians_ms": {
+        "check": 0.7393,
+        "fallback": 0.0248,
+        "generate": 0.95,
+        "total_ms": 1.7075
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189403136,
+        "peak_traced_allocated_bytes": 196337,
+        "validated_inputs": 4096,
+        "windows_peak_working_set_bytes": 189444096,
+        "working_set_before_bytes": 189403136
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "62625e14951f154de14bedf1c566ecd8d03137a46bcca69a74d2ed9f18d58047",
+      "proof_bytes": 20054,
+      "proof_sha256": "3c7d60cb9d90da70c9b1277f2ca24ba3d14279d85db184f59de031aab50fb801",
+      "timings": [
+        {
+          "check": 0.9433,
+          "fallback": 0.0347,
+          "generate": 1.0537,
+          "total_ms": 2.0367
+        },
+        {
+          "check": 0.8462,
+          "fallback": 0.0345,
+          "generate": 1.1002,
+          "total_ms": 1.9866
+        },
+        {
+          "check": 0.654,
+          "fallback": 0.0187,
+          "generate": 0.8527,
+          "total_ms": 1.528
+        },
+        {
+          "check": 0.7819,
+          "fallback": 0.0263,
+          "generate": 0.9632,
+          "total_ms": 1.7752
+        },
+        {
+          "check": 0.8464,
+          "fallback": 0.0276,
+          "generate": 1.0165,
+          "total_ms": 1.8949
+        },
+        {
+          "check": 0.6356,
+          "fallback": 0.0178,
+          "generate": 0.7533,
+          "total_ms": 1.4096
+        },
+        {
+          "check": 0.8289,
+          "fallback": 0.0253,
+          "generate": 1.0681,
+          "total_ms": 1.9258
+        },
+        {
+          "check": 0.8366,
+          "fallback": 0.0248,
+          "generate": 1.0006,
+          "total_ms": 1.8655
+        },
+        {
+          "check": 0.8779,
+          "fallback": 0.0318,
+          "generate": 1.046,
+          "total_ms": 1.9603
+        },
+        {
+          "check": 0.777,
+          "fallback": 0.0246,
+          "generate": 1.0395,
+          "total_ms": 1.8445
+        },
+        {
+          "check": 0.8749,
+          "fallback": 0.0416,
+          "generate": 1.0335,
+          "total_ms": 1.9552
+        },
+        {
+          "check": 0.6197,
+          "fallback": 0.0169,
+          "generate": 0.7538,
+          "total_ms": 1.3928
+        },
+        {
+          "check": 0.8205,
+          "fallback": 0.0263,
+          "generate": 0.8569,
+          "total_ms": 1.7075
+        },
+        {
+          "check": 0.6629,
+          "fallback": 0.0196,
+          "generate": 0.8043,
+          "total_ms": 1.4899
+        },
+        {
+          "check": 0.6703,
+          "fallback": 0.0253,
+          "generate": 0.95,
+          "total_ms": 1.6495
+        },
+        {
+          "check": 0.5789,
+          "fallback": 0.0168,
+          "generate": 0.771,
+          "total_ms": 1.3693
+        },
+        {
+          "check": 0.6111,
+          "fallback": 0.017,
+          "generate": 0.7491,
+          "total_ms": 1.3796
+        },
+        {
+          "check": 0.6316,
+          "fallback": 0.0182,
+          "generate": 0.7674,
+          "total_ms": 1.4196
+        },
+        {
+          "check": 0.5962,
+          "fallback": 0.0169,
+          "generate": 0.7419,
+          "total_ms": 1.3575
+        },
+        {
+          "check": 0.7393,
+          "fallback": 0.0249,
+          "generate": 1.0257,
+          "total_ms": 1.7938
+        },
+        {
+          "check": 0.617,
+          "fallback": 0.0177,
+          "generate": 0.7749,
+          "total_ms": 1.4121
+        }
+      ],
+      "unknown_inputs": 0
+    },
+    "C": {
+      "accuracy": 1.0,
+      "batches_with_more_than_one_input": 39,
+      "certificate_fraction": 0.38818359375,
+      "certificate_inputs": 1590,
+      "correct": 4096,
+      "direct_inputs": 2506,
+      "exact_bound_units": 3672427200419725312,
+      "fallback_inputs": 2506,
+      "false_accepts": 0,
+      "integer_dtype": "int64",
+      "medians_ms": {
+        "check": 0.8545,
+        "fallback": 1.0167,
+        "generate": 1.5008,
+        "total_ms": 3.3467
+      },
+      "memory": {
+        "lifetime_peak_before_bytes": 189333504,
+        "peak_traced_allocated_bytes": 266345,
+        "validated_inputs": 4096,
+        "windows_peak_working_set_bytes": 191774720,
+        "working_set_before_bytes": 189333504
+      },
+      "prediction_disagreements": 0,
+      "prediction_sha256": "62625e14951f154de14bedf1c566ecd8d03137a46bcca69a74d2ed9f18d58047",
+      "proof_bytes": 11087,
+      "proof_sha256": "2aab6478cdfcc835a2d4a14c97007fb4f04515dcc92d5f6fa1e996fb061af58f",
+      "timings": [
+        {
+          "check": 0.8955,
+          "fallback": 1.5551,
+          "generate": 1.6206,
+          "total_ms": 4.0782
+        },
+        {
+          "check": 0.8627,
+          "fallback": 1.3485,
+          "generate": 1.5843,
+          "total_ms": 3.8017
+        },
+        {
+          "check": 0.8734,
+          "fallback": 1.3962,
+          "generate": 1.5592,
+          "total_ms": 3.8352
+        },
+        {
+          "check": 0.857,
+          "fallback": 1.2434,
+          "generate": 1.5387,
+          "total_ms": 3.6425
+        },
+        {
+          "check": 0.9003,
+          "fallback": 1.3986,
+          "generate": 1.6012,
+          "total_ms": 3.9051
+        },
+        {
+          "check": 0.6832,
+          "fallback": 0.8963,
+          "generate": 1.4771,
+          "total_ms": 3.0603
+        },
+        {
+          "check": 0.8987,
+          "fallback": 1.3569,
+          "generate": 1.6028,
+          "total_ms": 3.8626
+        },
+        {
+          "check": 0.7776,
+          "fallback": 0.8973,
+          "generate": 1.4957,
+          "total_ms": 3.174
+        },
+        {
+          "check": 0.9681,
+          "fallback": 1.698,
+          "generate": 1.5447,
+          "total_ms": 4.2227
+        },
+        {
+          "check": 0.8559,
+          "fallback": 1.3867,
+          "generate": 1.5137,
+          "total_ms": 3.7628
+        },
+        {
+          "check": 0.7025,
+          "fallback": 0.9977,
+          "generate": 1.6417,
+          "total_ms": 3.3467
+        },
+        {
+          "check": 0.6649,
+          "fallback": 0.8635,
+          "generate": 1.2205,
+          "total_ms": 2.752
+        },
+        {
+          "check": 0.902,
+          "fallback": 0.9613,
+          "generate": 1.5853,
+          "total_ms": 3.452
+        },
+        {
+          "check": 0.6519,
+          "fallback": 0.848,
+          "generate": 1.1684,
+          "total_ms": 2.6713
+        },
+        {
+          "check": 0.8545,
+          "fallback": 1.0175,
+          "generate": 1.1099,
+          "total_ms": 2.9863
+        },
+        {
+          "check": 0.6567,
+          "fallback": 0.8207,
+          "generate": 1.1912,
+          "total_ms": 2.6715
+        },
+        {
+          "check": 1.0271,
+          "fallback": 1.4468,
+          "generate": 1.1432,
+          "total_ms": 3.6207
+        },
+        {
+          "check": 0.6894,
+          "fallback": 0.9186,
+          "generate": 1.5008,
+          "total_ms": 3.113
+        },
+        {
+          "check": 0.6772,
+          "fallback": 1.0167,
+          "generate": 1.1436,
+          "total_ms": 2.8405
+        },
+        {
+          "check": 0.6824,
+          "fallback": 0.9735,
+          "generate": 1.3725,
+          "total_ms": 3.0325
+        },
+        {
+          "check": 0.6644,
+          "fallback": 0.8103,
+          "generate": 1.1439,
+          "total_ms": 2.6215
+        }
+      ],
+      "unknown_inputs": 0
+    }
+  },
+  "seed": 17
+}

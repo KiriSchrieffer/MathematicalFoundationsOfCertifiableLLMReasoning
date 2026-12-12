@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Keep experiment artifacts byte-for-byte identical for SHA-256 verification.
+experiments/max_of_k/results/** -text !eol
+*.npz binary

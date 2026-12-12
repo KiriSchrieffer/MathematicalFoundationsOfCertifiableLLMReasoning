@@ -1,0 +1,14 @@
+{"from":"fg-nexus","to":"fg-alphaproof","type":"cite","evidence":"Nexus 引用并接入 AlphaProof 求解草稿的子目标。","locator":"https://arxiv.org/html/2605.22763v2 §2；reference [29]"}
+{"from":"fg-nexus","to":"fg-leandojo","type":"cite","evidence":"Nexus 在前人形式证明工具研究中引用 LeanDojo。","locator":"https://arxiv.org/html/2605.22763v2 Appendix B.1；reference [68]"}
+{"from":"fg-nexus","to":"fg-hilbert","type":"cite","evidence":"Nexus 将 Hilbert 列为高层计划与低层形式化解耦的相关工作。","locator":"https://arxiv.org/html/2605.22763v2 Appendix B.1；reference [64]"}
+{"from":"fg-leandojo2","to":"fg-leandojo","type":"extension","evidence":"v2 复用仓库 trace，加入微调、搜索和编辑器等功能。","locator":"https://arxiv.org/html/2611.09048v1 §§1–2"}
+{"from":"fg-semanteq","to":"fg-proofnet-verif","type":"method","evidence":"使用后作公开 benchmark 的 test split 并重审标签。","locator":"https://arxiv.org/html/2610.32919v1 §3.1 Table 1、Appendix H"}
+{"from":"fg-semanteq","to":"fg-putnam","type":"cite","evidence":"从 PutnamBench 等参考陈述构造小型 recall suite。","locator":"https://arxiv.org/html/2610.32919v1 §3.3、Appendix H"}
+{"from":"fg-alphaproof","to":"fg-minif2f","type":"cite","evidence":"AlphaProof 对 miniF2F valid/test 作了独立校正再评估。","locator":"https://www.nature.com/articles/s41586-025-09833-y Methods、Standard benchmarks"}
+{"from":"fg-curriculum","to":"fg-minif2f","type":"method","evidence":"初始课程的试验与扩展 statement 文件以 miniF2F 为基准。","locator":"https://arxiv.org/abs/2202.01344；OpenReview https://openreview.net/forum?id=-P7G-8dmSh4"}
+{"from":"fg-deep-prove","to":"fg-zkgpt","type":"compare","evidence":"DeepProve 将全生成 token 证书与前作单一模型推断演示对照。","locator":"https://eprint.iacr.org/2026/1112 摘要"}
+{"from":"fg-deep-prove","to":"fg-zkllm","type":"compare","evidence":"DeepProve 与 zkLLM 的算术化和自回归证书范围比较，具体速度按各自口径。","locator":"https://eprint.iacr.org/2026/1112 摘要"}
+{"from":"fg-flashprove","to":"fg-deep-prove","type":"compare","evidence":"二者均核验推断执行；设备、待验关系和生成环节采用不同实现。","locator":"https://www.anthropic.com/document/flashprove-technical-report §§4–7；https://eprint.iacr.org/2026/1112 摘要"}
+{"from":"fg-verifythis","to":"fg-semanteq","type":"support","evidence":"VerifyThisBench 的规格通过但意图不一致的实证，与单靠真值双向证明仍可失配的形式研究互补。","locator":"https://www.microsoft.com/en-us/research/publication/verifythisbench-joint-evaluation-of-code-specifications-and-proofs/ 摘要；https://arxiv.org/html/2610.32919v1 §2"}
+{"from":"fg-metapcr","to":"fg-semanteq","type":"hypothesis","evidence":"将受限等价审计作为一类逻辑 bridge 的 verification policy，需再证明跨域适用条件。","locator":"https://www.mdpi.com/2673-2688/7/11/474 §3.6；https://arxiv.org/html/2610.32919v1 §2.1"}
+{"from":"fg-ibm-circuit","to":"fg-ibm-arlc","type":"compare","evidence":"电路直接构造给可验证算术正例，ARLC 评测给分布泛化的经验基线。","locator":"https://research.ibm.com/publications/specifying-exact-circuit-algorithms-in-universal-transformers 摘要；https://arxiv.org/abs/2412.05586 摘要"}

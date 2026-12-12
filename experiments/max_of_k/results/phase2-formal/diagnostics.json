@@ -1,0 +1,811 @@
+{
+  "schema": "max-of-k-coverage-diagnostics/v1",
+  "partition": "maximum, last token, index of first maximum",
+  "rules": {
+    "projection_only_diagnostic": "The rounded rank proxy has positive grouped margin without a residual penalty. This is not a certificate for the original model.",
+    "group_uniform_2eps_plus_1": "Subtract 2*group_epsilon+1 from every contrast before weighting. Require the minimum adjusted numerator to be nonnegative.",
+    "pilot_group_uniform_strict": "Subtract 2*group_epsilon from every contrast before weighting. Require the minimum adjusted numerator to be strictly positive.",
+    "pair_uniform_one_sided_strict": "For each target and competitor subtract max(0, max(E_competitor-E_target)) over the group's allowed tokens before weighting. Require strictly positive adjusted numerator. E is original value table minus proxy value table.",
+    "full_exact_strict": "The original value table has strictly positive grouped margin."
+  },
+  "models": {
+    "17": {
+      "model": "model-17.json",
+      "sha256": "261edb17e745ee5b3be4bb5095d1fd0cf057661ccc1b958af43576bc10912a9b",
+      "vocab": 8,
+      "table_scale": 65536,
+      "ranks": {
+        "3": {
+          "global_epsilon_units": 577966,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 74,
+                  "sequences": 504
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 51,
+                  "sequences": 401
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 107,
+                  "sequences": 4070
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 69,
+                  "sequences": 3145
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 139,
+                  "sequences": 32687
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 1,
+                  "sequences": 1
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 89,
+                  "sequences": 26562
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "4": {
+          "global_epsilon_units": 342537,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 30,
+                  "sequences": 190
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 30,
+                  "sequences": 190
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 43,
+                  "sequences": 1590
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 43,
+                  "sequences": 1590
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 52,
+                  "sequences": 12865
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 52,
+                  "sequences": 12865
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "5": {
+          "global_epsilon_units": 49401,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "29": {
+      "model": "model-29.json",
+      "sha256": "d73fad1fee1bbefd38c13296c8bc16ceff1e7fccc8344a3eeb8fe8ad4167c850",
+      "vocab": 8,
+      "table_scale": 65536,
+      "ranks": {
+        "3": {
+          "global_epsilon_units": 565597,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 73,
+                  "sequences": 505
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 38,
+                  "sequences": 344
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 106,
+                  "sequences": 4081
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 51,
+                  "sequences": 2892
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 139,
+                  "sequences": 32737
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 0,
+                  "sequences": 0
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 67,
+                  "sequences": 25664
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "4": {
+          "global_epsilon_units": 238385,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 48,
+                  "sequences": 394
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 48,
+                  "sequences": 394
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 67,
+                  "sequences": 466
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 112,
+                  "sequences": 4095
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 65,
+                  "sequences": 3271
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 65,
+                  "sequences": 3271
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 93,
+                  "sequences": 3798
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 147,
+                  "sequences": 32767
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 72,
+                  "sequences": 23398
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 72,
+                  "sequences": 23398
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 122,
+                  "sequences": 31248
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "5": {
+          "global_epsilon_units": 85163,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 112,
+                  "sequences": 4095
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 112,
+                  "sequences": 4095
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 147,
+                  "sequences": 32767
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 147,
+                  "sequences": 32767
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 147,
+                  "sequences": 32767
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "43": {
+      "model": "model-43.json",
+      "sha256": "62ad94e7105c52eae60a08377bb67583b2a761ff1ecccc370f4c89cd12406e03",
+      "vocab": 8,
+      "table_scale": 65536,
+      "ranks": {
+        "3": {
+          "global_epsilon_units": 495356,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 74,
+                  "sequences": 500
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 3,
+                  "sequences": 4
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 3,
+                  "sequences": 4
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 56,
+                  "sequences": 364
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 106,
+                  "sequences": 4050
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 4,
+                  "sequences": 8
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 4,
+                  "sequences": 8
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 72,
+                  "sequences": 2461
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 139,
+                  "sequences": 32622
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 5,
+                  "sequences": 16
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 5,
+                  "sequences": 16
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 86,
+                  "sequences": 18013
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "4": {
+          "global_epsilon_units": 113491,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 128,
+                  "sequences": 27667
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 128,
+                  "sequences": 27667
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        },
+        "5": {
+          "global_epsilon_units": 67535,
+          "by_length": {
+            "3": {
+              "length": 3,
+              "groups": 78,
+              "sequences": 512,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                },
+                "full_exact_strict": {
+                  "groups": 78,
+                  "sequences": 512
+                }
+              }
+            },
+            "4": {
+              "length": 4,
+              "groups": 113,
+              "sequences": 4096,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                },
+                "full_exact_strict": {
+                  "groups": 113,
+                  "sequences": 4096
+                }
+              }
+            },
+            "5": {
+              "length": 5,
+              "groups": 148,
+              "sequences": 32768,
+              "coverage": {
+                "projection_only_diagnostic": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "group_uniform_2eps_plus_1": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "pilot_group_uniform_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "pair_uniform_one_sided_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                },
+                "full_exact_strict": {
+                  "groups": 148,
+                  "sequences": 32768
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

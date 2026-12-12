@@ -1,0 +1,22 @@
+{"from":"ce-gehr2018","to":"ce-cousot1977","type":"cite","evidence":"AI² 直接将抽象解释用于网络层，并在参考表列出统一格模型。","locator":"AI² References [7], https://www.cs.utexas.edu/~swarat/pubs/ai2.pdf"}
+{"from":"ce-singh2019","to":"ce-gehr2018","type":"method","evidence":"两者均以抽象转移组合验证神经网络，DeepPoly 引入浮点多面体与区间联合域。","locator":"DeepPoly Abstract、方法部分；AI² Abstract"}
+{"from":"ce-bonaert2021","to":"ce-singh2019","type":"cite","evidence":"Transformer 论文参考表列出 DeepPoly 的神经抽象域工作。","locator":"PLDI 2021 PDF References；和 DeepPoly DOI 10.1145/3290354 对照；https://files.sri.inf.ethz.ch/website/papers/pldi21-transformers.pdf#page=16"}
+{"from":"ce-liu2026","to":"ce-bonaert2021","type":"cite","evidence":"在理论和实验背景中引用先前的 multi-norm zonotope，并报告自身的 refinement。","locator":"CAV 2026 全稿 §6，[3]，https://arxiv.org/html/2605.14294v1"}
+{"from":"ce-clarke1994","to":"ce-clarke2000cegar","type":"method","evidence":"从静态模型抽象延伸到抽象上发现不可行轨迹后的迭代精化。","locator":"Clarke 1994 Abstract；CEGAR 2000 Abstract"}
+{"from":"ce-girard2007","to":"ce-alur2000","type":"compare","evidence":"Alur 等研究 finite bisimulation 的情形，Girard 与 Pappas 量化近似关系中输出误差；两文处理的假设和范围不同。","locator":"Alur pp. 971–984；Girard §§II–IV"}
+{"from":"ce-reissig2017","to":"ce-girard2007","type":"compare","evidence":"feedback refinement 迁移符号控制器，approximate bisimulation 度量受观察系统差异，两者关心的保持性质不同。","locator":"Reissig §VI；Girard §§II–IV"}
+{"from":"ce-geiger2024das","to":"ce-geiger2021","type":"extension","evidence":"把基于互换干预的对齐从离散表示分配扩展到分布式基上的可微搜索。","locator":"DAS Abstract 与引言；Geiger 2021 §§2–3"}
+{"from":"ce-geiger2025","to":"ce-geiger2024das","type":"support","evidence":"一般干预变换框架将 DAS 等再表述为因果抽象实例。","locator":"JMLR §§2.5, 3.4；Abstract"}
+{"from":"ce-geiger2025","to":"ce-cousot1977","type":"compare","evidence":"干预后解集等式与具体可达集保守包络承担不同的证据义务。","locator":"JMLR §§2.3–2.4；POPL77 §6；本库分析"}
+{"from":"ce-shi2020","to":"ce-zhang2018crown","type":"method","evidence":"两者使用线性界传播保证输出性质，Transformer 版本需单独处理自注意的乘积、归一化、跨位置依赖。","locator":"Shi §3；CROWN arXiv Abstract"}
+{"from":"ce-ataei2026","to":"ce-zhang2018crown","type":"cite","evidence":"以 CROWN 和 alpha-CROWN 作为实证比较，报告指定二阶项的精度差异。","locator":"Conic Certification v1 §1；Refs. Zhang et al. 2018；https://arxiv.org/html/2611.00585v1"}
+{"from":"ce-genbab2025","to":"ce-wang2021beta","type":"extension","evidence":"GenBaB 在 CROWN 体系上允许 sigmoid、GELU、乘法等一般非线性节点分支。","locator":"TACAS 2025 §§1, 3.2"}
+{"from":"ce-saelzer2023","to":"ce-katz2017","type":"limit","evidence":"受限小型分段线性网络的 NP 完全结论限制一般可扩展性的主张；并不否定个例性能。","locator":"Sälzer/Lange Abstract 及复杂度结论；Katz Abstract；本库分析"}
+{"from":"ce-agarwal2026","to":"ce-zhang2024arc","type":"cite","evidence":"Springer 章节把递归模型等价和鲁棒验证列作有直接联系的先前工作。","locator":"Springer chapter References [30]；https://link.springer.com/chapter/10.1007/978-3-032-25552-5_10"}
+{"from":"ce-somani2026","to":"ce-geiger2025","type":"compare","evidence":"投影等价和零消融必要性，只覆盖有限域的部分行为或干预义务；因果变换定义可额外指定中间变量及干预范围。","locator":"Somani §2.2；Geiger §§2.2–2.5；本库分析"}
+{"from":"ce-fable2026","to":"ce-gross2024","type":"cite","evidence":"跨长度 Max-of-K 原文将紧凑证明路线归因于 Gross，另有定长位置模型用于比较。","locator":"aiXiv §1；§5 Theorem 8；References [9]；https://aixiv.science/pdf/aixiv.261115.000002v1.0.pdf"}
+{"from":"ce-fable2026","to":"ce-ladner2026","type":"cite","evidence":"参考表列举可解释稀疏替换网络的形式保真认证，作为不同证明对象。","locator":"aiXiv §7 Related work，References [16]；https://aixiv.science/pdf/aixiv.261115.000002v1.0.pdf"}
+{"from":"ce-fable2026","to":"ce-wu2025","type":"cite","evidence":"机器证明案例引用已有的群运算网络的验证工作。","locator":"aiXiv Related work；References [24]；https://aixiv.science/pdf/aixiv.261115.000002v1.0.pdf"}
+{"from":"ce-wu2025","to":"ce-gross2024","type":"cite","evidence":"群运算网络明确沿用 compact proofs 的建模哲学，衡量机制解释的准确率下界和证明开销。","locator":"arXiv:2410.07476v3 §1 与 §5；https://arxiv.org/html/2410.07476v3"}
+{"from":"ce-wu2025","to":"ce-girard2007","type":"hypothesis","evidence":"可尝试用观察距离和近似模拟统一双等变残差与连续状态模型误差，再接到规范的严格分类裕量。","locator":"IRL/approximation metrics 项目假设；Wu §5；Girard §§II–IV"}
+{"from":"ce-ladner2026","to":"ce-somani2026","type":"compare","evidence":"IRN 的扰动差认证与电路对程序的投影等价使用不同规格，可通过有效裕量组合。","locator":"两者 §4 / §2；本库分析"}
