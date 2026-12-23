@@ -1,0 +1,107 @@
+{
+  "seed": 50011,
+  "derived": {
+    "model": 3621850624,
+    "dataset": 3476629248,
+    "train": 1069565696,
+    "test": 814549760
+  },
+  "attempt_sha256": "b575f545563a48f89219e2aff65158f161cde4e4f4cf37906337cba6d5c774ca",
+  "attempt": 1,
+  "process": 37564,
+  "started": "2026-12-22T05:51:25.088+00:00",
+  "config": {
+    "freeze_sha256": "07d2cd99273cd0c434e8d6454e32f9b867f437f2408e69cfe6442a5ce7cc9ccb",
+    "training_source_sha256": "67ae3f468af34451f5ff2c0f9432ece1e1210bf51c0e79f50d27aa8c5e1fd702",
+    "seed_source_sha256": "910622872a81825ccb44a317f31462fe99a410ec42a5252c848bc853c27c5129",
+    "driver_sha256": "d007dee60df885bd05123159c5b729eca44233493c6809be5da864cb338753d7",
+    "architecture": {
+      "n_layers": 1,
+      "n_heads": 1,
+      "d_head": 32,
+      "d_model": 32,
+      "n_ctx": 4,
+      "d_vocab": 64,
+      "d_vocab_out": 64,
+      "act_fn": null,
+      "d_mlp": null,
+      "attn_only": true,
+      "normalization_type": null,
+      "use_attn_scale": true,
+      "positional_embedding_type": "standard",
+      "attention_dir": "causal"
+    },
+    "optimizer": "AdamW",
+    "hyper": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "deterministic": true,
+    "steps": 3000,
+    "batch": 128,
+    "order": [
+      "E",
+      "P",
+      "Q",
+      "O",
+      "K",
+      "V",
+      "U"
+    ],
+    "init_std": 0.1414213562373095,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 1,
+    "interop": 1,
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.12.10",
+    "inputs": "inputs.npz train/test uint8 token rows in draw order. Cast to little-endian int64 for original tensor hashes. Target = row maximum.",
+    "replay": "Use --audit to validate the archived inputs and hashes. Never retrain to replace a first attempt."
+  },
+  "input_sha256": "c33bd39be56406b8464ecf351e6d194195bc1fdc0261553bd25a6f8d0e75c2f2",
+  "model_seed": 3621850624,
+  "dataset_seed": 3476629248,
+  "train_seed": 1069565696,
+  "test_seed": 814549760,
+  "init_sha256": "b15ab58c6d823aa1093a9c2cebaec8b3cb5f7661a0d6e8c67c2403815f0d0f54",
+  "train_tensor_sha256": "40fbad6535cf98a8aa12fb3f0da9013041a14a545620ce1aa71b539bd9b50792",
+  "test_tensor_sha256": "9ede0fa5b11a112fa4a27e555857e3f83a776a697ef1f84ac9758b00d4e106e3",
+  "train": {
+    "total": 384000,
+    "correct": 383893,
+    "accuracy": 0.9997213541666666,
+    "loss": 0.0015633586665256493
+  },
+  "test": {
+    "total": 1024,
+    "correct": 1024,
+    "accuracy": 1.0,
+    "loss": 0.0006284281771513633
+  },
+  "setup_wall_s": 0.007122700000763871,
+  "setup_cpu_s": 0.015625,
+  "wall_s": 3.341280300010112,
+  "cpu_s": 3.28125,
+  "evaluation_wall_s": 0.7425666999915848,
+  "evaluation_cpu_s": 0.734375,
+  "peak_bytes": 308457472,
+  "sha256": "77b41f5558c0dfe5147e299420d7ecd8bc3660fc1fe362cd3a72b6b0621d7814",
+  "log_sha256": "d36def95e9fe44ae7c5d4d121acdf3ee682d25bbb2efd9bce5947728ef9fa3a0",
+  "matrix_sha256": {
+    "E": "586ccecf0576458ab77252b7a5fea6901adfb9bb4e3180e01e58d33ad3451da3",
+    "P": "c46ee5f10382d608eda7a19a7496a320fa4244a9564be56df43b7fec6d496656",
+    "Q": "2c2caa74e20268dbef9b12774c957cea37dd065b94bb45349832a74bc52e5804",
+    "O": "882a3e38904dd538a941c53b611e9305214a4b26145b63bb49a88082581449fb",
+    "K": "3529738b2ac658f9f3763b64723c31c0cd9b2df8cd35cdfba0af3bc496919855",
+    "V": "283f9baf5d64f17ddf5087997780c5bfdafb458aee7fdb449ae108d590b792c7",
+    "U": "f67550a2279f55790311bd089f73aed69f57de51423b2e7d477b93a1a776fa0f"
+  },
+  "status": "success",
+  "ended": "2026-12-22T05:51:29.303+00:00"
+}

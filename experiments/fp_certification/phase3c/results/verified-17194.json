@@ -1,0 +1,56 @@
+{
+  "status": "verified",
+  "format": "phase3c-v1",
+  "graph": "F-binary32-rne-gradual-sum-left-mul-add-separate-crsqrt-crexp-last-max-strict",
+  "rule": "tight-global-Vmax-delta-box-xi0-dp-replay-floor40",
+  "shape": [
+    4,
+    64,
+    32
+  ],
+  "unit_exponent": -40,
+  "weight_sha256": "4cf9a5f212147d50318a357382c62bfea6d7d41933ea152602c94af3bbaa35f0",
+  "proof_sha256": "9c017ea216b993de21400ad8c1d3d9a13ca87f61378d19eb71dae1e0fc94d12d",
+  "groups": 6084,
+  "branches": 12048,
+  "rival_checks": 759024,
+  "certified": 15720763,
+  "domain": 16777216,
+  "weakest_claim": {
+    "q": 0,
+    "m": 7,
+    "n": 0,
+    "maximum": -32221525159610203463378773360497434278821363712,
+    "rival": 9,
+    "ticks": 1279603687974,
+    "exact_floor_ticks": 1292528977751
+  },
+  "margin_lower": [
+    1279603687974,
+    4398046511104
+  ],
+  "seed": 17194,
+  "candidate_groups": 6084,
+  "not_proposed": [],
+  "sources": {
+    "arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "certificate.py": "063ca03f20b4ad874a3c7d6ffde131a8a0333add7817f0359eb5268217478ebe",
+    "propose.py": "c8176e24da2cc8b8bbe7a96610c206936ce79445a737bdc33fa2247a3d44bf70",
+    "pilot.py": "5f284509eb7235c20b6466d147bde1af669c6263ef463ee80700bd8e0d735339"
+  },
+  "npz_sha256": "c6b670b4b376245a90741aa1300a3e4b6c87bdf80e045cbdbff3077cfe7db5f7",
+  "archived_bytes": 5774280,
+  "proof_bytes": 12632614,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timing_seconds": {
+    "generate": 0.6830094000033569,
+    "write": 0.5408116000035079,
+    "reload": 0.0486901999975089,
+    "verify": 49.46856310000294,
+    "total": 50.74107430000731,
+    "cpu": 50.578125
+  },
+  "peak_working_set_bytes": 371286016
+}

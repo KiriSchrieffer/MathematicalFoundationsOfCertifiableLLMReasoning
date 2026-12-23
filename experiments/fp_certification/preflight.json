@@ -1,0 +1,127 @@
+{
+  "historical": {
+    "models": 151,
+    "candidate_groups": 925062,
+    "candidate_inputs": 2414461687,
+    "domain": 2533359616,
+    "historical_targeted_checks": 209898,
+    "historical_fp32_disagreements": 2
+  },
+  "reference_probes": [
+    {
+      "seed": 17194,
+      "sha256": "c6b670b4b376245a90741aa1300a3e4b6c87bdf80e045cbdbff3077cfe7db5f7",
+      "tokens": [
+        34,
+        27,
+        35,
+        8
+      ],
+      "old_cubic_member": false,
+      "target": 35,
+      "predicted": 35,
+      "competitor": 34,
+      "margin_exact": "3/262144",
+      "margin_decimal": 1.1444091796875e-05,
+      "real_margin_interval_in_1e_minus_12": [
+        3874584,
+        3874585
+      ]
+    },
+    {
+      "seed": 1951,
+      "sha256": "0e17f2c2ed8749967925e4c362e417cbc7e6c07487fa31ecc1c6cc91948e5d5f",
+      "tokens": [
+        13,
+        21,
+        11,
+        23
+      ],
+      "old_cubic_member": false,
+      "target": 23,
+      "predicted": 21,
+      "competitor": 21,
+      "margin_exact": "-1/262144",
+      "margin_decimal": -3.814697265625e-06,
+      "real_margin_interval_in_1e_minus_12": [
+        10480256,
+        10480257
+      ]
+    },
+    {
+      "seed": 11130,
+      "sha256": "daa77b9721772540a49fe5d0584df760e085aab15c5012a5242fa0a839aa3780",
+      "tokens": [
+        10,
+        6,
+        9,
+        9
+      ],
+      "old_cubic_member": false,
+      "target": 10,
+      "predicted": 10,
+      "competitor": 9,
+      "margin_exact": "1/524288",
+      "margin_decimal": 1.9073486328125e-06,
+      "real_margin_interval_in_1e_minus_12": [
+        -200972,
+        -200971
+      ]
+    },
+    {
+      "seed": 15662,
+      "sha256": "2eedd745b2c208f23096937644db7e109a794e1bc51e2b8e94bc9538259e4217",
+      "tokens": [
+        6,
+        14,
+        13,
+        0
+      ],
+      "old_cubic_member": false,
+      "target": 14,
+      "predicted": 14,
+      "competitor": 8,
+      "margin_exact": "1/131072",
+      "margin_decimal": 7.62939453125e-06,
+      "real_margin_interval_in_1e_minus_12": [
+        4696163,
+        4696164
+      ]
+    }
+  ],
+  "maximum_score_branches": [
+    {
+      "seed": 123,
+      "groups": 6117,
+      "branches_upper": 12105,
+      "groups_by_candidate_count": {
+        "1": 2114,
+        "2": 2020,
+        "3": 1982,
+        "5": 1
+      }
+    },
+    {
+      "seed": 17194,
+      "groups": 6084,
+      "branches_upper": 12050,
+      "groups_by_candidate_count": {
+        "1": 2104,
+        "2": 1996,
+        "3": 1983,
+        "5": 1
+      }
+    },
+    {
+      "seed": 1951,
+      "groups": 6136,
+      "branches_upper": 12310,
+      "groups_by_candidate_count": {
+        "1": 2107,
+        "2": 1928,
+        "3": 2057,
+        "4": 44
+      }
+    }
+  ]
+}

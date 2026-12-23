@@ -1,0 +1,122 @@
+{
+  "seed": 1951,
+  "matched_all_bounds": true,
+  "exact_set_equality": true,
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "mpfr": "4.2.1",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-mavx2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static"
+    ],
+    "source_sha256": "e0171253e171aecd620bfc7b2b6756250ed388b2f3d4f3db7e2773639b7a1bb7",
+    "driver_sha256": "52fa55030af48c7200b8197d174c74a4533b2162a99b9bf3400e3c53a57bd87a"
+  },
+  "prep": {
+    "coeff_s": 3.703108899993822,
+    "exp_s": 2.6146233000035863,
+    "total": 6.31773229999817,
+    "unique_exp_args": 736557,
+    "integer_exp_rechecks": 512
+  },
+  "layout_s": 0.16217389999656007,
+  "schedules": {
+    "outer": {
+      "covered": 16406824,
+      "stages": {
+        "in": {
+          "groups": 6136,
+          "branches": 12267,
+          "accepted": 6136
+        },
+        "out": {
+          "groups": 2256,
+          "branches": 8011,
+          "accepted": 1470
+        },
+        "refine": {
+          "groups": 7089,
+          "branches": 8793,
+          "accepted": 3756
+        }
+      },
+      "warm_wall_s": 0.7781844999990426,
+      "warm_kernel_s": 0.7050586999976076,
+      "with_setup_estimate_s": 7.258090699993772,
+      "samples_s": [
+        0.7687023000034969,
+        0.778784900001483,
+        0.7925067000032868,
+        0.7754626999958418,
+        0.7781844999990426
+      ]
+    },
+    "flat": {
+      "covered": 16406824,
+      "stages": {
+        "in": {
+          "groups": 6136,
+          "branches": 12267,
+          "accepted": 6136
+        },
+        "refine": {
+          "groups": 14901,
+          "branches": 16792,
+          "accepted": 11568
+        }
+      },
+      "warm_wall_s": 0.8012042000045767,
+      "warm_kernel_s": 0.6945659000048181,
+      "with_setup_estimate_s": 7.2811103999993065,
+      "samples_s": [
+        0.8012042000045767,
+        0.7997558999923058,
+        0.7968020999978762,
+        0.8096438999928068,
+        0.8187212000048021
+      ]
+    },
+    "root": {
+      "covered": 16406824,
+      "stages": {
+        "full": {
+          "groups": 6301,
+          "branches": 14841,
+          "accepted": 5515
+        },
+        "in": {
+          "groups": 659,
+          "branches": 1779,
+          "accepted": 659
+        },
+        "out": {
+          "groups": 786,
+          "branches": 3732,
+          "accepted": 0
+        },
+        "refine": {
+          "groups": 7089,
+          "branches": 8793,
+          "accepted": 3756
+        }
+      },
+      "warm_wall_s": 0.7344188999995822,
+      "warm_kernel_s": 0.6589362000086112,
+      "with_setup_estimate_s": 7.214325099994312,
+      "samples_s": [
+        0.7247806999948807,
+        0.736305899990839,
+        0.7344188999995822,
+        0.7387378999992507,
+        0.732496299999184
+      ]
+    }
+  },
+  "sha256": "3fc2094ca3495be34df836eba91f6458c8762d336237478e1383646fb077b09d"
+}

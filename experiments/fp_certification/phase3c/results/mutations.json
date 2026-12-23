@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "invalid_rejected": 27,
+  "rejected": {
+    "graph_order": "model, graph or protocol mismatch",
+    "wrong_precision": "model, graph or protocol mismatch",
+    "different_domain": "model, graph or protocol mismatch",
+    "duplicate_group": "duplicate or unordered group",
+    "illegal_query": "invalid q,m,n",
+    "illegal_low_token": "invalid low-token set or sentinel",
+    "duplicate_token": "invalid low-token set or sentinel",
+    "zero_count_sentinel": "invalid low-token set or sentinel",
+    "bool_as_count": "invalid multiplicity",
+    "fake_exp_table": "model, graph or protocol mismatch",
+    "missing_rival": "missing or nonpositive rival bound",
+    "zero_bound": "missing or nonpositive rival bound",
+    "negative_bound": "missing or nonpositive rival bound",
+    "shifted_maximum": "maximum set mismatch q=3,m=3,n=2",
+    "duplicate_maximum": "duplicate or unordered maximum",
+    "omitted_maximum_same_total": "maximum set mismatch q=3,m=3,n=2",
+    "false_multiplicity_same_total": "incorrect branch multiplicity q=3,m=3,n=2",
+    "different_weight": "model, graph or protocol mismatch",
+    "stale_proof_rebound": "maximum set mismatch q=3,m=3,n=2",
+    "duplicate_field": "duplicate JSON key",
+    "nonfinite": "non-integer literal: 'NaN'",
+    "float_literal": "non-integer literal: '-40.0'",
+    "truncated": "malformed proof",
+    "one_tick_above_exact_floor": "overstated bound q=3,m=3,n=2, M=1427247692705959881058285969449495136382746624, j=0, claim=2089537945740, floor=2089537945739",
+    "wrong_endpoint_for_negative_alpha": "overstated bound q=3,m=3,n=2, M=1427247692705959881058285969449495136382746624, j=0, claim=2089538476552, floor=2089537945739",
+    "overstated_by_fake_exponentials": "overstated bound q=3,m=3,n=2, M=1427247692705959881058285969449495136382746624, j=0, claim=2199020896255, floor=2089537945739",
+    "all_logits_tie": "overstated bound q=3,m=3,n=2, M=1427247692705959881058285969449495136382746624, j=0, claim=1, floor=-1"
+  },
+  "positive_controls": [
+    "proposal",
+    "weaker_lower_bound",
+    "exact_floor"
+  ],
+  "unresolved": "propagated",
+  "source_sha256": {
+    "arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "certificate.py": "063ca03f20b4ad874a3c7d6ffde131a8a0333add7817f0359eb5268217478ebe",
+    "checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "mutations.py": "e19888ec7d9aacb20d40c02f406335743e15ac4e6788a22570f19027e0775730",
+    "propose.py": "c8176e24da2cc8b8bbe7a96610c206936ce79445a737bdc33fa2247a3d44bf70"
+  }
+}

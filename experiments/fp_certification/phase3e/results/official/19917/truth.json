@@ -1,0 +1,343 @@
+{
+  "total": 16777216,
+  "strict": 16735495,
+  "failed": 41721,
+  "low": 294,
+  "ties": 0,
+  "correct": 16735495,
+  "status_counts": {
+    "strict": 16735495,
+    "wrong_unique": 41721,
+    "correct_tie": 0,
+    "wrong_tie": 0
+  },
+  "graph": "F-binary32-rne-gradual-sum-left-mul-add-separate-crsqrt-crexp-last-max-strict",
+  "fail_sha256": "43780880f536748da70432a752cfc7e8cb6b0e2f5e55cf70f019892347c6e504",
+  "low_sha256": "9b00a367d8d523ac184da2c66a03d1d5d17857fab886156e12cda39c04f4e111",
+  "id_format": "C-order uint32 little-endian sorted",
+  "low_interval": "(0,1/100]",
+  "weight_sha256": "98099f5279efafd44d488ef0430f65c4c46b085c705eabb5606d60ff8406682b",
+  "workers": 1,
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "mpfr": "4.2.1",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-mavx2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static"
+    ],
+    "source_sha256": "bda4529120dc545b517398c7a669aef67fb169ed78b975271a54e65c8b640956",
+    "driver_sha256": "52fa55030af48c7200b8197d174c74a4533b2162a99b9bf3400e3c53a57bd87a",
+    "f0_source_sha256": "e0171253e171aecd620bfc7b2b6756250ed388b2f3d4f3db7e2773639b7a1bb7",
+    "margin_driver_sha256": "df2444fe6762392eabc23553ed71d96545970f928899ce5d5035847c9f9a98cf",
+    "truth_sha256": "2884e59023022a091f11f1f8849879834af7ffb7491e70e91939c946db85cc4f",
+    "snapshot_sha256": "07d2cd99273cd0c434e8d6454e32f9b867f437f2408e69cfe6442a5ce7cc9ccb"
+  },
+  "cold_dll": true,
+  "audit": {
+    "unique_exp_args": 738842,
+    "integer_exp_rechecks": 512,
+    "closest_to_zero": {
+      "x": [
+        12,
+        13,
+        19,
+        20
+      ],
+      "target": 20,
+      "rival": 19,
+      "pred": 19,
+      "status": 1,
+      "gap": "-71/1048576"
+    },
+    "logit_probes": [
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": 0,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-6184893/524288"
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-429159/65536"
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3391385/524288"
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3608087/524288"
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-1696355/262144"
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-450615/65536"
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3532271/524288"
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-7992171/1048576"
+      },
+      {
+        "x": [
+          63,
+          2,
+          1,
+          0
+        ],
+        "target": 63,
+        "rival": 60,
+        "pred": 63,
+        "status": 0,
+        "gap": "3166817/262144"
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3225493/524288"
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3359573/524288"
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3315585/524288"
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3578311/524288"
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-828213/131072"
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-7122199/1048576"
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-3477579/524288"
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "target": 1,
+        "rival": 6,
+        "pred": 6,
+        "status": 1,
+        "gap": "-8347053/1048576"
+      },
+      {
+        "x": [
+          17,
+          37,
+          59,
+          5
+        ],
+        "target": 59,
+        "rival": 54,
+        "pred": 59,
+        "status": 0,
+        "gap": "612095/65536"
+      },
+      {
+        "x": [
+          34,
+          27,
+          35,
+          8
+        ],
+        "target": 35,
+        "rival": 25,
+        "pred": 35,
+        "status": 0,
+        "gap": "9517215/1048576"
+      },
+      {
+        "x": [
+          13,
+          21,
+          11,
+          23
+        ],
+        "target": 23,
+        "rival": 21,
+        "pred": 23,
+        "status": 0,
+        "gap": "1995481/1048576"
+      },
+      {
+        "x": [
+          63,
+          63,
+          63,
+          63
+        ],
+        "target": 63,
+        "rival": 60,
+        "pred": 63,
+        "status": 0,
+        "gap": "1500291/131072"
+      }
+    ],
+    "full_logits_compared": 1408
+  },
+  "compile_s": 1.6790482999931555,
+  "preparation_s": 3.0926257999963127,
+  "scan_s": 6.7849046000046656,
+  "timing_breakdown": {
+    "status": 2.7807665000582347,
+    "margins": 2.8914463000546675
+  },
+  "seconds": 11.574651899994933
+}

@@ -1,0 +1,350 @@
+{
+  "config": {
+    "freeze_sha256": "07d2cd99273cd0c434e8d6454e32f9b867f437f2408e69cfe6442a5ce7cc9ccb",
+    "training_source_sha256": "67ae3f468af34451f5ff2c0f9432ece1e1210bf51c0e79f50d27aa8c5e1fd702",
+    "seed_source_sha256": "910622872a81825ccb44a317f31462fe99a410ec42a5252c848bc853c27c5129",
+    "driver_sha256": "d007dee60df885bd05123159c5b729eca44233493c6809be5da864cb338753d7",
+    "architecture": {
+      "n_layers": 1,
+      "n_heads": 1,
+      "d_head": 32,
+      "d_model": 32,
+      "n_ctx": 4,
+      "d_vocab": 64,
+      "d_vocab_out": 64,
+      "act_fn": null,
+      "d_mlp": null,
+      "attn_only": true,
+      "normalization_type": null,
+      "use_attn_scale": true,
+      "positional_embedding_type": "standard",
+      "attention_dir": "causal"
+    },
+    "optimizer": "AdamW",
+    "hyper": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "deterministic": true,
+    "steps": 3000,
+    "batch": 128,
+    "order": [
+      "E",
+      "P",
+      "Q",
+      "O",
+      "K",
+      "V",
+      "U"
+    ],
+    "init_std": 0.1414213562373095,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 1,
+    "interop": 1,
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.12.10",
+    "inputs": "inputs.npz train/test uint8 token rows in draw order. Cast to little-endian int64 for original tensor hashes. Target = row maximum.",
+    "replay": "Use --audit to validate the archived inputs and hashes. Never retrain to replace a first attempt."
+  },
+  "records": [
+    {
+      "seed": 50001,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "323a42f68edf7de1278ec7d80aef232b51b647c43ea463357a9c94cd8377229b",
+      "sha256": "1e4fdd240f6ea981527e94ba28f66db08920f7d0bb0a208e39261731d738889b",
+      "seconds": 3.226707299996633,
+      "process": 37564
+    },
+    {
+      "seed": 50002,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "fe04dba432e47023ab5d07d902b7dde8064e8e4c2a0bb494d6c026612224edfa",
+      "sha256": "f7e3ac75235a59426fbdc55af63e32b313378ebcfbd6dfcc8b62a27d38688bc4",
+      "seconds": 3.134125500000664,
+      "process": 37564
+    },
+    {
+      "seed": 50003,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "ac4ae8c660dbbbbd6b43bfee87c3b03749f06cf4beafe9f7790c822fe03d0464",
+      "sha256": "cf521a8a3848e529ba81591e3bd85670e2e646c09cb19718ed45c6b78ae9ff75",
+      "seconds": 3.7578477000060957,
+      "process": 37564
+    },
+    {
+      "seed": 50004,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "d048e0c17e18101d5dec8f3eed7e9f2e852811b1f6285af0a87aa6a2c63945dc",
+      "sha256": "998437d4984741b3e91b461241e6a78c8076a19c41ab7b4fa69c819b9cdf2401",
+      "seconds": 3.3444636999920476,
+      "process": 37564
+    },
+    {
+      "seed": 50005,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "555c667379a7703643362f3e4ed1adbe07dfc31dab0ab76f022948cd60de011e",
+      "sha256": "1ce27c5953b2dbcbce9e41a63d37f3e75e34d30796e79a13a25c8c2a591d02f9",
+      "seconds": 3.218507800003863,
+      "process": 37564
+    },
+    {
+      "seed": 50006,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "a50607782f4f9e4096c812e34ab0879f62cfeeeb17a429e7f91517a0fe587fe1",
+      "sha256": "a85d2cf1654969d963af7e546d2a6edb0fb27749244271221e57a9b25f830fe6",
+      "seconds": 3.022801900006016,
+      "process": 37564
+    },
+    {
+      "seed": 50007,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "d1d83d37f1c4e8d1dd7611581374e0dd5cf3582f3961be4b1a3b4cbf0ddfc2af",
+      "sha256": "7dab63acc9edecc8974a3080fff3450ba7c552970d215f34626984fb196b1be1",
+      "seconds": 3.546459200006211,
+      "process": 37564
+    },
+    {
+      "seed": 50008,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "81652250594f5ad3b8e4c998ac22aad9dff83e78857108aca1c33c09f00e72dc",
+      "sha256": "1e2da04e79f025fdd98197d7fbd7b0b1527505fe8293c62ce2ad807c0a866c63",
+      "seconds": 3.5596423000097275,
+      "process": 37564
+    },
+    {
+      "seed": 50009,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "586ee8d894f8e2d80192f3427aa2d845029cb3c28a038e39775cce03caf62d10",
+      "sha256": "7adc67700cd27e7fd8e207ac2ade91566907979ae9dd13b39a1a9e31dd620454",
+      "seconds": 3.388870599999791,
+      "process": 37564
+    },
+    {
+      "seed": 50010,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "affe9304bb05e543b2aec686229baa9ed5b5fd1839f5f6aeae756814f024f8bb",
+      "sha256": "4664cf1663d79fb812f2a4a3debf4445f97ac80690b4a5453d6e5fcdf7483a2e",
+      "seconds": 3.7322898999991594,
+      "process": 37564
+    },
+    {
+      "seed": 50011,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "698842456e268305bc4944549cd1ce54c1bc37147a98d693509bfc7d42e8ffaa",
+      "sha256": "77b41f5558c0dfe5147e299420d7ecd8bc3660fc1fe362cd3a72b6b0621d7814",
+      "seconds": 3.341280300010112,
+      "process": 37564
+    },
+    {
+      "seed": 50012,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "3fae4024af55608d033d7ebf220462f31f0ffce8c09b178f1671dcf9e0a18b12",
+      "sha256": "caf4d716e0f090f89af8853bdfff8eb7988738de03d84397f3112fff81787a17",
+      "seconds": 3.547273899996071,
+      "process": 37564
+    },
+    {
+      "seed": 50013,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "bf81306882dac8c5d5f2c35b25678cb225c38c2d6a000f1be31672b7f9c5940a",
+      "sha256": "07213ac642bbb2baac542587a70a283053cfd26658f33bb3b9a323573270bd19",
+      "seconds": 3.2509373999928357,
+      "process": 37564
+    },
+    {
+      "seed": 50014,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "9cde6829389cfe7368cf6c403078f7580a2c02c575acb230d00f55a46d5d6e9c",
+      "sha256": "4baf048e39978df7ec60628c57693a300a12a4e128cf2684fbda20c15beaaf43",
+      "seconds": 3.4655842000065604,
+      "process": 37564
+    },
+    {
+      "seed": 50015,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "97b2da4633fe907e5b2347250789c4db5d33c5a44cb625d73e511645c7239e49",
+      "sha256": "d78a9395906ab624faccc35e3648306e02179c902b50610849cc54f93a0d8b46",
+      "seconds": 4.065218999996432,
+      "process": 37564
+    },
+    {
+      "seed": 50016,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "9a4925d07eb2e5753c4074f2a9b9554d425463dbd4f1c78a5e3312ed91343a39",
+      "sha256": "28d3b4a480b8576b9857031746a4bf51b1516d267b9018c70660339d0fc43fb3",
+      "seconds": 3.9407082999969134,
+      "process": 37564
+    },
+    {
+      "seed": 50017,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "3287f8a311cbbce8ea5785a80e4ae4d95f30c43a29f2786e4b9620fd443b7b1d",
+      "sha256": "766c60826a2e8b094a4f4a46ff22c370406ff560a5a12758923f66267910a88e",
+      "seconds": 4.0254235999891534,
+      "process": 37564
+    },
+    {
+      "seed": 50018,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "99dda266036ed9a14134b25aae0e6c4d03e5c49b6463d6170b20aa028d5a68f2",
+      "sha256": "d7082b3daf6901964ed4fe521c2ba488a66b0ac77ced6dbc96c831e38bcdb795",
+      "seconds": 3.9874620999908075,
+      "process": 37564
+    },
+    {
+      "seed": 50019,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "89b744d6bb0bd1ee82389a228f7f5fa83e0bc7dc0407e224fba96d410b405aa1",
+      "sha256": "045abc10a9de97e567d60bfb54e5b8b73bbfc1eefb521d980dfe3209444b6dd2",
+      "seconds": 3.8468070999952033,
+      "process": 37564
+    },
+    {
+      "seed": 50020,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "c4e8c64129f813e41d8b5919be2959e8d412e31316e53ead449c2ad7fc2d82e3",
+      "sha256": "eb8fbe7886b81d2f50f316136e8aae056187e38ae792bc98ed364117a1c79275",
+      "seconds": 3.8281123000051593,
+      "process": 37564
+    },
+    {
+      "seed": 50021,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "3dd0502d859f927ea0a8a39e2b4dd269b674fc09cabb0fa9d4b380aa25a71767",
+      "sha256": "01180bb089ea630cc8237dfb245cd777762ac202d59823282e8f2924c92bba6a",
+      "seconds": 3.9613210999959847,
+      "process": 37564
+    },
+    {
+      "seed": 50022,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "8f7807e7508226e40a08363a83a890f8f40c14be9f97dde0d28d76b824dc1f76",
+      "sha256": "2639e9c38e4abb7945b493ac8d273e08b059cac9de6ae17fb4d7751eac7cb3ed",
+      "seconds": 3.642279599996982,
+      "process": 37564
+    },
+    {
+      "seed": 50023,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "a1905fef30fbee190f1474e0d5eee46a686a7ef1530e6ecd6b8a73962374406b",
+      "sha256": "f1a3f1e815f43213f6d31bbc334283125eca9ffb0ccc9dcebc6130ca231fb50d",
+      "seconds": 3.84776079999574,
+      "process": 37564
+    },
+    {
+      "seed": 50024,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "066e4a62feb044e0ac6d1d36369e6efab41441fa0167586c702e793d434b0d77",
+      "sha256": "870488af3c6c70fc18c100f767936044daad797828e656be8f33f3ff1df47b14",
+      "seconds": 3.975214199992479,
+      "process": 37564
+    },
+    {
+      "seed": 50025,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "35a7d502c3619669f07b16199226e52595671a5df26cc138dcb47e991e284fa0",
+      "sha256": "c09ebc46b1136c63423d17eea3efa765cf3bc10a51c2f076cd49a436521e3181",
+      "seconds": 4.013838900005794,
+      "process": 37564
+    },
+    {
+      "seed": 50026,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "7baec9a464ca9dd8e3434c0c37fd8c134a82d3f5d702ad42bedbb28a95da64b8",
+      "sha256": "6e7caefa7b542d7cda6489f4525607deb7cd1f7de101b2c790ee38a9750e2c51",
+      "seconds": 3.871489199998905,
+      "process": 37564
+    },
+    {
+      "seed": 50027,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "2849c881932e3e53e9ffc06547e60de372479686999b6dd426548377380d6fc2",
+      "sha256": "c2a43d2efa91356a604a8dddf791db5e51e28fb2d1913cbe49baed3ff32ffcc2",
+      "seconds": 3.857692199992016,
+      "process": 37564
+    },
+    {
+      "seed": 50028,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "490649f83364686c088b2c5de06254f674c71ec3c962f4fad0dde378a8f1d49d",
+      "sha256": "1b254eadc50db4a3fb3d5edf10be1e288c66e903d9cd809497e10a6c067b0bc3",
+      "seconds": 3.813865699994494,
+      "process": 37564
+    },
+    {
+      "seed": 50029,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "71559ddbe213eed02cf170cfffb32e7fd3007fd2d4382488fbd219a27e5b6159",
+      "sha256": "1bcd74005ded643bedf04628e830f832f518e2046f1e9d26c1d89a31824dc1f8",
+      "seconds": 3.6913674999959767,
+      "process": 37564
+    },
+    {
+      "seed": 50030,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "0cadc0e094af4f500ee56e09b9ee991dd3c71189e5f94b29943e6dbd7f4d0118",
+      "sha256": "bc77192e1fcd2b0a370f05b4caabbe3e9d70b21add294dcf9cb17ac992e3866b",
+      "seconds": 3.7831979999900796,
+      "process": 37564
+    },
+    {
+      "seed": 50031,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "dc4ab82954d0395691c2fc83510ec21db2c710271c7ed91333c4094a50631aec",
+      "sha256": "cbfecc9f07b0a9d2cc36fc9de1baeb8062784926626989f839fd91839f4fadce",
+      "seconds": 3.7348720000009052,
+      "process": 37564
+    },
+    {
+      "seed": 50032,
+      "status": "success",
+      "attempt": 1,
+      "training_sha256": "fd4b228140aef8f0d45375013ac1dc26f530e94af0fc4bd5b7795b9f2fce9be0",
+      "sha256": "47ed281d217978f903cf2b17f383f42fc3abc7e69e017fcbd2e8f87272fe3d51",
+      "seconds": 3.3139938000094844,
+      "process": 37564
+    }
+  ],
+  "successes": 32,
+  "failures": 0,
+  "elapsed_s": 151.80869249999523,
+  "completed": "2026-12-22T05:53:11.337+00:00"
+}

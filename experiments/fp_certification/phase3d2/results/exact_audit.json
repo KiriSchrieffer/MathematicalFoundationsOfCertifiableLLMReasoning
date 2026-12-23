@@ -1,0 +1,6827 @@
+{
+  "scope": "Post hoc per-claim validation only. Repeated visits are not independent inputs.",
+  "rerun": "python -B -m experiments.fp_certification.phase3d2.exact_audit --output FRESH.json",
+  "sources": {
+    "experiment.py": "bd7501eb79e8f1958db8ecf15dd4376b78e34b3086d697f6077d0d480de4ddab",
+    "cells.py": "d00c1fd753f14e08dc47e8ea9cb9272c49d253dfcc3855a0af20863ea2cb73fa",
+    "half.py": "26f45f81cee49f19bbee712673010cb12a09379234d3df36a8897114beec31f5",
+    "forest.py": "dadff36e1ff6f30c558a48615c5291f1c6a00f2a2def975b553c74acbe43393c",
+    "audit.py": "a9486695c7b0a40452951dd679409e0af77827a9109c67fdb2babf4ccf03f3a0",
+    "../phase3c/checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "../phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "../phase3d/coeff.py": "306aa7bd712e13b10485e39ade0fc5bb28a57002749d78f54c13621f57122006",
+    "../phase3d/layout.py": "3c11c2c3aaf8727d687a644be8d2006886cd7eb1a7f67a6d9202dac0a444151a",
+    "../phase3d/domains.py": "cee12cbc01e5162ed1d3dcc962258e34c86f3b4a8ed4931cf28bff5c505daaa0",
+    "../phase3c/propose.py": "c8176e24da2cc8b8bbe7a96610c206936ce79445a737bdc33fa2247a3d44bf70",
+    "exact_audit.py": "c0ee7b73ed9263ae9817af6f3bc170d791952a37285fa89b215252e2987767f8",
+    "../preflight.py": "6f855e418151a5b37732659eab5b2679f2099d7208e1231a67fa52e1284684d5"
+  },
+  "models": [
+    {
+      "seed": 123,
+      "model_sha256": "9dd708a112d3d80b3d1b5205fa328c2eaff387f9d75b89c742aad7fbefb0c482",
+      "policies": {
+        "middle": {
+          "ledger_sha256": "2aa46aa75b48a6ee18bb585f283bb08bb6d705c1d09c56426f6952c49506acad",
+          "proof_calls": 131,
+          "rival_claims": 131,
+          "visits": 200,
+          "distinct_inputs": 86,
+          "rival_visits": 200,
+          "exact_F4_rival_visits": 12600,
+          "max_projected_gap_floor44": 17,
+          "additional_path_cells": 132,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 131,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 126,
+                "visits": 189,
+                "multi_groups": 47,
+                "multi_visits": 110
+              },
+              "unique": 81,
+              "net": 79,
+              "net_origin_groups": 34,
+              "net_multi_groups": 31,
+              "net_multi_inputs": 76,
+              "net_single_inputs": 3,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 3644,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                18
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -551114062371269292973,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 5094,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                22
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -817845511865107355328,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 9753,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                48
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -496003717711878278516,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12721,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454650435,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12722,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454674927,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12723,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12724,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232459608156,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12725,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232477887802,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12726,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520237539921723,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12727,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520345808232675,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12728,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753525431366361832,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12729,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753554719468471072,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12730,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753427660319396510,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12731,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328758094747813003535,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12732,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328791812882329805022,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12733,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329454532139899340481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12734,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -331512686746588773825,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12735,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -518959277688083240391,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12737,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099972,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12738,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818083636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12739,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818125858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12740,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339823249247,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12741,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339843324039,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12742,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971344388480382,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12743,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971458062503414,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12744,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970827032722481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12745,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995009881622081403,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12746,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994904611070018499,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12747,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995916794087429892,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12748,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148012572941946123581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12749,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148276698090469592291,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12750,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -151010553103036544305,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12751,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12752,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -301372697976792688456,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 20542,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                18
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -551114062371269292973,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 23290,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                22
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -817845511865107355328,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 32485,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                48
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -496003717711878278516,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38325,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454650435,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38326,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454649761,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38327,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454643617,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38328,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454674927,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38329,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454084666,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38330,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38331,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232459608156,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38332,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232438032224,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38333,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232477887802,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38334,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520231111180127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38335,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520237539921723,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38336,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520223378517922,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38337,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520260060574895,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38338,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520345808232675,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38339,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753519826522796395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38340,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753525431366361832,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38341,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753518044167757701,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38342,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753554719468471072,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38343,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753427660319396510,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38344,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753395650016718840,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38345,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328754391076672782564,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38346,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328758094747813003535,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38347,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328770339936289401010,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38348,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328791812882329805022,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38349,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328727804893256917821,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38350,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329454532139899340481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38351,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -331512686746588773825,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38352,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -308475126744501033437,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38353,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -518959277688083240391,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38354,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -516255979628734370788,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38357,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099972,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38358,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099471,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38359,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818083636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38360,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818080758,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38361,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818125858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38362,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817830740,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38363,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339811253581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38364,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339823249247,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38365,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339795335026,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38366,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339843324039,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38367,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971336306974028,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38368,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971344388480382,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38369,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971328780231634,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38370,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971458062503414,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38371,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970402184261764,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38372,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970827032722481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38373,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994977118258590023,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38374,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995009881622081403,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38375,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994904611070018499,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38376,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994855421904128955,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38377,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994806340265093463,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38378,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995916794087429892,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38379,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147999335537856160912,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38380,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148012572941946123581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38381,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148032456313575019682,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38382,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148276698090469592291,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38383,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148755637807363241898,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38384,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -151010553103036544305,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38385,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -123851305446617788893,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38386,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38387,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -301372697976792688456,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69689,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454598902,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69690,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454649761,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69691,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454644346,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69692,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454674927,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69693,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69694,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232449790155,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69695,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520231111180127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69696,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520229490716230,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69697,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520345808232675,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69698,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753519454299178346,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69699,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753554719468471072,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69700,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753465987398418527,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69701,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328750201206430172476,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69702,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328758094747813003535,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69703,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329005740956468591694,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69704,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329454532139899340481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69705,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -46329765617983382020,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69706,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -516255979628734370788,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69707,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818025885,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69708,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099471,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69709,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817348001,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69710,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817830740,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69711,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339843324039,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69712,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971338186601515,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69713,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971367239769461,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69714,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971458062503414,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69715,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994968006447884108,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69716,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995009881622081403,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69717,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995916794087429892,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69718,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147990407978231439664,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69719,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147953060632389100136,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69720,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148276698090469592291,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 69721,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            }
+          ]
+        },
+        "signal": {
+          "ledger_sha256": "19a6df3c52d1b959c6803212f23209a3b05edac974a75713607a55b3ec149bea",
+          "proof_calls": 131,
+          "rival_claims": 131,
+          "visits": 200,
+          "distinct_inputs": 86,
+          "rival_visits": 200,
+          "exact_F4_rival_visits": 12600,
+          "max_projected_gap_floor44": 17,
+          "additional_path_cells": 132,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 131,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 126,
+                "visits": 189,
+                "multi_groups": 47,
+                "multi_visits": 110
+              },
+              "unique": 81,
+              "net": 79,
+              "net_origin_groups": 34,
+              "net_multi_groups": 31,
+              "net_multi_inputs": 76,
+              "net_single_inputs": 3,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 128,
+                "visits": 195,
+                "multi_groups": 49,
+                "multi_visits": 116
+              },
+              "unique": 83,
+              "net": 79,
+              "net_origin_groups": 33,
+              "net_multi_groups": 32,
+              "net_multi_inputs": 78,
+              "net_single_inputs": 1,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 3644,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                18
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -551114062371269292973,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 5094,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                22
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -817845511865107355328,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 9753,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                48
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -496003717711878278516,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12721,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454650435,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12722,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454674927,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12723,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12724,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232459608156,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12725,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232477887802,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12726,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520237539921723,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12727,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520345808232675,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12728,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753525431366361832,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12729,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753554719468471072,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12730,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753427660319396510,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12731,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328758094747813003535,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12732,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328791812882329805022,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12733,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329454532139899340481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12734,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -331512686746588773825,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12735,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -518959277688083240391,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12737,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099972,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12738,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818083636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12739,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818125858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12740,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339823249247,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12741,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339843324039,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12742,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971344388480382,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12743,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971458062503414,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12744,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970827032722481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12745,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995009881622081403,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12746,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994904611070018499,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12747,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995916794087429892,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12748,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148012572941946123581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12749,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148276698090469592291,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12750,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -151010553103036544305,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12751,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 12752,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -301372697976792688456,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 20541,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                18
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -551114062371269292973,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 23289,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                22
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -817845511865107355328,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 32485,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                48
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -496003717711878278516,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38325,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454650435,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38326,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454649761,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38327,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454674927,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38328,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454644346,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38329,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454084666,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38330,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38331,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232459608156,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38332,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232438032224,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38333,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232477887802,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38334,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520231111180127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38335,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520237539921723,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38336,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520223378517922,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38337,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520345808232675,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38338,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520260060574895,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38339,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753525431366361832,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38340,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753519826522796395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38341,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753554719468471072,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38342,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753518044167757701,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38343,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753427660319396510,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38344,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753395650016718840,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38345,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328758094747813003535,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38346,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328754391076672782564,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38347,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328791812882329805022,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38348,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328770339936289401010,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38349,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329454532139899340481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38350,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329005740956468591694,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38351,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -331512686746588773825,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38352,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -308475126744501033437,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38353,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -518959277688083240391,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38354,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -516255979628734370788,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38357,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099972,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38358,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099471,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38359,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818083636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38360,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818080758,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38361,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818125858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38362,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817830740,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38363,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339823249247,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38364,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339811253581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38365,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339843324039,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38366,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339795335026,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38367,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971344388480382,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38368,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971336306974028,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38369,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971458062503414,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38370,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971367239769461,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38371,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970827032722481,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38372,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994970402184261764,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38373,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995009881622081403,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38374,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994977118258590023,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38375,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994904611070018499,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38376,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994855421904128955,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38377,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147995916794087429892,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38378,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994806340265093463,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38379,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148012572941946123581,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38380,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147999335537856160912,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38381,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148276698090469592291,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38382,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148032456313575019682,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38383,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -151010553103036544305,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38384,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148755637807363241898,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38385,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 38387,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -301372697976792688456,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68313,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454598902,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68314,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454649761,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68315,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454643617,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68316,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454644346,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68317,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232454441502,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68318,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520232449790155,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68319,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520231111180127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68320,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520229490716230,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68321,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753520260060574895,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68322,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753519454299178346,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68323,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753518044167757701,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68324,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328753465987398418527,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68325,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328754391076672782564,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68326,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328750201206430172476,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68327,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -329005740956468591694,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68328,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -328727804893256917821,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68329,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -516255979628734370788,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68330,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -46329765617983382020,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68331,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818025885,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68332,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339818099471,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68333,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817348001,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68334,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339817830740,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68335,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971339795335026,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68336,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971338186601515,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68337,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971367239769461,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68338,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994971328780231634,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68339,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994977118258590023,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68340,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994968006447884108,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68341,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147994806340265093463,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68342,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147990407978231439664,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68343,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -148032456313575019682,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68344,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -147953060632389100136,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68345,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -360229549634866138741,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 68346,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                46
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -123851305446617788893,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            }
+          ]
+        }
+      },
+      "dual_forward_inputs": 86,
+      "common_gains": 79
+    },
+    {
+      "seed": 17194,
+      "model_sha256": "4cf9a5f212147d50318a357382c62bfea6d7d41933ea152602c94af3bbaa35f0",
+      "policies": {
+        "middle": {
+          "ledger_sha256": "6e8c43b925c0dc79d4a04948672a7c78838b7e1b9dac23b95dcb837b7a06c08f",
+          "proof_calls": 48,
+          "rival_claims": 48,
+          "visits": 75,
+          "distinct_inputs": 30,
+          "rival_visits": 75,
+          "exact_F4_rival_visits": 4725,
+          "max_projected_gap_floor44": 19,
+          "additional_path_cells": 46,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 48,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 2788,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 2789,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3810,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456354767984909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3811,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352081580366,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3812,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3813,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456716736232839,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3814,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461894908515128,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3815,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435651199828986007,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3816,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357544532127896022930,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3817,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357871638611452190964,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7434,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                34
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -567298196660092763185,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 7934,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435670620311812269,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7935,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7936,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7937,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -269348182634114736635,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9948,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456351734059636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9949,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456354767984909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9950,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456351995482025,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9951,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352081580366,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9952,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352047067278,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9953,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9954,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456377879031401,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9955,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456716736232839,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9956,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435455908724868475,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9957,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461894908515128,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9958,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435651199828986007,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9959,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435450969897815147,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9960,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357373416393954931656,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9961,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357544532127896022930,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9962,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -356938255633927449672,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9963,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357871638611452190964,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 13924,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                34
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -567298196660092763185,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 14758,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435670620311812269,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14759,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357434762025384249229,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14760,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357442682256408394822,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14761,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14762,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14763,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -370575699966481307280,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14764,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -269348182634114736635,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14765,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -137998737428928272065,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16900,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456354767984909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16901,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352494482193,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16902,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456377384329909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16903,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16904,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461159237730507,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16905,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461894908515128,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16906,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357544532127896022930,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16907,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357213392940917666009,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            }
+          ]
+        },
+        "signal": {
+          "ledger_sha256": "11c5f3ec38da728d9bfc4e218f4710ef5dc7ef4b577b7e24003ff28a01380136",
+          "proof_calls": 47,
+          "rival_claims": 47,
+          "visits": 73,
+          "distinct_inputs": 29,
+          "rival_visits": 73,
+          "exact_F4_rival_visits": 4599,
+          "max_projected_gap_floor44": 19,
+          "additional_path_cells": 46,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 47,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 46,
+                "visits": 72,
+                "multi_groups": 18,
+                "multi_visits": 44
+              },
+              "unique": 28,
+              "net": 28,
+              "net_origin_groups": 10,
+              "net_multi_groups": 10,
+              "net_multi_inputs": 28,
+              "net_single_inputs": 0,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 2788,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 2789,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3810,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456354767984909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3811,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352081580366,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3812,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3813,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456716736232839,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3814,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461894908515128,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3815,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435651199828986007,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3816,
+              "depth": 0,
+              "size": 3,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357544532127896022930,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 3817,
+              "depth": 0,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357871638611452190964,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7934,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7935,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435670620311812269,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7936,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 7937,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -269348182634114736635,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9948,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456354767984909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9949,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352494482193,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9950,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456351995482025,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9951,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352081580366,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9952,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456377384329909,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9953,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9954,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456716736232839,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9955,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456377879031401,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9956,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461894908515128,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9957,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461159237730507,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9958,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435651199828986007,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9959,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435450969897815147,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9960,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357544532127896022930,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9961,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357373416393954931656,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9962,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357871638611452190964,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 9963,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -356938255633927449672,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 13661,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                34
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -567298196660092763185,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 14352,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357445800644231102607,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14353,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357442682256408394822,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14354,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435670620311812269,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14355,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357434762025384249229,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14356,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -378738972256288215395,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14357,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -370575699966481307280,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14358,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -269348182634114736635,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 14359,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -137998737428928272065,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16142,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456351734059636,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16143,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352494482193,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16144,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456386661778330,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16145,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435456352047067278,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16146,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435461159237730507,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16147,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357435455908724868475,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16148,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357373416393954931656,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 16149,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                36
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -357213392940917666009,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            }
+          ]
+        }
+      },
+      "dual_forward_inputs": 30,
+      "common_gains": 28
+    },
+    {
+      "seed": 1951,
+      "model_sha256": "9073762f357ee9a99e132e22fb3c9b707332b437eee9d83a1ff67e76584fdfb4",
+      "policies": {
+        "middle": {
+          "ledger_sha256": "02a6fd69f2666077b02916e96909b2c977e476896143e8a9e3b8a9e13c759568",
+          "proof_calls": 21,
+          "rival_claims": 21,
+          "visits": 39,
+          "distinct_inputs": 21,
+          "rival_visits": 39,
+          "exact_F4_rival_visits": 2457,
+          "max_projected_gap_floor44": 10,
+          "additional_path_cells": 29,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 21,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 11,
+                "visits": 18,
+                "multi_groups": 4,
+                "multi_visits": 11
+              },
+              "unique": 12,
+              "net": 7,
+              "net_origin_groups": 7,
+              "net_multi_groups": 2,
+              "net_multi_inputs": 2,
+              "net_single_inputs": 5,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 11,
+                "visits": 18,
+                "multi_groups": 4,
+                "multi_visits": 11
+              },
+              "unique": 12,
+              "net": 7,
+              "net_origin_groups": 7,
+              "net_multi_groups": 2,
+              "net_multi_inputs": 2,
+              "net_single_inputs": 5,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 7,
+                "visits": 7,
+                "multi_groups": 0,
+                "multi_visits": 0
+              },
+              "unique": 7,
+              "net": 7,
+              "net_origin_groups": 7,
+              "net_multi_groups": 0,
+              "net_multi_inputs": 0,
+              "net_single_inputs": 7,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 11,
+                "visits": 18,
+                "multi_groups": 4,
+                "multi_visits": 11
+              },
+              "unique": 12,
+              "net": 7,
+              "net_origin_groups": 7,
+              "net_multi_groups": 2,
+              "net_multi_inputs": 2,
+              "net_single_inputs": 5,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 7143,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -621210887612285706127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 30387,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -621210887612285706127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 30390,
+              "depth": 1,
+              "size": 2,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -977208399736943404685,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 49441,
+              "depth": 1,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -423288758510023489866,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 66518,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -621210887612285706127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 66522,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -977208399736943404685,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 92736,
+              "depth": 2,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -423288758510023489866,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 102533,
+              "depth": 3,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774156737127434399955,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 102535,
+              "depth": 3,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774062654674866269440,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 102541,
+              "depth": 3,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -772776903239661028342,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 102543,
+              "depth": 3,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -785219326293910037345,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 102582,
+              "depth": 3,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -423288758510023489866,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116135,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774156737127434399955,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116136,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -773783932265941171743,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 116139,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -773779089663349110858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116140,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774062654674866269440,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 116151,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -772776903239661028342,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116152,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -772264435750347345080,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116155,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -757425053933403264461,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 116156,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -785219326293910037345,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 116197,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -857748126593455528112,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            }
+          ]
+        },
+        "signal": {
+          "ledger_sha256": "2f848deb70091821b0017227901226418dc48bd9a6486a7c393942d57ace42b8",
+          "proof_calls": 16,
+          "rival_claims": 16,
+          "visits": 40,
+          "distinct_inputs": 19,
+          "rival_visits": 40,
+          "exact_F4_rival_visits": 2520,
+          "max_projected_gap_floor44": 10,
+          "additional_path_cells": 13,
+          "projection_only": 0,
+          "exact_F4_nonpositive": 16,
+          "methods": {
+            "uniform": {
+              "direct": {
+                "groups": 5,
+                "visits": 8,
+                "multi_groups": 1,
+                "multi_visits": 4
+              },
+              "unique": 7,
+              "net": 4,
+              "net_origin_groups": 4,
+              "net_multi_groups": 1,
+              "net_multi_inputs": 1,
+              "net_single_inputs": 3,
+              "lost_vs_combined": 0
+            },
+            "coupled": {
+              "direct": {
+                "groups": 5,
+                "visits": 8,
+                "multi_groups": 1,
+                "multi_visits": 4
+              },
+              "unique": 7,
+              "net": 4,
+              "net_origin_groups": 4,
+              "net_multi_groups": 1,
+              "net_multi_inputs": 1,
+              "net_single_inputs": 3,
+              "lost_vs_combined": 0
+            },
+            "ranged": {
+              "direct": {
+                "groups": 4,
+                "visits": 4,
+                "multi_groups": 0,
+                "multi_visits": 0
+              },
+              "unique": 4,
+              "net": 4,
+              "net_origin_groups": 4,
+              "net_multi_groups": 0,
+              "net_multi_inputs": 0,
+              "net_single_inputs": 4,
+              "lost_vs_combined": 0
+            },
+            "weighted": {
+              "direct": {
+                "groups": 5,
+                "visits": 8,
+                "multi_groups": 1,
+                "multi_visits": 4
+              },
+              "unique": 7,
+              "net": 4,
+              "net_origin_groups": 4,
+              "net_multi_groups": 1,
+              "net_multi_inputs": 1,
+              "net_single_inputs": 3,
+              "lost_vs_combined": 0
+            }
+          },
+          "mixing_only_net": 0,
+          "per_call": [
+            {
+              "index": 7143,
+              "depth": 0,
+              "size": 4,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -621210887612285706127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": false,
+                "weighted": true
+              }
+            },
+            {
+              "index": 30387,
+              "depth": 1,
+              "size": 1,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -621210887612285706127,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 66118,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                35
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -977208399736943404685,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 91536,
+              "depth": 2,
+              "size": 6,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774156737127434399955,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 91540,
+              "depth": 2,
+              "size": 5,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -785219326293910037345,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 91566,
+              "depth": 2,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -423288758510023489866,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 100859,
+              "depth": 3,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774156737127434399955,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 100860,
+              "depth": 3,
+              "size": 3,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -773779089663349110858,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 100867,
+              "depth": 3,
+              "size": 4,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -785219326293910037345,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 114111,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774156737127434399955,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 114112,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -774062654674866269440,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 114113,
+              "depth": 4,
+              "size": 1,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -773779089663349110858,
+              "passes": {
+                "uniform": true,
+                "coupled": true,
+                "ranged": true,
+                "weighted": true
+              }
+            },
+            {
+              "index": 114114,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -773769562846084506326,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 114127,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -785219326293910037345,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 114128,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -772264435750347345080,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            },
+            {
+              "index": 114166,
+              "depth": 4,
+              "size": 2,
+              "rivals": [
+                21
+              ],
+              "F4_exact_sign": -1,
+              "F4_floor80": -857748126593455528112,
+              "passes": {
+                "uniform": false,
+                "coupled": false,
+                "ranged": false,
+                "weighted": false
+              }
+            }
+          ]
+        }
+      },
+      "dual_forward_inputs": 22,
+      "common_gains": 4
+    }
+  ],
+  "totals": {
+    "proof_calls": 394,
+    "rival_claims": 394,
+    "visits": 627,
+    "rival_visits": 627,
+    "exact_F4_rival_visits": 39501,
+    "projection_only": 0,
+    "dual_forward_inputs": 138,
+    "dual_forward_logits": 8832
+  }
+}

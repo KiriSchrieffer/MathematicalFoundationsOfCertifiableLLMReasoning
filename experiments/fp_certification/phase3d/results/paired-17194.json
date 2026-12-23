@@ -1,0 +1,1933 @@
+{
+  "seed": 17194,
+  "sources": {
+    "compare.cpp": "ac5374fd0c0e35b0240a64d6c57b9433673588f8785ab9d91194c9a627c6eb48",
+    "coeff.py": "306aa7bd712e13b10485e39ade0fc5bb28a57002749d78f54c13621f57122006",
+    "tables.py": "9a477b193b05fee0d80c8aadcc6b65a68ce438259db1b2a2e3f648d9b0f09160",
+    "layout.py": "3c11c2c3aaf8727d687a644be8d2006886cd7eb1a7f67a6d9202dac0a444151a",
+    "domains.py": "cee12cbc01e5162ed1d3dcc962258e34c86f3b4a8ed4931cf28bff5c505daaa0",
+    "real.py": "8c3e58882cd6f3bd408ba219c1d7a0508237809050ef1bc8de6be2d7d3605c43",
+    "engine.py": "3fdf10e9cc410f21b788bcb9762b57aa1762f4ae7351bfcc68f4ea8e3afb4673",
+    "run.py": "192895a7633dc3e3a260c01c44ab0c9205f960bdf07c38e5b0c6fb7366c29783",
+    "oracle.py": "600bd6d5dce852bd23d0bcd9de435133fa3b22ee0ce49be1658106164efcecd4",
+    "analysis.py": "a48d32252b48526f605fbbf081abdd5d75d3f3d31dba5ae9d393aaaa46fcfabd",
+    "plan.md": "9710e2daed6ae06ee971fde454255162aa3d05698149cd3419e9b5e2ccd933fa",
+    "../phase3c/checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "../phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "../phase3c/propose.py": "c8176e24da2cc8b8bbe7a96610c206936ce79445a737bdc33fa2247a3d44bf70"
+  },
+  "compiler": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-shared",
+      "-static"
+    ]
+  },
+  "python": "3.12.10",
+  "numpy": "1.26.4",
+  "common": [
+    {
+      "coeff": 3.6193750999955228,
+      "real": 0.6873667000036221,
+      "exponent": 10.093860299995868,
+      "total": 14.400602499998058
+    },
+    {
+      "coeff": 3.6265493000100832,
+      "real": 0.642952599999262,
+      "exponent": 10.315304100004141,
+      "total": 14.584806300001219
+    }
+  ],
+  "archive_s": 0.07114569999976084,
+  "peak_bytes": 323022848,
+  "budget_per_model_method_partition_s": 300,
+  "memory_limit_bytes": 4294967296,
+  "npz_sha256": "f2ebf5fae46e8550c066fdbb6f1e8afcf971502df653b806c7d1de1b20d21f2e",
+  "results": {
+    "in": {
+      "layout_sha256": "4c57ae8c052fe67f3de0d7cd5390116a4af3a0059d29a06f8cb120918d3de3a2",
+      "layout_s": [
+        0.09388470000703819,
+        0.11172080000687856
+      ],
+      "methods": {
+        "F4": {
+          "section_s": [
+            0.3620647000061581,
+            0.37164760001178365
+          ],
+          "warm_s": [
+            0.36023910000221804,
+            0.36608829999750014,
+            0.3634795999969356,
+            0.36240169999655336,
+            0.37711850000778213
+          ],
+          "sha256": "c1526a8e512f23bf2470b01270bee6ece99a006f71d6c70ab57928b700a33247",
+          "paired_s": 29.995872300030896,
+          "warm_median_s": 0.3634795999969356
+        },
+        "F3": {
+          "section_s": [
+            0.6769084000115981,
+            0.6807297000050312
+          ],
+          "warm_s": [
+            0.6717693999962648,
+            0.6739411000016844,
+            0.673365399998147,
+            0.6770525000029011,
+            0.6772714999970049
+          ],
+          "sha256": "244cd7993bfad260491417fba7a2290f29a33042226193434223cc98aaec3787",
+          "paired_s": 30.619798100029584,
+          "warm_median_s": 0.6739411000016844
+        },
+        "F1": {
+          "section_s": [
+            0.25362699999823235,
+            0.24947519999113865
+          ],
+          "warm_s": [
+            0.24224420000973623,
+            0.2476427999936277,
+            0.24155560000508558,
+            0.24426609999500215,
+            0.24494760000379756
+          ],
+          "sha256": "6a0087a8f689097cfc42926efb5a4e9be6606e4ad2ed201235c2bd638f595bbf",
+          "paired_s": 29.765262200002326,
+          "warm_median_s": 0.24426609999500215
+        },
+        "F2": {
+          "section_s": [
+            0.6192202000092948,
+            0.617967400001362
+          ],
+          "warm_s": [
+            0.6141054000036092,
+            0.6160687000083271,
+            0.6122159999940777,
+            0.6111442999972496,
+            0.6165777999995044
+          ],
+          "sha256": "c173d285dbda626587c5288c87ace6669c8a73b51e499814c8ea220de2c90a69",
+          "paired_s": 30.49934760002361,
+          "warm_median_s": 0.6141054000036092
+        }
+      },
+      "branches": 12048,
+      "tightness": {
+        "groups": 6084,
+        "strictly_tighter": 4986,
+        "beyond_grid_error": 3247,
+        "max_delta_ticks": 300011266,
+        "max_index": 5756,
+        "median_delta_ticks": 10356230.0,
+        "possible_border": {
+          "F3": [],
+          "F4": []
+        }
+      },
+      "oracle": {
+        "groups": 4,
+        "inputs": 205,
+        "branches": 7,
+        "checked_rival_bounds": 1008,
+        "scalar_probes": 13,
+        "cases": [
+          {
+            "index": 5,
+            "inputs": 30,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 719,
+            "inputs": 99,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 1813,
+            "inputs": 75,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 2976,
+            "inputs": 1,
+            "branches": 1,
+            "probes": 1
+          }
+        ]
+      }
+    },
+    "out": {
+      "layout_sha256": "5159fc56afde958456f96b26d8c78ef835b1c0fbfbe947225200d402b3aad55f",
+      "layout_s": [
+        0.023860699991928414,
+        0.04229290000512265
+      ],
+      "methods": {
+        "F3": {
+          "section_s": [
+            0.33699320000596344,
+            0.33684119999816176
+          ],
+          "warm_s": [
+            0.3375881000101799,
+            0.348214999990887,
+            0.3449703999940539,
+            0.3434598999883747,
+            0.32638689999294
+          ],
+          "sha256": "654ac23f46105574b7642d3eb26622dfa959317fcd794ecc1542077d40b82011",
+          "paired_s": 29.796542500000214,
+          "warm_median_s": 0.3434598999883747
+        },
+        "F4": {
+          "section_s": [
+            0.18528849999711383,
+            0.1951468999905046
+          ],
+          "warm_s": [
+            0.18667999999888707,
+            0.1873034999880474,
+            0.18641979999665637,
+            0.189767199990456,
+            0.18913230000180192
+          ],
+          "sha256": "a1ec8f72f3f330dd4ff8bfcebebc48ed4872c3de1ce276f849fdd2824fcb9296",
+          "paired_s": 29.503143499983707,
+          "warm_median_s": 0.1873034999880474
+        },
+        "F1": {
+          "section_s": [
+            0.12375250000332016,
+            0.12436869999510236
+          ],
+          "warm_s": [
+            0.12184939999133348,
+            0.12382300000172108,
+            0.13000900000042748,
+            0.12447850000171456,
+            0.12525099999038503
+          ],
+          "sha256": "8078f63826e9e573c03ec5080ea87be7d4e8377aabf3abd23d8bed189efed8af",
+          "paired_s": 29.37082929999451,
+          "warm_median_s": 0.12447850000171456
+        },
+        "F2": {
+          "section_s": [
+            0.3133586999902036,
+            0.3091110999957891
+          ],
+          "warm_s": [
+            0.31468739999399986,
+            0.3113162000081502,
+            0.31120900000678375,
+            0.3146247999975458,
+            0.3122545999940485
+          ],
+          "sha256": "559434b00cb4d906c68e30d143ac87e424ecb303bb2bf008c2f34da40125115c",
+          "paired_s": 29.74517789998208,
+          "warm_median_s": 0.3122545999940485
+        }
+      },
+      "branches": 6634,
+      "tightness": {
+        "groups": 2267,
+        "strictly_tighter": 1720,
+        "beyond_grid_error": 864,
+        "max_delta_ticks": 578589637,
+        "max_index": 856,
+        "median_delta_ticks": 7.0,
+        "possible_border": {
+          "F3": [],
+          "F4": []
+        }
+      },
+      "oracle": {
+        "groups": 6,
+        "inputs": 157,
+        "branches": 19,
+        "checked_rival_bounds": 1512,
+        "scalar_probes": 30,
+        "cases": [
+          {
+            "index": 2,
+            "inputs": 3,
+            "branches": 2,
+            "probes": 3
+          },
+          {
+            "index": 36,
+            "inputs": 99,
+            "branches": 3,
+            "probes": 6
+          },
+          {
+            "index": 181,
+            "inputs": 1,
+            "branches": 1,
+            "probes": 1
+          },
+          {
+            "index": 266,
+            "inputs": 27,
+            "branches": 7,
+            "probes": 12
+          },
+          {
+            "index": 357,
+            "inputs": 24,
+            "branches": 3,
+            "probes": 5
+          },
+          {
+            "index": 1043,
+            "inputs": 3,
+            "branches": 3,
+            "probes": 3
+          }
+        ]
+      }
+    },
+    "full": {
+      "layout_sha256": "fa2387dbd5ec49b9d2716e1eabca15d493edc659766b61e0a89ced4e5eb82260",
+      "layout_s": [
+        0.03012749999470543,
+        0.031904899995424785
+      ],
+      "methods": {
+        "F3": {
+          "section_s": [
+            0.7199926999892341,
+            0.732279899995774
+          ],
+          "warm_s": [
+            0.7132573999988381,
+            0.7143535000068368,
+            0.7295419000001857,
+            0.7167308000061894,
+            0.705736000003526
+          ],
+          "sha256": "c09441b93bf4a1aedb41faff6f458d8a5b8613613630f5e2593f674b8dae7bad",
+          "paired_s": 30.570859499974176,
+          "warm_median_s": 0.7143535000068368
+        },
+        "F4": {
+          "section_s": [
+            0.3978693000099156,
+            0.39205960000981577
+          ],
+          "warm_s": [
+            0.3862003999965964,
+            0.384070400003111,
+            0.38485769998806063,
+            0.3792329999996582,
+            0.3930439999967348
+          ],
+          "sha256": "770ed355ec1642c7471f8ca126b29dc220f5a1c103c270ffabc7ac57762694c2",
+          "paired_s": 29.9085158000089,
+          "warm_median_s": 0.38485769998806063
+        },
+        "F2": {
+          "section_s": [
+            0.6572384000028251,
+            0.655824899993604
+          ],
+          "warm_s": [
+            0.6553764999989653,
+            0.653055000002496,
+            0.6558729999960633,
+            0.6562675000022864,
+            0.6538100000034319
+          ],
+          "sha256": "4d880e40070e0d353c14341a98690404f102c919bf1d38408f9f075a5f57af43",
+          "paired_s": 30.431650199985597,
+          "warm_median_s": 0.6553764999989653
+        },
+        "F1": {
+          "section_s": [
+            0.261378600000171,
+            0.2642980000091484
+          ],
+          "warm_s": [
+            0.26209340000059456,
+            0.26250560001062695,
+            0.26237050000054296,
+            0.2568772000086028,
+            0.26692919999186415
+          ],
+          "sha256": "8126f357d9caca4aebebe8e2750bd6c938d64d3a97f816f6ede0129d7b50ebd3",
+          "paired_s": 29.644263499998488,
+          "warm_median_s": 0.26237050000054296
+        }
+      },
+      "branches": 13333,
+      "tightness": {
+        "groups": 6301,
+        "strictly_tighter": 4925,
+        "beyond_grid_error": 2834,
+        "max_delta_ticks": 578589637,
+        "max_index": 1958,
+        "median_delta_ticks": 8.0,
+        "possible_border": {
+          "F3": [],
+          "F4": []
+        }
+      },
+      "oracle": {
+        "groups": 6,
+        "inputs": 201,
+        "branches": 12,
+        "checked_rival_bounds": 1512,
+        "scalar_probes": 19,
+        "cases": [
+          {
+            "index": 2,
+            "inputs": 3,
+            "branches": 2,
+            "probes": 3
+          },
+          {
+            "index": 98,
+            "inputs": 99,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 192,
+            "inputs": 3,
+            "branches": 3,
+            "probes": 3
+          },
+          {
+            "index": 383,
+            "inputs": 8,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 1688,
+            "inputs": 87,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 3133,
+            "inputs": 1,
+            "branches": 1,
+            "probes": 1
+          }
+        ]
+      }
+    },
+    "refine": {
+      "layout_sha256": "ffee7e5ef2445aa7368e7e067b9d6ca3a943f0b05646c77199b3416e97121126",
+      "layout_s": [
+        0.20284969999920577,
+        0.22970120000536554
+      ],
+      "methods": {
+        "F3": {
+          "section_s": [
+            0.6286196000000928,
+            0.6365270999958739
+          ],
+          "warm_s": [
+            0.5653625999984797,
+            0.6376082000060705,
+            0.6355478999903426,
+            0.6259054999973159,
+            0.627456300004269
+          ],
+          "sha256": "3fc8a821507ce8b496d2c310ce72d24b8dddf4a76522d74970a422540cecff47",
+          "paired_s": 30.754252099999576,
+          "warm_median_s": 0.627456300004269
+        },
+        "F2": {
+          "section_s": [
+            0.5867419999995036,
+            0.5884198999992805
+          ],
+          "warm_s": [
+            0.5854311000002781,
+            0.5769681999954628,
+            0.5773197000089567,
+            0.5789912000036566,
+            0.578593499987619
+          ],
+          "sha256": "7076afc2c2000fa4c1ac5530eee0f05c20f119d9e10d9b43fd42f4182a921d3d",
+          "paired_s": 30.664267300002393,
+          "warm_median_s": 0.578593499987619
+        },
+        "F4": {
+          "section_s": [
+            0.3435966999968514,
+            0.34051299998827744
+          ],
+          "warm_s": [
+            0.27373319999605883,
+            0.33596070000203326,
+            0.33371839999745134,
+            0.32974330001161434,
+            0.3320959000120638
+          ],
+          "sha256": "e52f8402cedf70f309fc813f1cd353c21a050d26484f43b51340638afb50e75d",
+          "paired_s": 30.173215099988738,
+          "warm_median_s": 0.3320959000120638
+        },
+        "F1": {
+          "section_s": [
+            0.25031449999369215,
+            0.24199110000336077
+          ],
+          "warm_s": [
+            0.23580320000473876,
+            0.2368673999881139,
+            0.24527510000916664,
+            0.2353822000004584,
+            0.23547529999632388
+          ],
+          "sha256": "be3dd52b5bbce4f5cffb5b1219885b3dc6519abe924bd54e9b8c98de42649404",
+          "paired_s": 29.981411000000662,
+          "warm_median_s": 0.23580320000473876
+        }
+      },
+      "branches": 16633,
+      "tightness": {
+        "groups": 15955,
+        "strictly_tighter": 11274,
+        "beyond_grid_error": 3003,
+        "max_delta_ticks": 474296022,
+        "max_index": 6820,
+        "median_delta_ticks": 5.0,
+        "possible_border": {
+          "F3": [],
+          "F4": []
+        }
+      },
+      "oracle": {
+        "groups": 6,
+        "inputs": 268,
+        "branches": 8,
+        "checked_rival_bounds": 1512,
+        "scalar_probes": 14,
+        "cases": [
+          {
+            "index": 34,
+            "inputs": 3,
+            "branches": 2,
+            "probes": 3
+          },
+          {
+            "index": 682,
+            "inputs": 99,
+            "branches": 2,
+            "probes": 4
+          },
+          {
+            "index": 4119,
+            "inputs": 5,
+            "branches": 1,
+            "probes": 2
+          },
+          {
+            "index": 5196,
+            "inputs": 1,
+            "branches": 1,
+            "probes": 1
+          },
+          {
+            "index": 8753,
+            "inputs": 63,
+            "branches": 1,
+            "probes": 2
+          },
+          {
+            "index": 9122,
+            "inputs": 97,
+            "branches": 1,
+            "probes": 2
+          }
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "seed": 17194,
+    "bin_upper_inclusive": [
+      "0",
+      "1e-5",
+      "1e-4",
+      "1e-3",
+      "1e-2",
+      "0.1",
+      "1",
+      "+infinity"
+    ],
+    "in": {
+      "groups": 6084,
+      "inputs": 15720763,
+      "bins": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        15720747
+      ],
+      "f0_correct": 15720763,
+      "f0_failures": 0,
+      "f0_pure_ceiling": 15720763,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        15720747
+      ],
+      "f0_pure_groups": 6084,
+      "methods": {
+        "R": {
+          "groups": 6084,
+          "inputs": 15720763,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            15720747
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F4": {
+          "groups": 6084,
+          "inputs": 15720763,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            15720747
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 15720763,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F3": {
+          "groups": 6084,
+          "inputs": 15720763,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            15720747
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 15720763,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 6084,
+          "inputs": 15720763,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            15720747
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 15720763,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 6084,
+          "inputs": 15720763,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            15720747
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 15720763,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "out": {
+      "groups": 2267,
+      "inputs": 1056453,
+      "bins": [
+        13646,
+        0,
+        1,
+        29,
+        60,
+        515,
+        13237,
+        1028965
+      ],
+      "f0_correct": 1042807,
+      "f0_failures": 13646,
+      "f0_pure_ceiling": 645376,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        18,
+        1315,
+        644042
+      ],
+      "f0_pure_groups": 1832,
+      "methods": {
+        "R": {
+          "groups": 1832,
+          "inputs": 645376,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1315,
+            644042
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F3": {
+          "groups": 1832,
+          "inputs": 645376,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1315,
+            644042
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 645376,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F4": {
+          "groups": 1832,
+          "inputs": 645376,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1315,
+            644042
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 645376,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 1832,
+          "inputs": 645376,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1315,
+            644042
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 645376,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 1832,
+          "inputs": 645376,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1315,
+            644042
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 645376,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "full": {
+      "groups": 6301,
+      "inputs": 16777216,
+      "bins": [
+        13646,
+        0,
+        1,
+        29,
+        60,
+        515,
+        13253,
+        16749712
+      ],
+      "f0_correct": 16763570,
+      "f0_failures": 13646,
+      "f0_pure_ceiling": 14224683,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        18,
+        1331,
+        14223333
+      ],
+      "f0_pure_groups": 5866,
+      "methods": {
+        "R": {
+          "groups": 5866,
+          "inputs": 14224683,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            14223333
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F3": {
+          "groups": 5866,
+          "inputs": 14224683,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            14223333
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 14224683,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F4": {
+          "groups": 5866,
+          "inputs": 14224683,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            14223333
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 14224683,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 5866,
+          "inputs": 14224683,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            14223333
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 14224683,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 5866,
+          "inputs": 14224683,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            14223333
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 14224683,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "refine": {
+      "groups": 15955,
+      "inputs": 1056453,
+      "bins": [
+        13646,
+        0,
+        1,
+        29,
+        60,
+        515,
+        13237,
+        1028965
+      ],
+      "f0_correct": 1042807,
+      "f0_failures": 13646,
+      "f0_pure_ceiling": 898739,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        35,
+        4763,
+        893940
+      ],
+      "f0_pure_groups": 14491,
+      "methods": {
+        "R": {
+          "groups": 14491,
+          "inputs": 898739,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4763,
+            893940
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F3": {
+          "groups": 14491,
+          "inputs": 898739,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4763,
+            893940
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 898739,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 14491,
+          "inputs": 898739,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4763,
+            893940
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 898739,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F4": {
+          "groups": 14491,
+          "inputs": 898739,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4763,
+            893940
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 898739,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 14491,
+          "inputs": 898739,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4763,
+            893940
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 898739,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "omitted_inputs": 0
+    },
+    "combined": {
+      "groups": 8351,
+      "inputs": 16777216,
+      "bins": [
+        13646,
+        0,
+        1,
+        29,
+        60,
+        515,
+        13253,
+        16749712
+      ],
+      "f0_correct": 16763570,
+      "f0_failures": 13646,
+      "f0_pure_ceiling": 16366139,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        18,
+        1331,
+        16364789
+      ],
+      "f0_pure_groups": 7916,
+      "methods": {
+        "R": {
+          "groups": 7916,
+          "inputs": 16366139,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            16364789
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F4": {
+          "groups": 7916,
+          "inputs": 16366139,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            16364789
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16366139,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F3": {
+          "groups": 7916,
+          "inputs": 16366139,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            16364789
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16366139,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 7916,
+          "inputs": 16366139,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            16364789
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16366139,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 7916,
+          "inputs": 16366139,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            18,
+            1331,
+            16364789
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16366139,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "expanded": {
+      "groups": 22039,
+      "inputs": 16777216,
+      "bins": [
+        13646,
+        0,
+        1,
+        29,
+        60,
+        515,
+        13253,
+        16749712
+      ],
+      "f0_correct": 16763570,
+      "f0_failures": 13646,
+      "f0_pure_ceiling": 16619502,
+      "pure_bins": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        35,
+        4779,
+        16614687
+      ],
+      "f0_pure_groups": 20575,
+      "methods": {
+        "R": {
+          "groups": 20575,
+          "inputs": 16619502,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4779,
+            16614687
+          ],
+          "f0_failure_overlap": 0
+        },
+        "F4": {
+          "groups": 20575,
+          "inputs": 16619502,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4779,
+            16614687
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16619502,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F3": {
+          "groups": 20575,
+          "inputs": 16619502,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4779,
+            16614687
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16619502,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F1": {
+          "groups": 20575,
+          "inputs": 16619502,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4779,
+            16614687
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16619502,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        },
+        "F2": {
+          "groups": 20575,
+          "inputs": 16619502,
+          "accepted_bins": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            35,
+            4779,
+            16614687
+          ],
+          "f0_failure_overlap": 0,
+          "real_overlap": 16619502,
+          "real_missed": 0,
+          "real_excess": 0,
+          "retention": 1.0
+        }
+      },
+      "pairs": {
+        "F4_vs_F3": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F1": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "F4_vs_F2": {
+          "gained_groups": 0,
+          "lost_groups": 0,
+          "gained_inputs": 0,
+          "lost_inputs": 0,
+          "net_inputs": 0,
+          "gained_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lost_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "refinement_vs_out": {
+      "R": {
+        "gained_inputs": 253363,
+        "lost_inputs": 0,
+        "net_inputs": 253363,
+        "gained_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3448,
+          249898
+        ],
+        "lost_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "F3": {
+        "gained_inputs": 253363,
+        "lost_inputs": 0,
+        "net_inputs": 253363,
+        "gained_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3448,
+          249898
+        ],
+        "lost_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "F4": {
+        "gained_inputs": 253363,
+        "lost_inputs": 0,
+        "net_inputs": 253363,
+        "gained_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3448,
+          249898
+        ],
+        "lost_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "F1": {
+        "gained_inputs": 253363,
+        "lost_inputs": 0,
+        "net_inputs": 253363,
+        "gained_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3448,
+          249898
+        ],
+        "lost_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "F2": {
+        "gained_inputs": 253363,
+        "lost_inputs": 0,
+        "net_inputs": 253363,
+        "gained_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3448,
+          249898
+        ],
+        "lost_bins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "total_wall_s": 86.70749000000069
+}

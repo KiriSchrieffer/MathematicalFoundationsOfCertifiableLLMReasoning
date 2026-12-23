@@ -1,0 +1,507 @@
+{
+  "seed": 20539,
+  "cohort": "official",
+  "version": "07d2cd99273cd0c434e8d6454e32f9b867f437f2408e69cfe6442a5ce7cc9ccb",
+  "production": {
+    "archive": "07ec9eeeacedb2d94d5841b8012d4f43c72cbd19d1e4cc8dade350133cfd35d0",
+    "weights": "56cffbfc89fce410592b399406ecd7455581e6791af04b273ad64688da4a9bc9",
+    "prior": 16774262,
+    "common": {
+      "inside_groups": 6175,
+      "refine_groups": 8104,
+      "initial_branches": 20552,
+      "inside_unresolved": 0,
+      "levels": [
+        {
+          "depth": 0,
+          "windows": 793,
+          "branches": 896,
+          "inspected": 32490,
+          "accepted": 19496
+        },
+        {
+          "depth": 1,
+          "windows": 298,
+          "branches": 320,
+          "inspected": 11968,
+          "accepted": 5428
+        },
+        {
+          "depth": 2,
+          "windows": 148,
+          "branches": 167,
+          "inspected": 5956,
+          "accepted": 2614
+        },
+        {
+          "depth": 3,
+          "windows": 98,
+          "branches": 102,
+          "inspected": 3113,
+          "accepted": 1253
+        },
+        {
+          "depth": 4,
+          "windows": 128,
+          "branches": 128,
+          "inspected": 1802,
+          "accepted": 745
+        }
+      ],
+      "certified": 16774262,
+      "remaining": 2954,
+      "root_count": 972,
+      "exp_pairs": 549097,
+      "mask_sha256": "437198257ee37a609732ccf12d23c555e79665ae2443ea8b016baf9021c7ed77",
+      "initial_sha256": "21c1cbd8b9c378500972c39ea010e2b0c1f1f0d24bcfb2e2cb72aa54d90dd7c2",
+      "layout_s": 0.3133808999991743,
+      "coeff_s": 5.041356600006111,
+      "compile_s": 1.4172918999975082,
+      "initial_s": 10.817622600006871,
+      "windows_s": 0.024688199991942383,
+      "total_s": 17.61434040000313
+    },
+    "root": {
+      "sha256": "19737e0f9dc7dd6745cc6261a9eacdef095a3609ee41cc7fcfefa49a96fe5e20",
+      "bytes": 15566,
+      "io_s": 0.0099082999950042
+    },
+    "policies": {
+      "middle": {
+        "sha256": "1651facdd6ecddc9a085405bdb84e89e8bf13b6aa9ebe4b745a958d040da647a",
+        "bytes": 85928,
+        "io_s": 0.014975300000514835,
+        "levels": [
+          [
+            1089,
+            2954,
+            16774262,
+            16774268
+          ],
+          [
+            1178,
+            2454,
+            16774594,
+            16774597
+          ],
+          [
+            1166,
+            1574,
+            16774831,
+            16774834
+          ],
+          [
+            114,
+            293,
+            16774915,
+            16774918
+          ],
+          [
+            102,
+            164,
+            16774983,
+            16774986
+          ]
+        ],
+        "timing": [
+          {
+            "depth": 0,
+            "cells": 1089,
+            "population": 2954,
+            "half_calls": 2,
+            "half_population": 6,
+            "half_rivals": 2,
+            "elapsed": 0.03779390000272542,
+            "half_s": 0.023439199998392724
+          },
+          {
+            "depth": 1,
+            "cells": 1178,
+            "population": 2454,
+            "half_calls": 2,
+            "half_population": 3,
+            "half_rivals": 2,
+            "elapsed": 0.05820590000075754,
+            "half_s": 0.009116900007938966
+          },
+          {
+            "depth": 2,
+            "cells": 1166,
+            "population": 1574,
+            "half_calls": 3,
+            "half_population": 3,
+            "half_rivals": 3,
+            "elapsed": 0.059350900002755225,
+            "half_s": 0.03915640000195708
+          },
+          {
+            "depth": 3,
+            "cells": 114,
+            "population": 293,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.0009331000037491322,
+            "half_s": 0.0
+          },
+          {
+            "depth": 4,
+            "cells": 102,
+            "population": 164,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.0013020000042160973,
+            "half_s": 0.0
+          }
+        ],
+        "own_s": 0.20076330000301823
+      },
+      "signal": {
+        "sha256": "2ddcf7ae314ce2cb80761411152a3eeca3bfed449503f1689fe4cdc6201e8775",
+        "bytes": 82408,
+        "io_s": 0.03417549999721814,
+        "levels": [
+          [
+            1089,
+            2954,
+            16774262,
+            16774268
+          ],
+          [
+            1178,
+            2454,
+            16774944,
+            16774946
+          ],
+          [
+            1098,
+            1211,
+            16775014,
+            16775017
+          ],
+          [
+            96,
+            104,
+            16775016,
+            16775019
+          ],
+          [
+            14,
+            14,
+            16775017,
+            16775020
+          ]
+        ],
+        "timing": [
+          {
+            "depth": 0,
+            "cells": 1089,
+            "population": 2954,
+            "half_calls": 2,
+            "half_population": 6,
+            "half_rivals": 2,
+            "elapsed": 0.024418200002401136,
+            "half_s": 0.008602599991718307
+          },
+          {
+            "depth": 1,
+            "cells": 1178,
+            "population": 2454,
+            "half_calls": 2,
+            "half_population": 2,
+            "half_rivals": 2,
+            "elapsed": 0.03940279998641927,
+            "half_s": 0.023106100008590147
+          },
+          {
+            "depth": 2,
+            "cells": 1098,
+            "population": 1211,
+            "half_calls": 2,
+            "half_population": 2,
+            "half_rivals": 2,
+            "elapsed": 0.029294299994944595,
+            "half_s": 0.017926800006534904
+          },
+          {
+            "depth": 3,
+            "cells": 96,
+            "population": 104,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.0023717000003671274,
+            "half_s": 0.0
+          },
+          {
+            "depth": 4,
+            "cells": 14,
+            "population": 14,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.0001373999984934926,
+            "half_s": 0.0
+          }
+        ],
+        "own_s": 0.1328306000068551
+      }
+    },
+    "common_s": 18.91533650000929,
+    "shared_s": 18.92525949999981,
+    "wall_s": 19.261358800009475
+  },
+  "replay": {
+    "archive": "07ec9eeeacedb2d94d5841b8012d4f43c72cbd19d1e4cc8dade350133cfd35d0",
+    "weights": "56cffbfc89fce410592b399406ecd7455581e6791af04b273ad64688da4a9bc9",
+    "prior": 16774262,
+    "common": {
+      "inside_groups": 6175,
+      "refine_groups": 8104,
+      "initial_branches": 20552,
+      "inside_unresolved": 0,
+      "levels": [
+        {
+          "depth": 0,
+          "windows": 793,
+          "branches": 896,
+          "inspected": 32490,
+          "accepted": 19496
+        },
+        {
+          "depth": 1,
+          "windows": 298,
+          "branches": 320,
+          "inspected": 11968,
+          "accepted": 5428
+        },
+        {
+          "depth": 2,
+          "windows": 148,
+          "branches": 167,
+          "inspected": 5956,
+          "accepted": 2614
+        },
+        {
+          "depth": 3,
+          "windows": 98,
+          "branches": 102,
+          "inspected": 3113,
+          "accepted": 1253
+        },
+        {
+          "depth": 4,
+          "windows": 128,
+          "branches": 128,
+          "inspected": 1802,
+          "accepted": 745
+        }
+      ],
+      "certified": 16774262,
+      "remaining": 2954,
+      "root_count": 972,
+      "exp_pairs": 549097,
+      "mask_sha256": "437198257ee37a609732ccf12d23c555e79665ae2443ea8b016baf9021c7ed77",
+      "initial_sha256": "21c1cbd8b9c378500972c39ea010e2b0c1f1f0d24bcfb2e2cb72aa54d90dd7c2",
+      "layout_s": 0.3639030000049388,
+      "coeff_s": 4.961386800001492,
+      "compile_s": 1.2635889999946812,
+      "initial_s": 11.671379699997487,
+      "windows_s": 0.022875700000440702,
+      "total_s": 18.2831342999998
+    },
+    "root": {
+      "sha256": "19737e0f9dc7dd6745cc6261a9eacdef095a3609ee41cc7fcfefa49a96fe5e20",
+      "bytes": 15566,
+      "io_s": 0.0018631000129971653
+    },
+    "policies": {
+      "signal": {
+        "sha256": "2ddcf7ae314ce2cb80761411152a3eeca3bfed449503f1689fe4cdc6201e8775",
+        "bytes": 82408,
+        "io_s": 0.004368599998997524,
+        "levels": [
+          [
+            1089,
+            2954,
+            16774262,
+            16774268
+          ],
+          [
+            1178,
+            2454,
+            16774944,
+            16774946
+          ],
+          [
+            1098,
+            1211,
+            16775014,
+            16775017
+          ],
+          [
+            96,
+            104,
+            16775016,
+            16775019
+          ],
+          [
+            14,
+            14,
+            16775017,
+            16775020
+          ]
+        ],
+        "timing": [
+          {
+            "depth": 0,
+            "cells": 1089,
+            "population": 2954,
+            "half_calls": 2,
+            "half_population": 6,
+            "half_rivals": 2,
+            "elapsed": 0.047082499993848614,
+            "half_s": 0.008820899995043874
+          },
+          {
+            "depth": 1,
+            "cells": 1178,
+            "population": 2454,
+            "half_calls": 2,
+            "half_population": 2,
+            "half_rivals": 2,
+            "elapsed": 0.04835589999856893,
+            "half_s": 0.014537800001562573
+          },
+          {
+            "depth": 2,
+            "cells": 1098,
+            "population": 1211,
+            "half_calls": 2,
+            "half_population": 2,
+            "half_rivals": 2,
+            "elapsed": 0.1137592000013683,
+            "half_s": 0.02239599998574704
+          },
+          {
+            "depth": 3,
+            "cells": 96,
+            "population": 104,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.0008667000074638054,
+            "half_s": 0.0
+          },
+          {
+            "depth": 4,
+            "cells": 14,
+            "population": 14,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.00012199999764561653,
+            "half_s": 0.0
+          }
+        ],
+        "own_s": 0.21644659999583382
+      },
+      "middle": {
+        "sha256": "1651facdd6ecddc9a085405bdb84e89e8bf13b6aa9ebe4b745a958d040da647a",
+        "bytes": 85928,
+        "io_s": 0.016863900003954768,
+        "levels": [
+          [
+            1089,
+            2954,
+            16774262,
+            16774268
+          ],
+          [
+            1178,
+            2454,
+            16774594,
+            16774597
+          ],
+          [
+            1166,
+            1574,
+            16774831,
+            16774834
+          ],
+          [
+            114,
+            293,
+            16774915,
+            16774918
+          ],
+          [
+            102,
+            164,
+            16774983,
+            16774986
+          ]
+        ],
+        "timing": [
+          {
+            "depth": 0,
+            "cells": 1089,
+            "population": 2954,
+            "half_calls": 2,
+            "half_population": 6,
+            "half_rivals": 2,
+            "elapsed": 0.06101580000540707,
+            "half_s": 0.020519699988653883
+          },
+          {
+            "depth": 1,
+            "cells": 1178,
+            "population": 2454,
+            "half_calls": 2,
+            "half_population": 3,
+            "half_rivals": 2,
+            "elapsed": 0.039065700009814464,
+            "half_s": 0.009820499995839782
+          },
+          {
+            "depth": 2,
+            "cells": 1166,
+            "population": 1574,
+            "half_calls": 3,
+            "half_population": 3,
+            "half_rivals": 3,
+            "elapsed": 0.0465427000017371,
+            "half_s": 0.02467010001419112
+          },
+          {
+            "depth": 3,
+            "cells": 114,
+            "population": 293,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.001073699997505173,
+            "half_s": 0.0
+          },
+          {
+            "depth": 4,
+            "cells": 102,
+            "population": 164,
+            "half_calls": 0,
+            "half_population": 0,
+            "half_rivals": 0,
+            "elapsed": 0.000610699993558228,
+            "half_s": 0.0
+          }
+        ],
+        "own_s": 0.16880490000767168
+      }
+    },
+    "common_s": 19.503725899994606,
+    "shared_s": 19.505600499993307,
+    "wall_s": 19.892136800001026
+  },
+  "peak_bytes": 205582336,
+  "utc": "2026-12-22T05:57:37.123097+00:00"
+}

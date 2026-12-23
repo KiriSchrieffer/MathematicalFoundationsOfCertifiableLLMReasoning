@@ -1,0 +1,282 @@
+{
+  "seed": 17194,
+  "graph": "F-binary32-rne-gradual-sum-left-mul-add-separate-crsqrt-crexp-last-max-strict",
+  "model_sha256": "c6b670b4b376245a90741aa1300a3e4b6c87bdf80e045cbdbff3077cfe7db5f7",
+  "failure_sha256": "032707210453b112c383260ecffa31458d1071cf8bcaaad09f4adeee7949d20d",
+  "failure_ids_match": true,
+  "cub_mask_sha256": "da66a6e24dbc693ea8d08f0945137e7171aa746b04e2c6d9cad4e453ead19e01",
+  "total": 16777216,
+  "workers": 4,
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "mpfr": "4.2.1",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-mavx2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static"
+    ],
+    "source_sha256": "bda4529120dc545b517398c7a669aef67fb169ed78b975271a54e65c8b640956",
+    "driver_sha256": "df2444fe6762392eabc23553ed71d96545970f928899ce5d5035847c9f9a98cf",
+    "f0_source_sha256": "e0171253e171aecd620bfc7b2b6756250ed388b2f3d4f3db7e2773639b7a1bb7",
+    "f0_driver_sha256": "52fa55030af48c7200b8197d174c74a4533b2162a99b9bf3400e3c53a57bd87a"
+  },
+  "f0_checks": {
+    "unique_exp_args": 730364,
+    "integer_exp_rechecks": 512
+  },
+  "margin": "binary32 target minus greatest rival, binary64 FastTwoSum residual checked zero",
+  "id_format": "C-order 64^4; uint32 ids and uint8 bins for outside only",
+  "upper_inclusive": [
+    "0",
+    "1e-5",
+    "1e-4",
+    "1e-3",
+    "1e-2",
+    "0.1",
+    "1",
+    "+infinity"
+  ],
+  "bins_sha256": "a2ebc6ed4ced5e7c107ddf4b1e6d8b575634b936fad838cb72ae0e8905413c98",
+  "inside": {
+    "total": 15720763,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      15720747
+    ],
+    "example_ids": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1864128,
+      11
+    ],
+    "min_positive": 2663049,
+    "max_positive": 15990581
+  },
+  "outside": {
+    "total": 1056453,
+    "counts": [
+      13646,
+      0,
+      1,
+      29,
+      60,
+      515,
+      13237,
+      1028965
+    ],
+    "example_ids": [
+      0,
+      null,
+      9025736,
+      9588759,
+      1073543,
+      8648,
+      7,
+      8
+    ],
+    "min_positive": 9025736,
+    "max_positive": 12012725,
+    "min_negative": 0,
+    "max_negative": 9017544
+  },
+  "integer_checks": {
+    "1864128": {
+      "x": [
+        7,
+        7,
+        7,
+        0
+      ],
+      "target": 7,
+      "rival": 9,
+      "exact": "141263/262144",
+      "decimal": 0.5388755798339844,
+      "bin": 6,
+      "outside": false
+    },
+    "11": {
+      "x": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "target": 11,
+      "rival": 9,
+      "exact": "2199245/524288",
+      "decimal": 4.194726943969727,
+      "bin": 7,
+      "outside": false
+    },
+    "2663049": {
+      "x": [
+        10,
+        10,
+        10,
+        9
+      ],
+      "target": 10,
+      "rival": 11,
+      "exact": "275335/524288",
+      "decimal": 0.5251598358154297,
+      "bin": 6,
+      "outside": false
+    },
+    "15990581": {
+      "x": [
+        60,
+        63,
+        60,
+        53
+      ],
+      "target": 63,
+      "rival": 44,
+      "exact": "3522133/262144",
+      "decimal": 13.435871124267578,
+      "bin": 7,
+      "outside": false
+    },
+    "0": {
+      "x": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 0,
+      "rival": 11,
+      "exact": "-22014437/2097152",
+      "decimal": -10.497301578521729,
+      "bin": 0,
+      "outside": true
+    },
+    "9025736": {
+      "x": [
+        34,
+        27,
+        35,
+        8
+      ],
+      "target": 35,
+      "rival": 34,
+      "exact": "3/262144",
+      "decimal": 1.1444091796875e-05,
+      "bin": 2,
+      "outside": true
+    },
+    "9588759": {
+      "x": [
+        36,
+        37,
+        0,
+        23
+      ],
+      "target": 37,
+      "rival": 36,
+      "exact": "37/262144",
+      "decimal": 0.000141143798828125,
+      "bin": 3,
+      "outside": true
+    },
+    "1073543": {
+      "x": [
+        4,
+        6,
+        6,
+        7
+      ],
+      "target": 7,
+      "rival": 9,
+      "exact": "611/131072",
+      "decimal": 0.00466156005859375,
+      "bin": 4,
+      "outside": true
+    },
+    "8648": {
+      "x": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "target": 8,
+      "rival": 7,
+      "exact": "44539/524288",
+      "decimal": 0.08495140075683594,
+      "bin": 5,
+      "outside": true
+    },
+    "7": {
+      "x": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "target": 7,
+      "rival": 11,
+      "exact": "34435/65536",
+      "decimal": 0.5254364013671875,
+      "bin": 6,
+      "outside": true
+    },
+    "8": {
+      "x": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "target": 8,
+      "rival": 15,
+      "exact": "1173683/524288",
+      "decimal": 2.2386226654052734,
+      "bin": 7,
+      "outside": true
+    },
+    "12012725": {
+      "x": [
+        45,
+        52,
+        50,
+        53
+      ],
+      "target": 53,
+      "rival": 52,
+      "exact": "6275025/524288",
+      "decimal": 11.968660354614258,
+      "bin": 7,
+      "outside": true
+    },
+    "9017544": {
+      "x": [
+        34,
+        25,
+        35,
+        8
+      ],
+      "target": 35,
+      "rival": 34,
+      "exact": "-143/262144",
+      "decimal": -0.000545501708984375,
+      "bin": 0,
+      "outside": true
+    }
+  },
+  "integer_replayed_abs_le_1e5neg": 0
+}
