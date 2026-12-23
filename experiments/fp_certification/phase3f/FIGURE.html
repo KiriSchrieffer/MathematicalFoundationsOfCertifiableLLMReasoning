@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>同一个模型，两种可证上限 · Phase 3F</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:CanvasText;background:Canvas;color-scheme:light dark;--ink:CanvasText;--paper:Canvas;--soft:color-mix(in srgb,var(--ink) 67%,var(--paper));--edge:color-mix(in srgb,var(--ink) 18%,var(--paper));--wash:color-mix(in srgb,var(--ink) 5%,var(--paper));--rank:light-dark(#2051ac,#97bdff);--split:light-dark(#007162,#62d6ba);--bad:light-dark(#9b2c16,#ff9882);--dim:color-mix(in srgb,var(--ink) 44%,var(--paper))}
+*{box-sizing:border-box}
+body{margin:0;font-size:15px;line-height:1.62;font-variant-numeric:tabular-nums}
+main{max-width:965px;width:100%;margin:0 auto;padding:clamp(14px,4vw,34px)}
+h1,h2,p,figure{margin:0}
+header{padding-bottom:17px;border-bottom:1px solid var(--edge)}
+h1{font-weight:650;font-size:clamp(22px,3.2vw,29px);line-height:1.38;letter-spacing:0.01em;margin:4px 0}
+.eyebrow{font-size:12px;font-weight:650;letter-spacing:.13em;color:var(--split)}
+.sm,footer{font-size:13px;color:var(--soft)}
+nav{display:flex;gap:12px 22px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.steps{display:flex;gap:7px;flex-wrap:wrap}
+button,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--edge);border-radius:7px;padding:5px 11px;min-width:42px;min-height:40px}
+button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:700;background:var(--wash)}
+button:hover{background:var(--wash)}
+#decision{font-size:16px;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,4vw,44px);margin:20px 0 12px}
+figure{min-width:0;--series:var(--rank)}
+figure+figure{--series:var(--split)}
+h2{font-weight:600;font-size:18px;display:flex;justify-content:space-between;color:var(--series);align-items:baseline}
+h2 output{font-size:25px;font-weight:600}
+.board{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;width:100%;max-width:389px;margin:10px auto}
+.board span{display:grid;place-items:center;font-size:clamp(11px,1.6vw,14px);line-height:1;aspect-ratio:1;border-radius:4px}
+.axis{color:var(--soft)}
+.ok{background:color-mix(in srgb,var(--series) 17%,var(--paper));color:var(--series)}
+.not{background:var(--wash);color:var(--dim)}
+.bad{background:color-mix(in srgb,var(--bad) 19%,var(--paper));color:var(--bad);font-weight:bold}
+.board .picked{outline:2px solid var(--ink);outline-offset:0}
+figcaption{font-size:13px;color:var(--soft)}
+.legend{display:flex;gap:5px 18px;flex-wrap:wrap;font-size:13px}
+.k{white-space:nowrap}
+.inspect{margin-top:13px;padding:12px 15px;background:var(--wash);border-radius:9px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:14px}
+.inspect label{white-space:nowrap}
+#explain{flex:1 1 290px}
+.details{font-size:14px;margin-top:18px}
+.details>div{padding:12px 0;border-top:1px solid var(--edge)}
+.details b{font-weight:600;margin-right:1em}
+code{font-size:13px;white-space:normal;word-break:break-word}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px;padding-top:12px;border-top:1px solid var(--edge)}
+a{color:var(--rank);text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.pair{grid-template-columns:1fr;gap:18px}.board{max-width:360px}.board span{font-size:13px}nav{gap:9px}.inspect{padding:12px}}
+@media(pointer:coarse){button,select{min-width:44px;min-height:44px;font-size:16px}}
+@media print{main{padding:0}.pair{grid-template-columns:1fr 1fr}.board span{font-size:11px}body{print-color-adjust:exact}}
+</style>
+<main id="crossing">
+<header>
+<div class="eyebrow">PHASE 3F　/　主图原型　·　T3</div>
+<h1>同一张浮点图，两种分组的覆盖上限</h1>
+<p class="sm">输入 (a, b, 9)　·　a、b 取 0 至 8　·　81 个输入，79 个严格正确</p>
+</header>
+<nav aria-label="结构预算">
+<span>最多切几次</span><div class="steps" id="steps"></div>
+<output id="decision" aria-live="polite"></output>
+</nav>
+<div class="pair">
+<figure>
+<h2>按符号排序 <output id="left"></output></h2>
+<p class="sm" id="Lnote"></p>
+<div class="board" id="rank" role="img" aria-label="排序分组的逐输入证据"></div>
+<figcaption id="rankcap"></figcaption>
+</figure>
+<figure>
+<h2>按坐标切分 <output id="right"></output></h2>
+<p class="sm" id="Rnote"></p>
+<div class="board" id="rect" role="img" aria-label="按坐标切分的逐输入证据"></div>
+<figcaption id="rectcap"></figcaption>
+</figure>
+</div>
+<div class="legend"><span class="k">✓ 已证正确</span><span class="k">○ 正确但未证</span><span class="k" style="color:var(--bad)">✕ 模型答错</span><span>纵轴 a，横轴 b</span></div>
+<div class="inspect">
+<label>第一位 a　<select id="a"></select></label>
+<label>第二位 b　<select id="b"></select></label>
+<output aria-live="polite" id="explain"></output>
+</div>
+<section class="details">
+<div><b>排序证据</b><span id="order"></span></div>
+<div><b>坐标证据</b><span id="tree"></span></div>
+</section>
+<footer>
+<span>各档可重新选证据。比较结构次数，实际运行时间另计。</span>
+<span><a href="GEOMETRY.md">极值推导</a>　<a href="MODEL.md">原始权重构造</a>　<a href="README.md">论文规划</a></span>
+</footer>
+</main>
+<script>
+(()=>{
+"use strict";
+const $=name=>document.getElementById(name);
+const keys=Array.from({length:9},(_,i)=>i);
+let limit=1;
+for(let u=0;u<5;u++){
+ const button=document.createElement("button");button.type="button";button.textContent=u;
+ button.addEventListener("click",()=>{limit=u;draw()});$("steps").append(button);
+}
+for(const key of ["a","b"]){
+ const s=$(key);for(const i of keys)s.add(new Option(i,i));
+ s.value=key==="a"?0:4;s.addEventListener("change",draw);
+}
+const bits=["000000000","000011111","110011111","001011111","101011111"];
+const texts=["整根内含两个错误，放弃全根。","切出第 0、1 行，认证其余七行。","在第 0、1 行内再切出第 2、3 列，只留下一个 2 × 2 未证块。","两刀已经达到本档上限，沿用两刀方案。","将第 0、1 行分别与其余行隔开，再在两行中分别隔出第 2 列和第 3 列。"];
+function badge(state){return state==="ok"?"已证":state==="not"?"正确但未证":"模型答错"}
+function draw(){
+ const ord=limit<=2?keys:[0,2,1,3,4,5,6,7,8], mask=bits[limit];
+ const a=+$("a").value,b=+$("b").value;
+ const score=(i,j)=>Math.max(ord.indexOf(i),ord.indexOf(j))+1;
+ const real=(i,j)=>!(i===0&&j===2||i===1&&j===3);
+ const rect=(i,j)=>limit===0?false:limit===1?i>1:limit===4?real(i,j):i>1||!(j===2||j===3);
+ const rank=(i,j)=>mask[score(i,j)-1]==="1";
+ function grid(id,test){
+  let count=0,chosen="";
+  const node=$(id);node.replaceChildren();
+  for(let i=-1;i<9;i++)for(let j=-1;j<9;j++){
+   const span=document.createElement("span");
+   if(i<0||j<0){span.className="axis";span.textContent=i===-1&&j===-1?"":Math.max(i,j)}
+   else{
+    const pass=test(i,j),valid=real(i,j);
+    if(pass&&!valid)throw Error("False acceptance");
+    count+=+pass;
+    const token=pass?"ok":valid?"not":"bad";
+    span.className=token;
+    if(a===i&&b===j){span.classList.add("picked");chosen=badge(token)}
+    span.textContent=pass?"✓":valid?"○":"✕";
+   }
+   node.append(span);
+  }
+  return {count,chosen};
+ }
+ const L=grid("rank",rank), R=grid("rect",rect);
+ const k=L.count-R.count;
+ $("left").textContent=L.count+" / 81";$("right").textContent=R.count+" / 81";
+ $("Lnote").textContent="正确漏证 "+(79-L.count)+" 项";$("Rnote").textContent="正确漏证 "+(79-R.count)+" 项";
+ $("decision").textContent=k===0?"两种方案持平":(k>0?"排序多证 ":"坐标切分多证 ")+Math.abs(k)+" 项";
+ $("explain").textContent="("+a+", "+b+", 9)　所在秩 "+score(a,b)+"　·　排序"+L.chosen+"　·　坐标"+R.chosen;
+ $("order").textContent=ord.join(" → ")+"　接纳字 "+mask+"，1 表示整秩通过。";
+ $("tree").textContent=texts[limit];
+ $("rankcap").textContent="在给定顺序中，取 a、b 较晚出现的位置。同一秩一起判断。";
+ $("rectcap").textContent="每次选一个已有区域，只分开它的行集合或列集合。";
+ [...$("steps").children].forEach((v,i)=>v.setAttribute("aria-pressed",String(i===limit)));
+}
+draw();
+})();
+</script>
+</html>

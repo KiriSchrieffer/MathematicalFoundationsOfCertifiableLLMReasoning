@@ -1,0 +1,51 @@
+{
+  "samples": {
+    "negated": {
+      "forward_lower_ticks": -1918418849,
+      "j": 12,
+      "key": [
+        61001,
+        8,
+        11,
+        2
+      ],
+      "observed_positive_gap": 0.000232696533203125,
+      "reverse_lower_ticks": -15546537471,
+      "x": [
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "reverse_negated": {
+      "j": 12,
+      "key": [
+        61001,
+        6,
+        6,
+        2
+      ],
+      "observed_negative_gap": -2.09808349609375e-05,
+      "x": [
+        0,
+        6,
+        2,
+        6
+      ]
+    }
+  },
+  "summary": {
+    "actual_peak_below_c": 659,
+    "changed_logits": 572,
+    "negating_forward_gives_false_exclusion": 375,
+    "negating_reverse_gives_false_acceptance": 440,
+    "tested": 815
+  },
+  "synthetic_shift": {
+    "alternative": 256,
+    "modified_denominator": 0,
+    "real_peak": 16,
+    "true_denominator": 2
+  }
+}

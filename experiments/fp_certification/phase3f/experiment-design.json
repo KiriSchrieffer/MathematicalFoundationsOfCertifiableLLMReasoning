@@ -1,0 +1,81 @@
+{
+  "status": "planning_only",
+  "frozen": false,
+  "enrollment_created": false,
+  "training_started": false,
+  "primary_target": "finite_population_proportion",
+  "program_basis": "Phase 3E.2 ordered FP32, S1 paired forward and reverse, per-root N/C/P, uniform mass",
+  "development_only": "All Phase 3E and Phase 3E.2 models. No new labels used in the proposed proof search.",
+  "sample": {
+    "shape": [
+      5,
+      64,
+      32
+    ],
+    "candidate_pool": 4096,
+    "sample_size": 320,
+    "draw": "uniform_without_replacement_after_lock",
+    "reference_pairs": 343597383680,
+    "exclusion": "All previously allocated seeds, aliases and derived streams. Deduplicate before sampling."
+  },
+  "event": {
+    "units": "integer_input_counts",
+    "D": 1073741824,
+    "conditions": [
+      "10000 * sum_r max_b(U_plus[r,b]-L[r,b]) <= D",
+      "M = T - sum_r L[r,full] > 0",
+      "20 * max(0,T-sum_r U_plus[r,full]) >= 19 * M"
+    ],
+    "validity": "All prerequisites must pass before inference. Never replace trials after seeing their status."
+  },
+  "test": {
+    "method": "hypergeometric_exact_right_tail",
+    "alpha": "1/20",
+    "null_max_success_count": 3686,
+    "critical_success_count": 297,
+    "estimand": "fraction of configurations in the prespecified 4096-member pool satisfying the joint event"
+  },
+  "stress": {
+    "shape": [
+      20,
+      64,
+      32
+    ],
+    "n": 32,
+    "full_truth": false,
+    "uniform_postseal_probes": 1024,
+    "max_targeted_postseal_probes": 128,
+    "use_for_primary": false
+  },
+  "secondary_exact_recovery": {
+    "stage": "E2b_after_E2_seal_before_reference",
+    "eligibility": "all_320_models",
+    "required": "matching_verified_bounds_all_roots_and_budgets",
+    "primary_values_unchanged": true,
+    "separate_inference": false,
+    "limits": {
+      "residual_inputs_per_model": 4194304,
+      "quotient_states_per_call": 200000,
+      "summed_quotient_states_per_model": 4194304,
+      "distinct_scalar_queries_per_model": 128
+    },
+    "order": ["q,m,n", "support_size_then_lexicographic", "input_lexicographic"],
+    "stop": "upper and lower match for every budget or a resource limit applies",
+    "diagnostics": ["T-Z", "Z-C", "C-I", "I-L", "point_minimum_if_proved", "unresolved_instances"]
+  },
+  "secondary": [
+    "certified_set_containment",
+    "unary_pair_higher_order_ablation",
+    "allocation_and_solver_costs",
+    "budget_counterexamples",
+    "single_unresolved_support",
+    "distribution_reversal_radius",
+    "exposed_roots"
+  ],
+  "failure_policy": "Stop claims at a soundness conflict. Keep all allocated records. With non-deterministic missingness withhold the primary inference.",
+  "source_documents": [
+    "PROTOCOL.md",
+    "THEORY.md",
+    "results/power.json"
+  ]
+}

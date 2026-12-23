@@ -1,0 +1,153 @@
+{
+  "examples": {
+    "equal_at_saturation_only": {
+      "arg1": 1,
+      "arg2": -1,
+      "edges": [
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "m": 4,
+      "n": 3,
+      "x": [
+        0,
+        1,
+        19,
+        19
+      ],
+      "y": [
+        0,
+        8,
+        19,
+        19
+      ]
+    },
+    "inner_upper_above_true_optimum": {
+      "arg1": 1,
+      "arg2": 4,
+      "edges": [
+        3,
+        4
+      ],
+      "m": 3,
+      "n": 2,
+      "x": [
+        0,
+        8,
+        8
+      ],
+      "y": [
+        0,
+        5,
+        6
+      ]
+    },
+    "inner_upper_below_true_optimum": {
+      "arg1": 0,
+      "arg2": 1,
+      "edges": [
+        1
+      ],
+      "m": 1,
+      "n": 1,
+      "x": [
+        0
+      ],
+      "y": [
+        1
+      ]
+    },
+    "one_cut_dominates_but_below_position": {
+      "arg1": 1,
+      "arg2": 42,
+      "edges": [
+        1,
+        7
+      ],
+      "m": 3,
+      "n": 3,
+      "x": [
+        0,
+        8,
+        8
+      ],
+      "y": [
+        0,
+        26,
+        26
+      ]
+    },
+    "optimistic_slack": {
+      "arg1": 1,
+      "arg2": -1,
+      "edges": [
+        3
+      ],
+      "m": 2,
+      "n": 2,
+      "x": [
+        0,
+        1
+      ],
+      "y": [
+        0,
+        4
+      ]
+    },
+    "optimum_not_inclusion": {
+      "arg1": 1,
+      "arg2": 1,
+      "edges": [
+        3
+      ],
+      "m": 2,
+      "n": 2,
+      "x": [
+        0,
+        1
+      ],
+      "y": [
+        0,
+        4
+      ]
+    },
+    "value_not_inclusion": {
+      "arg1": 1,
+      "arg2": 56,
+      "edges": [
+        1,
+        3
+      ],
+      "m": 3,
+      "n": 2,
+      "x": [
+        0,
+        5,
+        6
+      ],
+      "y": [
+        0,
+        5,
+        6
+      ]
+    }
+  },
+  "summary": {
+    "P1_dominance": 4148078,
+    "P1_essential": 378327,
+    "budget_values": 497290,
+    "complete_hypergraphs": 116262,
+    "different_disjoint_size_lists": 127,
+    "monotone_arcs_by_budget": 3679393,
+    "order_word_checks": 157830836,
+    "overlap_strict": 696,
+    "parameter_pairs": 22,
+    "saturation_only_contradictions": 2040,
+    "shift_constructions": 1794,
+    "sparse_profiles": 1185,
+    "word_equivalences": 2380772
+  }
+}

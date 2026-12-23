@@ -1,0 +1,153 @@
+{
+  "examples": {
+    "pruning": {
+      "actual_bad": 2,
+      "adaptive_worst": 3,
+      "greedy": 136,
+      "m": 2,
+      "n": 2,
+      "offline": 1,
+      "optimal": 1,
+      "positions": 2,
+      "sensitivity": 0,
+      "unrevealed": 137,
+      "values": [
+        0,
+        2
+      ]
+    },
+    "search": {
+      "actual_bad": 2,
+      "adaptive_worst": 2,
+      "m": 2,
+      "n": 2,
+      "offline": 1,
+      "positions": 1,
+      "sensitivity": 1,
+      "unrevealed": 3,
+      "values": [
+        0,
+        1
+      ]
+    },
+    "sensitivity": {
+      "actual_bad": 2,
+      "adaptive_worst": 2,
+      "m": 2,
+      "n": 2,
+      "offline": 1,
+      "positions": 1,
+      "sensitivity": 0,
+      "unrevealed": 9,
+      "values": [
+        0,
+        1
+      ]
+    }
+  },
+  "panels": [
+    {
+      "all_unknown_cost": 1,
+      "m": 1,
+      "members": 1,
+      "metrics": {
+        "distinct_knowledge_states": 3,
+        "labelled_worlds": 4,
+        "minimum_points_total": 2
+      },
+      "n": 1,
+      "positions": 1
+    },
+    {
+      "all_unknown_cost": 2,
+      "m": 2,
+      "members": 2,
+      "metrics": {
+        "distinct_knowledge_states": 9,
+        "labelled_worlds": 16,
+        "minimum_points_total": 16
+      },
+      "n": 1,
+      "positions": 1
+    },
+    {
+      "all_unknown_cost": 4,
+      "m": 2,
+      "members": 4,
+      "metrics": {
+        "distinct_knowledge_states": 81,
+        "labelled_worlds": 256,
+        "minimum_points_total": 280,
+        "offline_below_worst_search": 95,
+        "sensitivity_not_tight": 12
+      },
+      "n": 2,
+      "positions": 1
+    },
+    {
+      "all_unknown_cost": 6,
+      "m": 3,
+      "members": 6,
+      "metrics": {
+        "distinct_knowledge_states": 729,
+        "labelled_worlds": 4096,
+        "minimum_points_total": 6912,
+        "offline_below_worst_search": 1899
+      },
+      "n": 1,
+      "positions": 2
+    },
+    {
+      "all_unknown_cost": 8,
+      "m": 2,
+      "members": 8,
+      "metrics": {
+        "distinct_knowledge_states": 6561,
+        "labelled_worlds": 65536,
+        "minimum_points_total": 47596,
+        "offline_below_worst_search": 20235,
+        "sensitivity_not_tight": 4032
+      },
+      "n": 3,
+      "positions": 1
+    },
+    {
+      "all_unknown_cost": 8,
+      "m": 2,
+      "members": 8,
+      "metrics": {
+        "distinct_knowledge_states": 6561,
+        "irredundant_not_minimum": 240,
+        "labelled_worlds": 65536,
+        "minimum_points_total": 69712,
+        "offline_below_worst_search": 32949,
+        "sensitivity_not_tight": 2160
+      },
+      "n": 2,
+      "positions": 2
+    },
+    {
+      "all_unknown_cost": 9,
+      "m": 3,
+      "members": 9,
+      "metrics": {
+        "distinct_knowledge_states": 19683,
+        "irredundant_not_minimum": 840,
+        "labelled_worlds": 262144,
+        "minimum_points_total": 550896,
+        "offline_below_worst_search": 175034,
+        "sensitivity_not_tight": 29736
+      },
+      "n": 2,
+      "positions": 1
+    }
+  ],
+  "summary": {
+    "distinct_knowledge_states": 33627,
+    "irredundant_not_minimum": 1080,
+    "labelled_worlds": 397588,
+    "minimum_points_total": 675414,
+    "offline_below_worst_search": 230212,
+    "sensitivity_not_tight": 35940
+  }
+}
