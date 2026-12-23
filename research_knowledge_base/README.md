@@ -7,6 +7,7 @@ Phase 1 研究知识库。主问题是在明确的输入域、数值语义和任
 - [分领域主题导航](topics/index.md)梳理定义、主要定理和知识依赖。
 - [学术综述](reviews/academic-phase1.md)和[业界前沿综述](reviews/industry-frontier.md)按证书对象比较研究。
 - [研究空白与实验](research_gaps/phase1.md)给出可证伪的假设、已有最接近工作和退出条件。
+- [可认证算法结构涌现的原创性核查](research_gaps/certifiable-emergence-2026-12-12.md)对照训练动力学、全域验证和机制认证的已有结果，给出证书对等价表示敏感的反例。
 - [核心阅读路线](roadmaps/core-reading.md)按数学依赖安排精读。
 - [原始来源索引](sources/index.md)链接每条主源和已完成的独立笔记。[完整元数据](database/papers.jsonl)、[关系索引](database/relations.jsonl)和 [BibTeX](bibliography/library.bib)共用稳定文献 ID。
 - [审计](logs/final-audit.md)记录计数、测试和核验边界。[进度](logs/progress.md)与各方向 discovery 日志提供恢复入口。

@@ -1,0 +1,124 @@
+{
+  "model": {
+    "seed": 27584,
+    "model_seed": 3886186240,
+    "offset": 61456408,
+    "file": "models/20-64-27584.npz",
+    "sha256": "5e131fefe816b84d6ad9174609a16043db2ff4e175c48a8df49bf9e4eb52031e"
+  },
+  "sources": {
+    "configs/plan.json": "34b403f9fdf77a5a8a2a843a72229a00a5e4a9106b87c0d7bbd1fbe4ca642e45",
+    "PROTOCOL.md": "0492c73534d5864a5f83a82feecc258be9f3a48212291b4a4b58d16dfacf158a",
+    "scripts/base.py": "eebd2b1761580056cebf95a53433dbcdd9ec8fb94c85566ad09a014c3a6acd61",
+    "proofs/cubic.py": "4f99eed51a5685a6501c6fde9a78f6c7c98e5562affc6f62f932d145a53ccdbb",
+    "verification/brute.cpp": "09d96da0cb8f5fe47c7d85d2d879aee25b9d481e1a33b117b635259089e3893f",
+    "verification/brute.py": "f1fe2cf309435e5b263b1532a51ad4346fee6441f8716afd67cd84bc97334e90",
+    "verification/check.py": "9643fc1e77f89bd293bf110d6eee847f2abed5672f5335cb70d9f64644293db6"
+  },
+  "kind": "iid",
+  "baseline": {
+    "accuracy": 0.998016357421875,
+    "wilson95": [
+      0.9974727326574353,
+      0.9984432289467098
+    ],
+    "total": 32768,
+    "correct": 32703,
+    "seed": 26888796,
+    "max_logit_error": 2.842170943040401e-14,
+    "shift_changes": 2,
+    "examples": [
+      [
+        21,
+        15,
+        3,
+        39,
+        19,
+        12,
+        24,
+        28,
+        16,
+        23,
+        16,
+        24,
+        7,
+        24,
+        8,
+        39,
+        22,
+        0,
+        1,
+        31
+      ],
+      [
+        11,
+        14,
+        33,
+        30,
+        24,
+        3,
+        34,
+        20,
+        43,
+        19,
+        43,
+        10,
+        21,
+        1,
+        6,
+        22,
+        17,
+        38,
+        27,
+        41
+      ],
+      [
+        32,
+        34,
+        37,
+        40,
+        41,
+        20,
+        15,
+        30,
+        40,
+        20,
+        7,
+        23,
+        46,
+        19,
+        10,
+        35,
+        25,
+        33,
+        38,
+        6
+      ]
+    ]
+  },
+  "cubic": 0.9196555930143948,
+  "check": {
+    "total": 1329227995784915872903807060280344576,
+    "accepted": 1222431960714912246456556866526215629,
+    "groups": 17286,
+    "failed_members": 0
+  },
+  "mechanism": {
+    "sv": [
+      6097.788306646077,
+      8.16061608967111,
+      4.173658223657334,
+      3.7394547235786533
+    ],
+    "ratio": 747.2215626420714,
+    "direct_range": 3.31549411246558,
+    "pv_range": 7.140116654905222,
+    "copy": 19
+  },
+  "baseline_s": 0.33935209998162463,
+  "cubic_s": 0.03506230001221411,
+  "check_s": 0.02144340000813827,
+  "cert_sha256": "2c6d1e1660ccab736093d630417b6e29b0e3f2ef7f9ebc5bd583f59aa179e246",
+  "bytes": 6319,
+  "peak_bytes": 107794432
+}

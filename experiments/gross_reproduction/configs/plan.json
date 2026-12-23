@@ -1,0 +1,9 @@
+{
+  "target":"2406.11779v14", "commit":"fb5b181d52930127b65a6b412e58263988731fc0",
+  "configs":[[4,64],[5,64],[10,64],[10,128],[20,64]],
+  "d_model":32, "d_head":32, "layers":1, "heads":1, "positions":"learned",
+  "scale":"sqrt(d_head)", "bias":false, "mlp":false, "norm":false, "readout":"last",
+  "retrain":[123,124,125],"steps":3000,"batch":128,"lr":0.001,"optimizer":"AdamW","weight_decay":0.01,"betas":[0.9,0.999],
+  "inference":"fp64", "guard":1e-10, "sample_n":32768, "rng_salt":20261212,
+  "brute_workers":12, "exact_k":4, "strategies":"2 + 10 * 5 * 2"
+}

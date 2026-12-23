@@ -1,0 +1,162 @@
+{
+  "commit": "fb5b181d52930127b65a6b412e58263988731fc0",
+  "config": {
+    "n_layers": 1,
+    "n_heads": 1,
+    "d_head": 32,
+    "d_model": 32,
+    "n_ctx": 4,
+    "d_vocab": 64,
+    "d_vocab_out": 64,
+    "act_fn": null,
+    "d_mlp": null,
+    "attn_only": true,
+    "normalization_type": null,
+    "use_attn_scale": true,
+    "positional_embedding_type": "standard",
+    "attention_dir": "causal"
+  },
+  "source_sha256": "67ae3f468af34451f5ff2c0f9432ece1e1210bf51c0e79f50d27aa8c5e1fd702",
+  "training": {
+    "implementation": "independent PyTorch last-query only",
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "threads": 1,
+    "seed_function_sha256": "910622872a81825ccb44a317f31462fe99a410ec42a5252c848bc853c27c5129",
+    "seeds": [
+      123,
+      124,
+      125
+    ],
+    "dtype": "float32",
+    "device": "cpu",
+    "deterministic": true,
+    "biases": "zero, frozen",
+    "init": "gpt2",
+    "init_std": 0.1414213562373095,
+    "parameter_order": [
+      "E",
+      "P",
+      "Q",
+      "O",
+      "K",
+      "V",
+      "U"
+    ],
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "steps": 3000,
+    "batch_size": 128,
+    "samples": 384000,
+    "loss": "mean negative log probability using log1p",
+    "sampling": "uniform with replacement",
+    "test_samples": 1024
+  },
+  "models": {
+    "123": {
+      "seed": 123,
+      "model_seed": 613947648,
+      "dataset_seed": 1914904320,
+      "train_seed": 3402695680,
+      "test_seed": 3741094656,
+      "init_sha256": "26c331040739edd459c26dfcbb4f7e06e32d5a911e92e1f0e7e889efda2caf67",
+      "train_tensor_sha256": "a97ce0fe3557382ab0614c09bce8f8975e32e6dc5fed8dce298a2027dd7fdbf9",
+      "test_tensor_sha256": "cd7c7f86c8aab3a7cc875501494999b65ba2636b7cc00dc9dd90ce81f5716607",
+      "train": {
+        "total": 384000,
+        "correct": 383702,
+        "accuracy": 0.9992239583333333,
+        "loss": 0.004158494344563223
+      },
+      "test": {
+        "total": 1024,
+        "correct": 1023,
+        "accuracy": 0.9990234375,
+        "loss": 0.003516654673148878
+      },
+      "setup_wall_s": 1.0388391000160482,
+      "setup_cpu_s": 0.875,
+      "wall_s": 2.74693500000285,
+      "cpu_s": 2.75,
+      "evaluation_wall_s": 0.704508299997542,
+      "evaluation_cpu_s": 0.703125,
+      "peak_bytes": 279199744,
+      "file": "models/train-4-64-123.npz",
+      "sha256": "d78ada78192c99e4a0ba520516969af5897d826b558bb890e9306db86ff9ca8d",
+      "log": "logs/train-4-64-123.csv",
+      "log_sha256": "1f8459aa04e7cecae2373124e3459d3561fb8447f98b375af532a27737186d8a"
+    },
+    "124": {
+      "seed": 124,
+      "model_seed": 1053793024,
+      "dataset_seed": 569634816,
+      "train_seed": 942545152,
+      "test_seed": 853559552,
+      "init_sha256": "a4310bddc2ee4a13a15bf5e071e4d1ca912413e907ac968ec392a9e20e52083f",
+      "train_tensor_sha256": "1af1a7a95c4061ad665148543723760d18f592d6ac729705ea9aa5e38846fbfa",
+      "test_tensor_sha256": "603413055e834540f9507bf07fd5adf7e8c0d6fce782cbb6fb59a935b169240e",
+      "train": {
+        "total": 384000,
+        "correct": 382442,
+        "accuracy": 0.9959427083333333,
+        "loss": 0.011742269934465487
+      },
+      "test": {
+        "total": 1024,
+        "correct": 1020,
+        "accuracy": 0.99609375,
+        "loss": 0.009957500908058137
+      },
+      "setup_wall_s": 1.0116789999883622,
+      "setup_cpu_s": 0.640625,
+      "wall_s": 2.8719393000064883,
+      "cpu_s": 2.828125,
+      "evaluation_wall_s": 0.6917548000055831,
+      "evaluation_cpu_s": 0.65625,
+      "peak_bytes": 280047616,
+      "file": "models/train-4-64-124.npz",
+      "sha256": "5a421df13367634dccd8e39d6d108a636abaf36820d7fb5f32ef40fc6e1ea4bb",
+      "log": "logs/train-4-64-124.csv",
+      "log_sha256": "7118c487ddcd05df45b8e6f34aab6751e0b721c4ad2567d7d838d4821659ab1f"
+    },
+    "125": {
+      "seed": 125,
+      "model_seed": 1709333760,
+      "dataset_seed": 179206144,
+      "train_seed": 2190862592,
+      "test_seed": 591312128,
+      "init_sha256": "968eef67bc270fe0078f7baef29be01d1d632116abc9d1e442c4539d192b90d7",
+      "train_tensor_sha256": "29c9b7b555f9a21b3385a9d9d1f7414153e1b05b66532a7a0e8bbd21c6812bc1",
+      "test_tensor_sha256": "558f40f5153e3f7318f59829ecb4ec2b661ac8ada90db6fa209df1279c9a7399",
+      "train": {
+        "total": 384000,
+        "correct": 381602,
+        "accuracy": 0.9937552083333333,
+        "loss": 0.0271352578306105
+      },
+      "test": {
+        "total": 1024,
+        "correct": 1012,
+        "accuracy": 0.98828125,
+        "loss": 0.04311458655865863
+      },
+      "setup_wall_s": 0.006306199997197837,
+      "setup_cpu_s": 0.0,
+      "wall_s": 2.752947700006189,
+      "cpu_s": 2.734375,
+      "evaluation_wall_s": 0.7047913999995217,
+      "evaluation_cpu_s": 0.703125,
+      "peak_bytes": 280211456,
+      "file": "models/train-4-64-125.npz",
+      "sha256": "1f424d2affcdf272b9bb1491e2a3507d1d0958ab43a8c0a502cab39a44d09bcc",
+      "log": "logs/train-4-64-125.csv",
+      "log_sha256": "715300956ca466b6a82b2aa6d32986a71c7c2d6369d7f7d336f55288be8701df"
+    }
+  }
+}

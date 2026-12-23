@@ -1,0 +1,53 @@
+{
+  "sources": {
+    "configs/plan.json": "34b403f9fdf77a5a8a2a843a72229a00a5e4a9106b87c0d7bbd1fbe4ca642e45",
+    "PROTOCOL.md": "0492c73534d5864a5f83a82feecc258be9f3a48212291b4a4b58d16dfacf158a",
+    "verification/stable.py": "3f62e7c2752759628e4a950043db0a5d21d1b0340467dcbdc81806bc7ba14e9e",
+    "verification/replay.py": "fd00e3b39fbe6f5c87a9427526a8723f426e62a0655de64de5f630d3193447a8",
+    "verification/subcheck.py": "0a49e830068d5ee5d3c4a509a8eb4e069cbbfdf8c82e5840752dcb69af7029b2",
+    "scripts/base.py": "eebd2b1761580056cebf95a53433dbcdd9ec8fb94c85566ad09a014c3a6acd61",
+    "scripts/summary.py": "914d708a258e00e9a184a1e9286dd86035753e07bbe72e111ee535170b44d9c7"
+  },
+  "totals": {
+    "models": 2,
+    "strategies": 202,
+    "exhaustive": 2,
+    "groups": 12113,
+    "union": 11181,
+    "extra": 0,
+    "time_s": 0.009815500001423061,
+    "failed": 174950,
+    "total": 33554432,
+    "correct": 33379482
+  },
+  "records": [
+    {
+      "case": "train-4-64-124",
+      "base": "c77d2bcd1cfad2f2e25063772641e6349a4d53613dee71d926eece5baf329ac9",
+      "sub": "93d6693335768da620b3aa422f6d7c0068126e926ec6f0e4d68eb9d1af6189d5",
+      "certified": 15815769,
+      "extra": 0,
+      "groups": 6094,
+      "union": 5684,
+      "time_s": 0.005045500001870096,
+      "failed": 68632,
+      "exhaustive": true,
+      "correct": 16708584,
+      "total": 16777216
+    },
+    {
+      "case": "train-4-64-125",
+      "base": "605db0d69533e5c5e9cfb2c59f201925aa16a9f6a3774f6507d59c4e3ae3edd2",
+      "sub": "4f083310f0ef7b90ea99822df2d6b2e1045b45ee8f5a74ddc22f4c04625f78a5",
+      "certified": 15587937,
+      "extra": 0,
+      "groups": 6019,
+      "union": 5497,
+      "time_s": 0.004769999999552965,
+      "failed": 106318,
+      "exhaustive": true,
+      "correct": 16670898,
+      "total": 16777216
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+k=4 v=64 n=151 train_mean=0.9991684258 train_std=0.0014634624 evaluated_per_model=16777216
+k=5 v=64 n=151 train_mean=0.9988097579 train_std=0.0025004364 evaluated_per_model=5517815
+k=10 v=64 n=151 train_mean=0.9986406422 train_std=0.0015315229 evaluated_per_model=6921034
+k=10 v=128 n=151 train_mean=0.9968440777 train_std=0.0032198409 evaluated_per_model=55301770
+AnySubcubic differs 10 128 24144 0.5593397871618695 0.5588512789910967
+k=20 v=64 n=151 train_mean=0.9953440777 train_std=0.0139697780 evaluated_per_model=7874308
+R1 verified 5 x 151 x 102 cached records plus 755 training rows
+strict rounding exception {'k': 10, 'v': 64, 'method': 'SvdEU', 'n': 151, 'mean': 9.485586266740479e-12, 'std': 1.1617388147356953e-10, 'min': 2.5153490401663706e-17, 'max': 1.4323192415108266e-09, 'variants': 1, 'r0_mean': '0e-12', 'r0_std': '100e-12', 'delta_pp': 9.48558626674048e-10, 'mean_literal_match': False, 'std_literal_match': False, 'metric': 'lower_bound', 'grade': 'R1'}
+strict rounding exception {'k': 20, 'v': 64, 'method': 'SvdEU', 'n': 151, 'mean': 6.897859833837107e-05, 'std': 0.0005835223542448022, 'min': 8.275480229788904e-36, 'max': 0.0055651799275074, 'variants': 1, 'r0_mean': '1.0e-4', 'r0_std': '6.0e-4', 'delta_pp': -0.003102140166162894, 'mean_literal_match': False, 'std_literal_match': False, 'metric': 'lower_bound', 'grade': 'R1'}
+strict rounding exception {'k': 20, 'v': 64, 'method': 'SvdBoth', 'n': 151, 'mean': 5.743656364828263e-05, 'std': 0.0004963270267732422, 'min': 8.275480229788904e-36, 'max': 0.0045435877641952, 'variants': 1, 'r0_mean': '1.0e-4', 'r0_std': '5.0e-4', 'delta_pp': -0.004256343635171737, 'mean_literal_match': False, 'std_literal_match': True, 'metric': 'lower_bound', 'grade': 'R1'}
+official 755 510 77010
+Counter({(4, 64, 'within'): 15251, (20, 64, 'within'): 15156, (10, 64, 'within'): 15102, (5, 64, 'within'): 15058, (10, 128, 'within'): 14802, (10, 128, 'outside'): 415, (5, 64, 'outside'): 190, (5, 64, 'different_estimators'): 151, (10, 64, 'different_estimators'): 151, (10, 128, 'different_estimators'): 151, (20, 64, 'different_estimators'): 151, (4, 64, 'outside'): 149, (10, 64, 'outside'): 149, (20, 64, 'outside'): 90, (10, 128, 'integer_diff'): 34, (20, 64, 'integer_diff'): 5, (5, 64, 'integer_diff'): 3, (4, 64, 'integer_diff'): 2})
+4 64 Brute 0.999151968 0.0014773 0.999152
+4 64 Cubic 0.953067094 0.0087055 0.9530671
+4 64 SubCubic 0.702419456 0.0328202 0.7360239
+4 64 NoMean 0.349474885 0.0798905 0.3641737
+4 64 LowQK 0.674876948 0.0349124 0.7072883
+4 64 SvdQK 0.284100496 0.0716301 0.2964298
+4 64 LowEU 0.632841963 0.0617008 0.6624467
+4 64 SvdEU 3.379e-06 1e-07 3.4e-06
+4 64 LowBoth 0.609549308 0.0604747 0.638101
+4 64 SvdBoth 3.379e-06 1e-07 3.4e-06
+4 64 QuadQK 0.315511926 0.0369165 0.3324525
+4 64 QuadBoth 0.283217256 0.0364312 0.2974663
+5 64 Brute 0.99879405 0.0025315 0.9987941
+5 64 Cubic 0.941153236 0.0112296 0.9411532
+5 64 SubCubic 0.705377653 0.031067 0.7508536
+10 64 Brute 0.998615998 0.0015877 0.998616
+10 64 Cubic 0.91383962 0.020729 0.9138396
+10 64 SubCubic 0.67444121 0.0277606 0.7769423
+10 128 Brute 0.996771604 0.0032664 0.9967716
+10 128 Cubic 0.882282992 0.0121429 0.882283
+10 128 SubCubic 0.621554766 0.0309181 0.6664405
+20 64 Brute 0.995296453 0.0138993 0.9952965
+20 64 Cubic 0.884457348 0.0401491 0.8844573
+20 64 SubCubic 0.561208769 0.0429699 0.756973
+R3 151 102 0
+4 64 Brute 0.998849709 0.0025651 0.9988497
+4 64 Cubic 0.952701456 0.0111595 0.9527015
+4 64 SubCubic 0.70799293 0.0348641 0.7419
+4 64 NoMean 0.351913111 0.0768742 0.3666808
+4 64 LowQK 0.681182797 0.0350541 0.7139267
+4 64 SvdQK 0.282690992 0.0692707 0.2949572
+4 64 LowEU 0.634156625 0.0651165 0.6638461
+4 64 SvdEU 3.378e-06 1e-07 3.4e-06
+4 64 LowBoth 0.610790128 0.0648237 0.6394438
+4 64 SvdBoth 3.378e-06 1e-07 3.4e-06
+4 64 QuadQK 0.319664551 0.0367119 0.3369046
+4 64 QuadBoth 0.282076712 0.038018 0.2963086
+controls 2 102 0
+4 64 Brute 0.994786084 0.0011231 0.9947861
+4 64 Cubic 0.93590337 0.0067899 0.9359034
+4 64 SubCubic 0.678931862 0.0140577 0.7119424
+4 64 NoMean 0.371990383 0.0131316 0.38738
+4 64 LowQK 0.646877438 0.0237737 0.6779827
+4 64 SvdQK 0.3155182 0.0462334 0.3294373
+4 64 LowEU 0.500455618 0.0353717 0.5230328
+4 64 SvdEU 3.397e-06 0.0 3.4e-06
+4 64 LowBoth 0.494736135 0.0377308 0.5171351
+4 64 SvdBoth 3.397e-06 0.0 3.4e-06
+4 64 QuadQK 0.302984953 0.0344983 0.3195353
+4 64 QuadBoth 0.239132434 0.0003236 0.2511215
+OK 908 models 91708 certificates and 908 evaluations

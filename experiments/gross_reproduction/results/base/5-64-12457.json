@@ -1,0 +1,79 @@
+{
+  "model": {
+    "seed": 12457,
+    "model_seed": 2694234368,
+    "offset": 34623512,
+    "file": "models/5-64-12457.npz",
+    "sha256": "4210f292599061dd476b02de3e089b93ed8776479d0bf551ad98da561ec03c38"
+  },
+  "sources": {
+    "configs/plan.json": "34b403f9fdf77a5a8a2a843a72229a00a5e4a9106b87c0d7bbd1fbe4ca642e45",
+    "PROTOCOL.md": "0492c73534d5864a5f83a82feecc258be9f3a48212291b4a4b58d16dfacf158a",
+    "scripts/base.py": "eebd2b1761580056cebf95a53433dbcdd9ec8fb94c85566ad09a014c3a6acd61",
+    "proofs/cubic.py": "4f99eed51a5685a6501c6fde9a78f6c7c98e5562affc6f62f932d145a53ccdbb",
+    "verification/brute.cpp": "09d96da0cb8f5fe47c7d85d2d879aee25b9d481e1a33b117b635259089e3893f",
+    "verification/brute.py": "f1fe2cf309435e5b263b1532a51ad4346fee6441f8716afd67cd84bc97334e90",
+    "verification/check.py": "9643fc1e77f89bd293bf110d6eee847f2abed5672f5335cb70d9f64644293db6"
+  },
+  "kind": "iid",
+  "baseline": {
+    "accuracy": 0.999908447265625,
+    "wilson95": [
+      0.9997308343856948,
+      0.9999688633309238
+    ],
+    "total": 32768,
+    "correct": 32765,
+    "seed": 26723669,
+    "max_logit_error": 6.039613253960852e-14,
+    "shift_changes": 4,
+    "examples": [
+      [
+        3,
+        10,
+        6,
+        7,
+        8
+      ],
+      [
+        6,
+        2,
+        2,
+        11,
+        0
+      ],
+      [
+        4,
+        1,
+        4,
+        9,
+        5
+      ]
+    ]
+  },
+  "cubic": 0.9506392041221261,
+  "check": {
+    "total": 1073741824,
+    "accepted": 1020741073,
+    "groups": 7957,
+    "failed_members": 0
+  },
+  "mechanism": {
+    "sv": [
+      9352.395252665703,
+      11.376992071164226,
+      6.8510644888069,
+      5.543041834580219
+    ],
+    "ratio": 822.0446313195556,
+    "direct_range": 4.204331154811401,
+    "pv_range": 8.78081858714476,
+    "copy": 51
+  },
+  "baseline_s": 0.09919680000166409,
+  "cubic_s": 0.008596700005000457,
+  "check_s": 0.007804900000337511,
+  "cert_sha256": "60cfde25744d27f0121552c5092838901d690e5ff6fc5e3c0de33afbf5131157",
+  "bytes": 3784,
+  "peak_bytes": 107794432
+}

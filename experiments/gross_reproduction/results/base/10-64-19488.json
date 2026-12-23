@@ -1,0 +1,94 @@
+{
+  "model": {
+    "seed": 19488,
+    "model_seed": 2146102016,
+    "offset": 45834264,
+    "file": "models/10-64-19488.npz",
+    "sha256": "9b04fccbdaecc4c6451cfbdebe5b564a9930b7a8b2d5d5b96ecba12f95aea17a"
+  },
+  "sources": {
+    "configs/plan.json": "34b403f9fdf77a5a8a2a843a72229a00a5e4a9106b87c0d7bbd1fbe4ca642e45",
+    "PROTOCOL.md": "0492c73534d5864a5f83a82feecc258be9f3a48212291b4a4b58d16dfacf158a",
+    "scripts/base.py": "eebd2b1761580056cebf95a53433dbcdd9ec8fb94c85566ad09a014c3a6acd61",
+    "proofs/cubic.py": "4f99eed51a5685a6501c6fde9a78f6c7c98e5562affc6f62f932d145a53ccdbb",
+    "verification/brute.cpp": "09d96da0cb8f5fe47c7d85d2d879aee25b9d481e1a33b117b635259089e3893f",
+    "verification/brute.py": "f1fe2cf309435e5b263b1532a51ad4346fee6441f8716afd67cd84bc97334e90",
+    "verification/check.py": "9643fc1e77f89bd293bf110d6eee847f2abed5672f5335cb70d9f64644293db6"
+  },
+  "kind": "iid",
+  "baseline": {
+    "accuracy": 0.999359130859375,
+    "wilson95": [
+      0.9990204189250442,
+      0.9995807747589209
+    ],
+    "total": 32768,
+    "correct": 32747,
+    "seed": 26780700,
+    "max_logit_error": 6.483702463810914e-14,
+    "shift_changes": 1,
+    "examples": [
+      [
+        7,
+        23,
+        28,
+        20,
+        22,
+        30,
+        14,
+        28,
+        8,
+        0
+      ],
+      [
+        25,
+        17,
+        30,
+        7,
+        9,
+        8,
+        2,
+        0,
+        10,
+        14
+      ],
+      [
+        18,
+        24,
+        11,
+        5,
+        20,
+        11,
+        0,
+        20,
+        15,
+        3
+      ]
+    ]
+  },
+  "cubic": 0.912447956582214,
+  "check": {
+    "total": 1152921504606846976,
+    "accepted": 1051980870978209101,
+    "groups": 14057,
+    "failed_members": 0
+  },
+  "mechanism": {
+    "sv": [
+      8357.499614926115,
+      7.505895246604649,
+      4.807072192952138,
+      3.736115696799293
+    ],
+    "ratio": 1113.4580673380294,
+    "direct_range": 4.560675200666238,
+    "pv_range": 6.2210099809801225,
+    "copy": 35
+  },
+  "baseline_s": 0.17299890000140294,
+  "cubic_s": 0.017024100001435727,
+  "check_s": 0.011293999996269122,
+  "cert_sha256": "31b6d3ef044428ee9c4cd4048fc8e0f173d7c9cf2512eedaaeba4c3984c1c631",
+  "bytes": 5138,
+  "peak_bytes": 107794432
+}
