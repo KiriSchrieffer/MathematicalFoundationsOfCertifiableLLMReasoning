@@ -3,3 +3,14 @@
 # Keep experiment artifacts byte-for-byte identical for SHA-256 verification.
 experiments/max_of_k/results/** -text !eol
 *.npz binary
+
+# Keep the frozen log bytes intact, including CRLF in Windows transcripts.
+experiments/fp_certification/phase3e2/**/*.log -text !eol
+
+# Only the originating checkout has the redaction filter. Public copies are already clean.
+experiments/fp_certification/phase3e2/pairing/new32/76001/unclosed.json filter=redactWindowsUser
+experiments/fp_certification/phase3e2/pairing/new32/logs/21736_0.log filter=redactWindowsUser
+experiments/fp_certification/phase3e2/results/historical/official/*/stdout.log filter=redactWindowsUser
+experiments/fp_certification/phase3e2/rounding/development/logs/49436_*.log filter=redactWindowsUser
+experiments/fp_certification/phase3e2/speed_width/results/v1/50-16-32/failure.json filter=redactWindowsUser
+experiments/fp_certification/phase3e2/speed_width/results/v1/50-16-32/stdout.log filter=redactWindowsUser
