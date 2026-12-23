@@ -1,0 +1,157 @@
+{
+  "task": {
+    "seed": 913,
+    "sha256": "b9645cb898837a039ba27c9633d2970425f717a747b64b4a3b6db4b7badffbc8",
+    "v": 16,
+    "d": 32,
+    "oracle_first": true,
+    "label": "913-16-32"
+  },
+  "packet": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "b6e08fd4e62842bbf3795ad52573d9d63ff6a1cf3954542183d00e3c5c1bf8f0",
+      "archive": "00d8fb877068e251147a97b37484219363e1f87f596c1e09e3044d8071640891",
+      "k": 4,
+      "v": 16,
+      "d": 32,
+      "domain": 65536
+    },
+    "identity": "eb5f050b64c9bbe146c0741f564a4c5bcaf590f6dce7fac046ed727270ca6395",
+    "model": [
+      {
+        "front": 0.004927500005578622,
+        "constants": 0.011780400003772229,
+        "projection": 0.003376599997864105,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.004573400001390837,
+        "constants": 0.011840599996503443,
+        "projection": 0.003052400003070943,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 65536,
+      "reverse": 5882,
+      "band": 4,
+      "reverse_groups": 351,
+      "band_groups": 4,
+      "slices": 264,
+      "whole_pass": 68,
+      "whole_reverse": 106,
+      "active_total": 159,
+      "all_rival_inputs": 39588,
+      "all_rival_classes": 61,
+      "lose_inputs": 2,
+      "lose_groups": 2,
+      "lose_singletons": 2,
+      "win_inputs": 2,
+      "win_groups": 2,
+      "win_singletons": 2,
+      "box_calls": 4,
+      "directions": 4,
+      "box_single": 4,
+      "proved": 59652,
+      "refuted": 5884,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.0007970999868120998,
+        "search": 0.0010982999665429816,
+        "box": 0.0006494000263046473,
+        "total": 0.0026437000051373616
+      },
+      "exp_cache": {
+        "hits": 19,
+        "misses": 13,
+        "maxsize": 65536,
+        "currsize": 13
+      }
+    },
+    "verified": {
+      "inputs": 65536,
+      "reverse": 5882,
+      "band": 4,
+      "terminal_groups": 4,
+      "proved": 59652,
+      "refuted": 5884,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 2,
+        "lose_groups": 2,
+        "lose_singletons": 2,
+        "win_inputs": 2,
+        "win_groups": 2,
+        "win_singletons": 2
+      },
+      "calls": {
+        "box_calls": 4,
+        "directions": 4,
+        "box_single": 4
+      },
+      "seconds": {
+        "enclosure": 0.0008184999751392752,
+        "rectangles": 0.001099100016290322,
+        "box": 0.0005481999978655949,
+        "total": 0.0025397999997949228
+      }
+    },
+    "bytes": 1946,
+    "uncompressed": 11856,
+    "seconds": {
+      "load_prepare": 0.037554299997282214,
+      "search_generate": 0.0026578999968478456,
+      "archive": 0.003475100005744025,
+      "clear_rebuild": 0.03396089999296237,
+      "reload": 0.009299199999077246,
+      "replay": 0.002555900005972944,
+      "materialize": 0.00033120000443886966,
+      "candidate": 0.043687299999874085,
+      "checking": 0.04581599999801256,
+      "without_ids": 0.08950329999788664,
+      "total": 0.08983450000232551,
+      "build_separate": 2.364679599995725
+    }
+  },
+  "ids": "3cb4a5f7d25300bf097f7fc80f9dad30cb65ccd3ff9bfcd69a551cd4f891c46f",
+  "compile": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-mavx2",
+      "-mpopcnt",
+      "-mno-fma",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static",
+      "-DTRANSPOSE_V2",
+      "-DTOP_GATE"
+    ],
+    "parallel_compile": false,
+    "unit_sha256": "8a4b088eec1c3fb16ce8f6e6b3b7040b1a01915943e6614cf5f30b798479284c",
+    "compile": 2.364679599995725,
+    "sources": {
+      "fast/propose.cpp": "1ec55a9ddb0e89f3516d66e34a4d56eaf487f3040e7d2826c0ef92483a636237",
+      "fast/interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+      "fast/ids.cpp": "169d358c12aa997b0cec31e5fb87f6ec4729897c786c0c22c0e8f4604afa6bd0",
+      "verification/sparse.cpp": "89309cd9f08b5e924c9681d2cb28bfde92b45cbbe3b617da321dc31262bc35c6",
+      "fast/columns.cpp": "9077b2fe545557e362a34b8dc5ae1a9b080bdcee09e6951cdad96543188a1d26",
+      "fast/local.hpp": "0cdcacbea3702ca4351274b2806a03fbb9c0a9034b4582a9519f143e672e5162",
+      "fast/gate.hpp": "f5ab2067a7bf2e3dbd5a23a63d473eec2b1e1e5402d732e825e579347ee55880",
+      "verification/gate.hpp": "feaba724d787a991f8ca6ae58358f371a8caabf4668f4b920343620c345ce41a",
+      "verification/scale.cpp": "886042dfcb7d6e0733fac35ef0fdfa7d2e0da48837ccf432de39071a2b67f79e",
+      "scale/scale.cpp": "16fb773ae49a08f5fae219240dbf0c6e1625b000692e7246ac16bf9499e9c6f4",
+      "native.cpp": "9a92eedb5c64ff083cc57b893c2f77950ece0c2f3ef9673ea31e8a47eb8e2a17"
+    }
+  },
+  "completed": "2026-12-22T08:46:10.832998+00:00",
+  "cpu_s": 0.078125,
+  "peak_bytes": 50561024
+}

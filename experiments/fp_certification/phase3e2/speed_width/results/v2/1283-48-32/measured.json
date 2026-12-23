@@ -1,0 +1,136 @@
+{
+  "task": {
+    "seed": 1283,
+    "sha256": "c9da1509b3324a100a994b75b36f137b8819f814aa879d3da294cfeebba02015",
+    "v": 48,
+    "d": 32,
+    "oracle_first": true,
+    "label": "1283-48-32"
+  },
+  "measured": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "48b7badb31ead90f2fd22bb6d4dfcad385536b9732be7b9fc99b2b4f923e68c5",
+      "archive": "be835c757e74891c338eedacf1c7fc2ff4368051a93bcd2fe1952e0b4a581215",
+      "k": 4,
+      "v": 48,
+      "d": 32,
+      "domain": 5308416
+    },
+    "identity": "ebb7181a4231fda8380fe9bfcb900199f089ed7da4785eb41f0bdede9a222711",
+    "model": [
+      {
+        "front": 0.008646199989016168,
+        "constants": 0.029244800010928884,
+        "projection": 0.017436399997677654,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.009043999991263263,
+        "constants": 0.02872190000198316,
+        "projection": 0.01771280000684783,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 5308416,
+      "reverse": 2879,
+      "band": 1,
+      "reverse_groups": 449,
+      "band_groups": 1,
+      "slices": 3110,
+      "whole_pass": 2798,
+      "whole_reverse": 52,
+      "active_total": 343,
+      "all_rival_inputs": 1650182,
+      "all_rival_classes": 421,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 1,
+      "directions": 1,
+      "box_single": 1,
+      "proved": 5305536,
+      "refuted": 2880,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.013878400044632144,
+        "search": 0.06557169994630385,
+        "box": 0.000995700029307045,
+        "total": 0.08077409998804796
+      },
+      "exp_cache": {
+        "hits": 4,
+        "misses": 4,
+        "maxsize": 65536,
+        "currsize": 4
+      }
+    },
+    "verified": {
+      "inputs": 5308416,
+      "reverse": 2879,
+      "band": 1,
+      "terminal_groups": 1,
+      "proved": 5305536,
+      "refuted": 2880,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 1,
+        "directions": 1,
+        "box_single": 1
+      },
+      "seconds": {
+        "enclosure": 0.013972299959277734,
+        "rectangles": 0.07900740001059603,
+        "box": 0.0014233999972930178,
+        "total": 0.09464979999756906
+      }
+    },
+    "bytes": 2030,
+    "uncompressed": 15148,
+    "seconds": {
+      "load_prepare": 0.06372029999329243,
+      "search_generate": 0.08079069999803323,
+      "archive": 0.0062840000027790666,
+      "clear_rebuild": 0.0741963000036776,
+      "reload": 0.004923599990434013,
+      "replay": 0.0946649000106845,
+      "materialize": 0.0005375999899115413,
+      "candidate": 0.15079499999410473,
+      "checking": 0.17378480000479612,
+      "without_ids": 0.32457979999890085,
+      "total": 0.3251173999888124,
+      "build_separate": 2.4205774999863934
+    }
+  },
+  "peak_bytes": 69115904,
+  "proof_cpu": 0.3125,
+  "oracle": {
+    "fixed": false,
+    "timing": {
+      "front": 0.0051801999943563715,
+      "exponent": 0.003296399998362176,
+      "scan": 0.533948700001929,
+      "compact": 0.0001934000028995797
+    },
+    "target_ties": 0,
+    "strict_wrong": 2880,
+    "fallbacks": 0,
+    "load_s": 0.00691979999828618,
+    "total_s": 0.5495451999886427,
+    "cpu_s": 0.546875,
+    "source": "be835c757e74891c338eedacf1c7fc2ff4368051a93bcd2fe1952e0b4a581215",
+    "strict": 5305536,
+    "failed": 2880,
+    "raw_ids": "027cd7999ceb0c5166d8d3c81ee14daf00ea49f6d48c03c7abfc8db14d1fa73c"
+  },
+  "ids_file": "8a723baefc170a95e5533157a07001e2bb1547818099fe73f0b5b41ac607352e",
+  "sealed": "4d62d9dffed840bcb93632c2864b8fe19254aa21bc5bc94938883298ba10075b",
+  "completed": "2026-12-22T08:47:27.625755+00:00"
+}

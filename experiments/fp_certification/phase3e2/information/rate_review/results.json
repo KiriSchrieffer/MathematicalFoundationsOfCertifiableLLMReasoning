@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "local.py": "e1b339014fb7833da940d74f3202ff8d9beafd65296cebd6c9d6ce09924ca6d8",
+    "game.py": "5d5f87c447aca9582e61b68bfbb7c5f4bec86653eea007b8e75ba9fd5271ad22",
+    "audit.py": "9efef1ee4ef4dfb7a524f3d4764a472427f3db8f025af690beba8967317b049b"
+  },
+  "local": {
+    "single": 139,
+    "scales_tested": 13556,
+    "symbolically_equal": 40,
+    "interior": 1648,
+    "tiny_selected": 310,
+    "one_to_complement": 251,
+    "all_to_selected": 87
+  },
+  "dynamic": {
+    "counts": {
+      "exact_s": 1619,
+      "strict_if_exact": 0,
+      "peak_states": 16413,
+      "linear": 263,
+      "both_initial_rules": 1619,
+      "early_levels": 1808,
+      "late_levels": 2480,
+      "binary_equalities": 735,
+      "bfs_stops": 1206,
+      "exponential": 1356
+    },
+    "more_levels": {
+      "early_levels": 2622,
+      "late_levels": 2559,
+      "binary_equalities": 312,
+      "bfs_stops": 1248
+    },
+    "largest_observed": {
+      "2": {
+        "ratio": "12/11",
+        "shape": [
+          16
+        ],
+        "r": 1,
+        "s": 2,
+        "b": 2,
+        "online": 12,
+        "minimax": 11
+      },
+      "3": {
+        "ratio": "4/3",
+        "shape": [
+          9
+        ],
+        "r": 1,
+        "s": 2,
+        "b": 3,
+        "online": 4,
+        "minimax": 3
+      },
+      "4": {
+        "ratio": "3/2",
+        "shape": [
+          4,
+          4
+        ],
+        "r": 1,
+        "s": 3,
+        "b": 4,
+        "online": 9,
+        "minimax": 6
+      },
+      "5": {
+        "ratio": "9/7",
+        "shape": [
+          5
+        ],
+        "r": 2,
+        "s": 5,
+        "b": 4,
+        "online": 9,
+        "minimax": 7
+      }
+    }
+  },
+  "labeled": {
+    "placements": 9462,
+    "stops": 228
+  },
+  "boundary": {
+    "initial": 9,
+    "hidden": [
+      0,
+      3,
+      5
+    ],
+    "after_two_original": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "after_two_rebalanced": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "coefficient_upper": "51677588560500/29401228771339"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "fast": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-mavx2",
+      "-mpopcnt",
+      "-mno-fma",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static",
+      "-DTRANSPOSE_V2",
+      "-DTOP_GATE"
+    ],
+    "parallel_compile": false,
+    "unit_sha256": "8a4b088eec1c3fb16ce8f6e6b3b7040b1a01915943e6614cf5f30b798479284c",
+    "compile": 2.3566087999934098,
+    "sources": {
+      "fast/propose.cpp": "1ec55a9ddb0e89f3516d66e34a4d56eaf487f3040e7d2826c0ef92483a636237",
+      "fast/interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+      "fast/ids.cpp": "169d358c12aa997b0cec31e5fb87f6ec4729897c786c0c22c0e8f4604afa6bd0",
+      "verification/sparse.cpp": "89309cd9f08b5e924c9681d2cb28bfde92b45cbbe3b617da321dc31262bc35c6",
+      "fast/columns.cpp": "9077b2fe545557e362a34b8dc5ae1a9b080bdcee09e6951cdad96543188a1d26",
+      "fast/local.hpp": "0cdcacbea3702ca4351274b2806a03fbb9c0a9034b4582a9519f143e672e5162",
+      "fast/gate.hpp": "f5ab2067a7bf2e3dbd5a23a63d473eec2b1e1e5402d732e825e579347ee55880",
+      "verification/gate.hpp": "feaba724d787a991f8ca6ae58358f371a8caabf4668f4b920343620c345ce41a",
+      "verification/scale.cpp": "886042dfcb7d6e0733fac35ef0fdfa7d2e0da48837ccf432de39071a2b67f79e",
+      "scale/scale.cpp": "16fb773ae49a08f5fae219240dbf0c6e1625b000692e7246ac16bf9499e9c6f4",
+      "native.cpp": "9a92eedb5c64ff083cc57b893c2f77950ece0c2f3ef9673ea31e8a47eb8e2a17"
+    }
+  },
+  "oracle": {
+    "seconds": 2.908680299995467,
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-mavx2",
+      "-mpopcnt",
+      "-mno-fma",
+      "-mtune=native",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static"
+    ],
+    "source": "42187bdcc8f8f3c536a593aabd7959635a2dcbb7fe4253e67e70f22a66e385f0",
+    "included": "4bcdc321ba64ed1a5c700ef0a2ff4d119d28569f30b3bfc735ef5041a05ff3c5",
+    "binary": "94f8b80204a8138d83ebc05865fd5e6f062538fcc93585c36ff743825ee51d1f",
+    "fma": false,
+    "mpfr": "4.2.1"
+  }
+}

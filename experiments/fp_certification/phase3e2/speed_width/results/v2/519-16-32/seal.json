@@ -1,0 +1,151 @@
+{
+  "task": {
+    "seed": 519,
+    "sha256": "80f182ce7890c795596ea2c23303ca8b5629860fd0d10af69cded9bf574aa656",
+    "v": 16,
+    "d": 32,
+    "oracle_first": true,
+    "label": "519-16-32"
+  },
+  "packet": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "0af30011f517167e90810648e368398cf73630ec2d38cc85c53c6b23822c3a24",
+      "archive": "445f65e28fc181881cf193c30ae982d9e172942dabc91c353a4669eb3ba6ceec",
+      "k": 4,
+      "v": 16,
+      "d": 32,
+      "domain": 65536
+    },
+    "identity": "79b343c4b9574bfe4ce970fb316e4ddd57fbfdf3bcc4be4e14313b0d57af1a76",
+    "model": [
+      {
+        "front": 0.004754599998705089,
+        "constants": 0.01181440000073053,
+        "projection": 0.0034339999983785674,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.004968699999153614,
+        "constants": 0.011857599994982593,
+        "projection": 0.0031702999986009672,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 65536,
+      "reverse": 3281,
+      "band": 1,
+      "reverse_groups": 262,
+      "band_groups": 1,
+      "slices": 283,
+      "whole_pass": 108,
+      "whole_reverse": 78,
+      "active_total": 157,
+      "all_rival_inputs": 31393,
+      "all_rival_classes": 64,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 1,
+      "directions": 1,
+      "box_single": 1,
+      "proved": 62254,
+      "refuted": 3282,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.000812400016002357,
+        "search": 0.0011568999907467514,
+        "box": 0.0003218999918317422,
+        "total": 0.0023920999956317246
+      },
+      "exp_cache": {
+        "hits": 4,
+        "misses": 4,
+        "maxsize": 65536,
+        "currsize": 4
+      }
+    },
+    "verified": {
+      "inputs": 65536,
+      "reverse": 3281,
+      "band": 1,
+      "terminal_groups": 1,
+      "proved": 62254,
+      "refuted": 3282,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 1,
+        "directions": 1,
+        "box_single": 1
+      },
+      "seconds": {
+        "enclosure": 0.0007819000311428681,
+        "rectangles": 0.0010928999981842935,
+        "box": 0.0002881999680539593,
+        "total": 0.0022265000006882474
+      }
+    },
+    "bytes": 1435,
+    "uncompressed": 8906,
+    "seconds": {
+      "load_prepare": 0.03441670000029262,
+      "search_generate": 0.0024062999873422086,
+      "archive": 0.0036201000039000064,
+      "clear_rebuild": 0.03551519999746233,
+      "reload": 0.008917300001485273,
+      "replay": 0.002235599997220561,
+      "materialize": 0.00022950000129640102,
+      "candidate": 0.04044309999153484,
+      "checking": 0.046668099996168166,
+      "without_ids": 0.087111199987703,
+      "total": 0.0873406999889994,
+      "build_separate": 2.3425745999993524
+    }
+  },
+  "ids": "9774b81d809f9a1aa6fb3f546f9f7d52eb8627367523f8ffcfca93d1fadb2824",
+  "compile": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-mavx2",
+      "-mpopcnt",
+      "-mno-fma",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static",
+      "-DTRANSPOSE_V2",
+      "-DTOP_GATE"
+    ],
+    "parallel_compile": false,
+    "unit_sha256": "8a4b088eec1c3fb16ce8f6e6b3b7040b1a01915943e6614cf5f30b798479284c",
+    "compile": 2.3425745999993524,
+    "sources": {
+      "fast/propose.cpp": "1ec55a9ddb0e89f3516d66e34a4d56eaf487f3040e7d2826c0ef92483a636237",
+      "fast/interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+      "fast/ids.cpp": "169d358c12aa997b0cec31e5fb87f6ec4729897c786c0c22c0e8f4604afa6bd0",
+      "verification/sparse.cpp": "89309cd9f08b5e924c9681d2cb28bfde92b45cbbe3b617da321dc31262bc35c6",
+      "fast/columns.cpp": "9077b2fe545557e362a34b8dc5ae1a9b080bdcee09e6951cdad96543188a1d26",
+      "fast/local.hpp": "0cdcacbea3702ca4351274b2806a03fbb9c0a9034b4582a9519f143e672e5162",
+      "fast/gate.hpp": "f5ab2067a7bf2e3dbd5a23a63d473eec2b1e1e5402d732e825e579347ee55880",
+      "verification/gate.hpp": "feaba724d787a991f8ca6ae58358f371a8caabf4668f4b920343620c345ce41a",
+      "verification/scale.cpp": "886042dfcb7d6e0733fac35ef0fdfa7d2e0da48837ccf432de39071a2b67f79e",
+      "scale/scale.cpp": "16fb773ae49a08f5fae219240dbf0c6e1625b000692e7246ac16bf9499e9c6f4",
+      "native.cpp": "9a92eedb5c64ff083cc57b893c2f77950ece0c2f3ef9673ea31e8a47eb8e2a17"
+    }
+  },
+  "completed": "2026-12-22T08:45:21.751709+00:00",
+  "cpu_s": 0.09375,
+  "peak_bytes": 50311168
+}

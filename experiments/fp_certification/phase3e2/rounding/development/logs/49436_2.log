@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\rounding\study.py", line 261, in <module>
+    elif options.scope=="development":old(options.worker,options.workers)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\rounding\study.py", line 185, in old
+    result=outcome(rec,load()[0],load_failed(panel,seed))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\rounding\study.py", line 133, in outcome
+    summary=enhance.audit(w,record,failed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\rounding\enhance.py", line 197, in audit
+    idx=int(np.searchsorted(failed,ident))
+            ^^
+NameError: name 'np' is not defined. Did you mean: 'fp'?

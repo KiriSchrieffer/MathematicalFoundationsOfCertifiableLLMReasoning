@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\speed_width\run.py", line 199, in <module>
+    worker(int(opts.worker[0]),opts.worker[1])
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\speed_width\run.py", line 152, in worker
+    result=run_one(job,lib,ref,directory)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\speed_width\run.py", line 115, in run_one
+    and report["bytes"]["compressed"]==initial["bytes"]["compressed"],"evidence changed")
+        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+TypeError: 'int' object is not subscriptable

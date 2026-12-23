@@ -1,0 +1,136 @@
+{
+  "task": {
+    "seed": 1283,
+    "sha256": "c9da1509b3324a100a994b75b36f137b8819f814aa879d3da294cfeebba02015",
+    "v": 16,
+    "d": 32,
+    "oracle_first": true,
+    "label": "1283-16-32"
+  },
+  "measured": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "16b93152190507a9c080d5fb3cd7aa8688c24caf0c2c7199b089750d2a210939",
+      "archive": "ed2cc5fea9df1cb217448dea7e974202f20f9417d654ac09f97015f28f661099",
+      "k": 4,
+      "v": 16,
+      "d": 32,
+      "domain": 65536
+    },
+    "identity": "6c6d272e07914c048e16069df27b556b49c2e759ee7ddd3125e30f6b1aca1fd9",
+    "model": [
+      {
+        "front": 0.004684999992605299,
+        "constants": 0.013220599998021498,
+        "projection": 0.003183699998771772,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.00467670000216458,
+        "constants": 0.012125000008381903,
+        "projection": 0.003427399991778657,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 65536,
+      "reverse": 2253,
+      "band": 1,
+      "reverse_groups": 243,
+      "band_groups": 1,
+      "slices": 306,
+      "whole_pass": 153,
+      "whole_reverse": 52,
+      "active_total": 184,
+      "all_rival_inputs": 26162,
+      "all_rival_classes": 55,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 1,
+      "directions": 1,
+      "box_single": 1,
+      "proved": 63282,
+      "refuted": 2254,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.0007504999812226743,
+        "search": 0.0010762999881990254,
+        "box": 0.0002651000104378909,
+        "total": 0.002171000000089407
+      },
+      "exp_cache": {
+        "hits": 4,
+        "misses": 4,
+        "maxsize": 65536,
+        "currsize": 4
+      }
+    },
+    "verified": {
+      "inputs": 65536,
+      "reverse": 2253,
+      "band": 1,
+      "terminal_groups": 1,
+      "proved": 63282,
+      "refuted": 2254,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 1,
+        "directions": 1,
+        "box_single": 1
+      },
+      "seconds": {
+        "enclosure": 0.0008599999855505303,
+        "rectangles": 0.0012638000043807551,
+        "box": 0.00033900002017617226,
+        "total": 0.0025384000036865473
+      }
+    },
+    "bytes": 1462,
+    "uncompressed": 8298,
+    "seconds": {
+      "load_prepare": 0.02883809999912046,
+      "search_generate": 0.0021861000132048503,
+      "archive": 0.0038158999959705397,
+      "clear_rebuild": 0.03492930000356864,
+      "reload": 0.0051583999884314835,
+      "replay": 0.002549000011640601,
+      "materialize": 0.00020519999088719487,
+      "candidate": 0.03484010000829585,
+      "checking": 0.042636700003640726,
+      "without_ids": 0.07747680001193658,
+      "total": 0.07768200000282377,
+      "build_separate": 2.4381759999960195
+    }
+  },
+  "peak_bytes": 50921472,
+  "proof_cpu": 0.078125,
+  "oracle": {
+    "fixed": false,
+    "timing": {
+      "front": 0.003680300011183135,
+      "exponent": 0.0005397999921115115,
+      "scan": 0.004455300004337914,
+      "compact": 5.399998917710036e-05
+    },
+    "target_ties": 0,
+    "strict_wrong": 2254,
+    "fallbacks": 0,
+    "load_s": 0.007230799994431436,
+    "total_s": 0.015966999999363907,
+    "cpu_s": 0.015625,
+    "source": "ed2cc5fea9df1cb217448dea7e974202f20f9417d654ac09f97015f28f661099",
+    "strict": 63282,
+    "failed": 2254,
+    "raw_ids": "8630114169021861361b33547f38c9760ce0c8a176ea92af8076c1df85050551"
+  },
+  "ids_file": "26d3567d8794512764746e7591aed1d7de7f9f07e92f68fe981ab5716b033b73",
+  "sealed": "b9224bd3ae05c8ed36fb29f8c461ca7642d44e9375ddda4cf3d84c9507d840fc",
+  "completed": "2026-12-22T08:47:34.685699+00:00"
+}

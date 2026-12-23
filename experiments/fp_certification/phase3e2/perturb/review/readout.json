@@ -1,0 +1,324 @@
+{
+  "endpoints": {
+    "allowed": 7685,
+    "rejected": 6
+  },
+  "examples": {
+    "duplicate_columns": {
+      "changed_row_assignments": 81,
+      "common_max_failures": [
+        2,
+        2,
+        2
+      ],
+      "high": 3,
+      "joint_bad": 0,
+      "low": 0,
+      "points": [
+        0,
+        0
+      ],
+      "pointwise_failures": [
+        2,
+        2,
+        2
+      ]
+    },
+    "optimistic_gap": {
+      "changed_row_assignments": 81,
+      "common_max_failures": [
+        0,
+        2,
+        2
+      ],
+      "high": 3,
+      "joint_bad": 1,
+      "low": 0,
+      "points": [
+        1,
+        1
+      ],
+      "pointwise_failures": [
+        0,
+        2,
+        2
+      ]
+    },
+    "quantifiers": {
+      "logits": [
+        [
+          -713623846352979940529142984724747568191373312,
+          -713623761282388210294527118881095710249320448
+        ],
+        [
+          713623846352979940529142984724747568191373312,
+          713623931423571670763758850568399426133426176
+        ]
+      ],
+      "results": {
+        "changed_row_assignments": 81,
+        "common_max_failures": [
+          0,
+          1,
+          1
+        ],
+        "high": 3,
+        "joint_bad": 3,
+        "low": 0,
+        "points": [
+          1,
+          1
+        ],
+        "pointwise_failures": [
+          0,
+          2,
+          2
+        ]
+      },
+      "weights": {
+        "E": [
+          [
+            -2497683462235429791852000446536616488669806592,
+            0
+          ],
+          [
+            356811923176489970264571492362373784095686656,
+            713623846352979940529142984724747568191373312
+          ]
+        ],
+        "K": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "O": [
+          [
+            713623846352979940529142984724747568191373312,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "P": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "Q": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "U": [
+          [
+            713623846352979940529142984724747568191373312,
+            713623846352979940529142984724747568191373312
+          ],
+          [
+            0,
+            85070591730234615865843651857942052864
+          ]
+        ],
+        "V": [
+          [
+            713623846352979940529142984724747568191373312,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "requires_zero": {
+      "changed_row_assignments": 83521,
+      "common_max_failures": [
+        1,
+        2,
+        2
+      ],
+      "high": 1,
+      "joint_bad": 1,
+      "low": 0,
+      "points": [
+        0,
+        1
+      ],
+      "pointwise_failures": [
+        1,
+        2,
+        2
+      ]
+    },
+    "shared_mask": [
+      {
+        "common": {
+          "changed_row_assignments": 81,
+          "common_max_failures": [
+            0,
+            0,
+            1
+          ],
+          "high": 2,
+          "joint_bad": 2,
+          "low": 2,
+          "points": [
+            2
+          ],
+          "pointwise_failures": [
+            0,
+            0,
+            1
+          ]
+        },
+        "suffix": 0,
+        "values": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "common": {
+          "changed_row_assignments": 729,
+          "common_max_failures": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "high": 1,
+          "joint_bad": 1,
+          "low": 1,
+          "points": [
+            1
+          ],
+          "pointwise_failures": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "suffix": 42535295865117307932921825928971026432,
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "common": {
+          "changed_row_assignments": 729,
+          "common_max_failures": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "high": 1,
+          "joint_bad": 1,
+          "low": 1,
+          "points": [
+            1
+          ],
+          "pointwise_failures": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "suffix": -42535295865117307932921825928971026432,
+        "values": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "totals": {
+      "budget_questions": 30,
+      "cases": 7,
+      "column_pairs": 85303,
+      "corners": 11,
+      "exact_box": 3,
+      "interior_budget": 7,
+      "masks": 72,
+      "max_Pareto_width": 2,
+      "peak": 2,
+      "point_common_gap": 1,
+      "pointwise_visits": 169067,
+      "program_or_shortcut": 14,
+      "shared_matrix_gap": 1,
+      "state_layers": 100,
+      "strict_high": 2,
+      "strict_low": 2
+    }
+  },
+  "larger": {
+    "budget_questions": 1704,
+    "cases": 96,
+    "interior_budget": 70,
+    "max_Pareto_width": 5,
+    "program_or_shortcut": 192
+  },
+  "sources": {
+    "phase3e2/perturb/check.py": "679cad827d3c831c3a7c9a16c1818be85df188ae02dc6a92f9d25ccef45795c7",
+    "phase3e2/perturb/review/oracle.py": "7ebfc0d8a5c0ea552612d3826eb4bb6f340a7d4fb4cdb42f38f8a99d9a2431a4",
+    "phase3e2/perturb/review/readout.py": "16335b7276a6d59788ea1e666393a719a8b8e2b70b07bda016482aa299c1713a",
+    "phase3e2/perturb/rows.py": "f381060bc264d67d8f23feabb16ac87de05fd3a246c89712fff58319854feee5",
+    "preflight.py": "6f855e418151a5b37732659eab5b2679f2099d7208e1231a67fa52e1284684d5"
+  },
+  "tiny": {
+    "budget_questions": 888,
+    "cases": 192,
+    "column_pairs": 777984,
+    "corners": 1098,
+    "exact_box": 79,
+    "interior_budget": 9,
+    "masks": 2816,
+    "max_Pareto_width": 2,
+    "peak": 2,
+    "point_common_gap": 2,
+    "pointwise_visits": 9033882,
+    "program_or_shortcut": 384,
+    "shared_matrix_gap": 2,
+    "state_layers": 3336,
+    "strict_high": 20,
+    "strict_low": 8
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "report": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "2d68b90d2776eb958c6e0bcd0557c22d70294c2cba760f394a6ebc64864c165f",
+      "archive": "7094f1ae965cfad1b4bc81e3c94893949b3e5d173af464acbc18a8333036543d",
+      "k": 4,
+      "v": 64,
+      "d": 32,
+      "domain": 16777216
+    },
+    "identity": "1379cf53cbdd12b2d1a7faaa077978e7547d00ca9311cdda762816016168c2e0",
+    "model": [
+      {
+        "front": 0.010963799999444745,
+        "constants": 0.03782610000052955,
+        "projection": 0.03964350000023842,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.011004500003764406,
+        "constants": 0.037449000010383315,
+        "projection": 0.040593799989437684,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 16777216,
+      "reverse": 4918,
+      "band": 0,
+      "reverse_groups": 429,
+      "band_groups": 0,
+      "slices": 4098,
+      "whole_pass": 3814,
+      "whole_reverse": 96,
+      "active_total": 355,
+      "all_rival_inputs": 10589576,
+      "all_rival_classes": 1029,
+      "proved": 16772298,
+      "refuted": 4918,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.028130700025940314,
+        "search": 0.1362969000765588,
+        "box": 0.0009757999068824574,
+        "total": 0.16583389999868814
+      },
+      "exp_cache": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 65536,
+        "currsize": 0
+      }
+    },
+    "verified": {
+      "inputs": 16777216,
+      "reverse": 4918,
+      "band": 0,
+      "terminal_groups": 0,
+      "proved": 16772298,
+      "refuted": 4918,
+      "ties": 0,
+      "terminal": {},
+      "calls": {},
+      "seconds": {
+        "enclosure": 0.028189999968162738,
+        "rectangles": 0.1744309000641806,
+        "box": 0.0015030000358819962,
+        "total": 0.20454990000871476
+      }
+    },
+    "bytes": 2225,
+    "uncompressed": 14603,
+    "seconds": {
+      "load_prepare": 0.14537470000504982,
+      "search_generate": 0.16585239999403711,
+      "archive": 0.0037800999998580664,
+      "clear_rebuild": 0.15547030000016093,
+      "reload": 0.008847100005368702,
+      "replay": 0.2045631999935722,
+      "materialize": 0.0005919000104768202,
+      "candidate": 0.315007199998945,
+      "checking": 0.36888059999910183,
+      "without_ids": 0.6838877999980468,
+      "total": 0.6844797000085237,
+      "build_separate": 2.3566087999934098
+    }
+  },
+  "ids": "ecdbc40e7fc1b080cd4d4cf6fedd6fad234599885d4c18151a071fa82e500bed",
+  "mapping": [
+    {
+      "kind": "proof",
+      "load": 0.008033599995542318,
+      "equivalence": 0.04726880000089295,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "33c0b3e03843bf98a0baef4d912206f0ba9d6784436ddb19b794284aba3b53da",
+        "wide_weights": "e49fd904d6419798cbd49efda066fb3e035d7fb3b24def072411dca8bac8046e",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "59e7239f4d360bec53c9d04824a656162608a4c9b63f6d705fa00901507562d2",
+          "9a12fac6ba86c3579d175ff7af53305110af6e00a40811043449e1ac8dece054",
+          "fc69abe8be35626fe05b42292fc01511a074f311e982cee9b52ab359bcda3f4d"
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "load": 0.007414399995468557,
+      "equivalence": 0.04628780001075938,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "33c0b3e03843bf98a0baef4d912206f0ba9d6784436ddb19b794284aba3b53da",
+        "wide_weights": "e49fd904d6419798cbd49efda066fb3e035d7fb3b24def072411dca8bac8046e",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "59e7239f4d360bec53c9d04824a656162608a4c9b63f6d705fa00901507562d2",
+          "9a12fac6ba86c3579d175ff7af53305110af6e00a40811043449e1ac8dece054",
+          "fc69abe8be35626fe05b42292fc01511a074f311e982cee9b52ab359bcda3f4d"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7099 @@
+{
+  "sources": {
+    "confirm.py": "b6fddc704795e8b4379da4c9443db5d14fa93c3d99f48e1e901961456c6ccfbf",
+    "confirm_check.py": "86710ab895225af910df9de96ec7a3fc2d4d728560d80f581c48865b9f3a197b",
+    "frontier.py": "abf4c04684db3d78ff9b0eef958a6087648b65b77e4bb547ba0ebff4376d03fb",
+    "sequence.py": "e3aa9ab3cf8ddebd00ff517c3d8074f8771df5f7aabd303d8f334e3ba54cf897",
+    "sandwich.py": "205e1f51dcd33d27222abb79f8b416e2d63d7f0deb78bf49172abf7cfefd3a34",
+    "pilot_confirm.py": "73417ed4f50fa7a24744368cbbf58062a5a6fe5602a671a6f543a29bc3354b4a"
+  },
+  "cohort": "Only previously explored 4-64 official weights",
+  "models": [
+    {
+      "seed": 123,
+      "result": {
+        "binding": {
+          "cells_sha256": "eade0cd5e4933ba61c66dc3d57074202522213396fb2ad43bb527a846b79ff8f",
+          "edge_rows": 34877,
+          "edge_sha256": "288f1fe2faab46050dafb6cd8f0dc6edec0ed6280f008f6c905657d2903af6a4",
+          "residual_inputs": 50875,
+          "weights_sha256": "9dd708a112d3d80b3d1b5205fa328c2eaff387f9d75b89c742aad7fbefb0c482"
+        },
+        "by_root": {
+          "all": {
+            "competitive_pairwise": {
+              "beat_fixed": 1,
+              "beat_greedy": 0,
+              "equal_fixed": 1260,
+              "equal_greedy": 1261,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                5594,
+                5646,
+                5647,
+                5647
+              ],
+              "fixed": [
+                0,
+                5587,
+                5637,
+                5647,
+                5647
+              ],
+              "greedy": [
+                0,
+                5594,
+                5646,
+                5647,
+                5647
+              ],
+              "lower": [
+                0,
+                5594,
+                5646,
+                5647,
+                5647
+              ],
+              "upper": [
+                0,
+                5594,
+                5646,
+                5647,
+                5647
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 50875,
+            "prefix_perfect": 1261,
+            "roots": 14849,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 14849,
+            "stage_parents": 14421,
+            "support": 5647,
+            "whole": 460,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 102,
+                "ratio": "1",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 11048,
+                "ratio": "34/43",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 1,
+                "cell": 102,
+                "ratio": "1",
+                "refinement": null
+              }
+            }
+          },
+          "choice": {
+            "competitive_pairwise": {
+              "beat_fixed": 1,
+              "beat_greedy": 0,
+              "equal_fixed": 17,
+              "equal_greedy": 18,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                342,
+                394,
+                395,
+                395
+              ],
+              "fixed": [
+                0,
+                335,
+                385,
+                395,
+                395
+              ],
+              "greedy": [
+                0,
+                342,
+                394,
+                395,
+                395
+              ],
+              "lower": [
+                0,
+                342,
+                394,
+                395,
+                395
+              ],
+              "upper": [
+                0,
+                342,
+                394,
+                395,
+                395
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 446,
+            "prefix_perfect": 18,
+            "roots": 18,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 18,
+            "stage_parents": 18,
+            "support": 395,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 11048,
+                "ratio": "34/43",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              }
+            }
+          },
+          "conflict": {
+            "competitive_pairwise": {
+              "beat_fixed": 0,
+              "beat_greedy": 0,
+              "equal_fixed": 0,
+              "equal_greedy": 0,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "fixed": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "greedy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "lower": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "upper": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 0,
+            "prefix_perfect": 0,
+            "roots": 0,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 0,
+            "stage_parents": 0,
+            "support": 0,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": null,
+              "fixed": null,
+              "greedy": null
+            }
+          },
+          "nested_up_to_three_nonempty": {
+            "competitive_pairwise": {
+              "beat_fixed": 1,
+              "beat_greedy": 0,
+              "equal_fixed": 101,
+              "equal_greedy": 102,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "fixed": [
+                0,
+                3353,
+                3403,
+                3413,
+                3413
+              ],
+              "greedy": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "lower": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "upper": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 4121,
+            "prefix_perfect": 102,
+            "roots": 102,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 102,
+            "stage_parents": 98,
+            "support": 3413,
+            "whole": 262,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 11048,
+                "ratio": "34/43",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              }
+            }
+          },
+          "three": {
+            "competitive_pairwise": {
+              "beat_fixed": 1,
+              "beat_greedy": 0,
+              "equal_fixed": 0,
+              "equal_greedy": 1,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                35,
+                43,
+                44,
+                44
+              ],
+              "fixed": [
+                0,
+                28,
+                34,
+                44,
+                44
+              ],
+              "greedy": [
+                0,
+                35,
+                43,
+                44,
+                44
+              ],
+              "lower": [
+                0,
+                35,
+                43,
+                44,
+                44
+              ],
+              "upper": [
+                0,
+                35,
+                43,
+                44,
+                44
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 64,
+            "prefix_perfect": 1,
+            "roots": 1,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 1,
+            "stage_parents": 1,
+            "support": 44,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 11048,
+                "ratio": "1",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 11048,
+                "ratio": "34/43",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 1,
+                "cell": 11048,
+                "ratio": "1",
+                "refinement": null
+              }
+            }
+          },
+          "two": {
+            "competitive_pairwise": {
+              "beat_fixed": 1,
+              "beat_greedy": 0,
+              "equal_fixed": 101,
+              "equal_greedy": 102,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "fixed": [
+                0,
+                3353,
+                3403,
+                3413,
+                3413
+              ],
+              "greedy": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "lower": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ],
+              "upper": [
+                0,
+                3360,
+                3412,
+                3413,
+                3413
+              ]
+            },
+            "exact_single_chain_conflicts": 0,
+            "inputs": 7536,
+            "prefix_perfect": 102,
+            "roots": 250,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 250,
+            "stage_parents": 246,
+            "support": 3413,
+            "whole": 262,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 11048,
+                "ratio": "34/43",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 1,
+                "cell": 2260,
+                "ratio": "1",
+                "refinement": null
+              }
+            }
+          }
+        },
+        "choices": [
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 2260,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2035,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 2264,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2039,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 2265,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2040,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 2269,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2044,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 2270,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2045,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 8429,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 8078,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 8434,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 8083,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 8435,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 8084,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 8821,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 8465,
+            "paths": {
+              "competitive": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              2,
+              3
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 9381,
+            "columns": 3,
+            "competitive": [
+              0,
+              6,
+              8
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              6,
+              8
+            ],
+            "greedy": [
+              0,
+              6,
+              8
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              6,
+              8
+            ],
+            "overlap": 1,
+            "parent": 9004,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              7,
+              7,
+              3
+            ],
+            "upper": [
+              0,
+              6,
+              8
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 9693,
+            "columns": 4,
+            "competitive": [
+              0,
+              12,
+              15
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              12,
+              15
+            ],
+            "greedy": [
+              0,
+              12,
+              15
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              12,
+              15
+            ],
+            "overlap": 1,
+            "parent": 9312,
+            "paths": {
+              "competitive": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  8,
+                  7
+                ]
+              ],
+              "fixed": [
+                [
+                  15,
+                  7
+                ],
+                [
+                  7,
+                  8
+                ]
+              ],
+              "greedy": [
+                [
+                  15,
+                  7
+                ],
+                [
+                  7,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              15,
+              15,
+              15,
+              7
+            ],
+            "upper": [
+              0,
+              12,
+              15
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 9981,
+            "columns": 5,
+            "competitive": [
+              0,
+              20,
+              24
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              20,
+              24
+            ],
+            "greedy": [
+              0,
+              20,
+              24
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              20,
+              24
+            ],
+            "overlap": 1,
+            "parent": 9597,
+            "paths": {
+              "competitive": [
+                [
+                  15,
+                  31
+                ],
+                [
+                  16,
+                  15
+                ]
+              ],
+              "fixed": [
+                [
+                  31,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ]
+              ],
+              "greedy": [
+                [
+                  31,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              31,
+              31,
+              15
+            ],
+            "upper": [
+              0,
+              20,
+              24
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 11039,
+            "columns": 7,
+            "competitive": [
+              0,
+              36,
+              40
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              36,
+              40
+            ],
+            "greedy": [
+              0,
+              36,
+              40
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              36,
+              40
+            ],
+            "overlap": 1,
+            "parent": 10640,
+            "paths": {
+              "competitive": [
+                [
+                  63,
+                  63
+                ],
+                [
+                  39,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  63,
+                  63
+                ],
+                [
+                  39,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  63,
+                  63
+                ],
+                [
+                  39,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              127,
+              127,
+              63,
+              63,
+              127,
+              0
+            ],
+            "upper": [
+              0,
+              36,
+              40
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 11048,
+            "columns": 8,
+            "competitive": [
+              0,
+              35,
+              43,
+              44
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              28,
+              34,
+              44
+            ],
+            "greedy": [
+              0,
+              35,
+              43,
+              44
+            ],
+            "h": 3,
+            "lower": [
+              0,
+              35,
+              43,
+              44
+            ],
+            "overlap": 1,
+            "parent": 10648,
+            "paths": {
+              "competitive": [
+                [
+                  55,
+                  127
+                ],
+                [
+                  72,
+                  39
+                ],
+                [
+                  8,
+                  16
+                ]
+              ],
+              "fixed": [
+                [
+                  127,
+                  39
+                ],
+                [
+                  63,
+                  16
+                ],
+                [
+                  55,
+                  72
+                ]
+              ],
+              "greedy": [
+                [
+                  55,
+                  127
+                ],
+                [
+                  72,
+                  39
+                ],
+                [
+                  8,
+                  16
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              127,
+              127,
+              55,
+              127,
+              127,
+              39,
+              0
+            ],
+            "upper": [
+              0,
+              35,
+              43,
+              44
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 11052,
+            "columns": 8,
+            "competitive": [
+              0,
+              15,
+              17
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              15,
+              17
+            ],
+            "greedy": [
+              0,
+              15,
+              17
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              15,
+              17
+            ],
+            "overlap": 1,
+            "parent": 10652,
+            "paths": {
+              "competitive": [
+                [
+                  7,
+                  55
+                ],
+                [
+                  2,
+                  72
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  55
+                ],
+                [
+                  2,
+                  72
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  55
+                ],
+                [
+                  2,
+                  72
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              55,
+              127,
+              55
+            ],
+            "upper": [
+              0,
+              15,
+              17
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 11054,
+            "columns": 7,
+            "competitive": [
+              0,
+              18,
+              20
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              18,
+              20
+            ],
+            "greedy": [
+              0,
+              18,
+              20
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              18,
+              20
+            ],
+            "overlap": 1,
+            "parent": 10653,
+            "paths": {
+              "competitive": [
+                [
+                  7,
+                  63
+                ],
+                [
+                  3,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  63
+                ],
+                [
+                  3,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  63
+                ],
+                [
+                  3,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              127,
+              63
+            ],
+            "upper": [
+              0,
+              18,
+              20
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 11608,
+            "columns": 9,
+            "competitive": [
+              0,
+              72,
+              80
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              72,
+              80
+            ],
+            "greedy": [
+              0,
+              72,
+              80
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              72,
+              80
+            ],
+            "overlap": 1,
+            "parent": 11202,
+            "paths": {
+              "competitive": [
+                [
+                  255,
+                  511
+                ],
+                [
+                  256,
+                  255
+                ]
+              ],
+              "fixed": [
+                [
+                  511,
+                  255
+                ],
+                [
+                  255,
+                  256
+                ]
+              ],
+              "greedy": [
+                [
+                  511,
+                  255
+                ],
+                [
+                  255,
+                  256
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              255
+            ],
+            "upper": [
+              0,
+              72,
+              80
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 12999,
+            "columns": 11,
+            "competitive": [
+              0,
+              110,
+              120
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              110,
+              120
+            ],
+            "greedy": [
+              0,
+              110,
+              120
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              110,
+              120
+            ],
+            "overlap": 1,
+            "parent": 12578,
+            "paths": {
+              "competitive": [
+                [
+                  1023,
+                  2047
+                ],
+                [
+                  1024,
+                  1023
+                ]
+              ],
+              "fixed": [
+                [
+                  2047,
+                  1023
+                ],
+                [
+                  1023,
+                  1024
+                ]
+              ],
+              "greedy": [
+                [
+                  2047,
+                  1023
+                ],
+                [
+                  1023,
+                  1024
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              2047,
+              1023
+            ],
+            "upper": [
+              0,
+              110,
+              120
+            ],
+            "width": 1
+          }
+        ],
+        "conditional_by_cap": {
+          "competitive": [
+            16726341,
+            16731935,
+            16731987,
+            16731988,
+            16731988
+          ],
+          "fixed": [
+            16726341,
+            16731928,
+            16731978,
+            16731988,
+            16731988
+          ],
+          "greedy": [
+            16726341,
+            16731935,
+            16731987,
+            16731988,
+            16731988
+          ],
+          "lower": [
+            16726341,
+            16731935,
+            16731987,
+            16731988,
+            16731988
+          ],
+          "upper": [
+            16726341,
+            16731935,
+            16731987,
+            16731988,
+            16731988
+          ]
+        },
+        "control": "input cell order, chain index, increasing nonempty neighborhood, first on ties",
+        "cost": "disjoint positive rectangles, no cross-cell merging, fixed stage prelude excluded",
+        "geometry": {
+          "active": {
+            "-1": 148,
+            "0": 6,
+            "1": 83,
+            "2": 11,
+            "3": 1,
+            "5": 1
+          },
+          "all_by_free": [
+            917,
+            13682,
+            250
+          ],
+          "component_chain": 250,
+          "envelope_exact": 250,
+          "envelope_uncertain": 0,
+          "h": {
+            "0": 148,
+            "1": 84,
+            "2": 17,
+            "3": 1
+          },
+          "mixed": 96,
+          "mixed_active_nested": 13,
+          "nested": 250,
+          "nested3": 250,
+          "overlap": {
+            "0": 148,
+            "1": 102
+          },
+          "tiny_checked": 0,
+          "two": 250,
+          "two_full": 6,
+          "two_inputs": 7536,
+          "two_zero": 148,
+          "width": {
+            "0": 148,
+            "1": 102
+          }
+        },
+        "global_coverage": {
+          "added_vs_feasible_k1": 53,
+          "added_vs_refined_whole": 5187,
+          "added_vs_whole": 5187,
+          "additional_from_stage": 5647,
+          "boxes_at_saturation": 1280,
+          "conditional_total": 16731988,
+          "domain": 16777216,
+          "extra_size_slices": 0,
+          "refined_whole": 460,
+          "sliced_cells": 14849,
+          "stage_cells": 14849,
+          "stage_prior": 16726341,
+          "third_axis_whole_unchanged": true,
+          "whole_first": 460,
+          "whole_total": 16726801
+        },
+        "information": "full model-derived projected tables, unknown stopping budget for irrevocable streams",
+        "per_root_cap": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pooled": {
+          "all": {
+            "allocation_exact": true,
+            "budget": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              1280
+            ],
+            "curves": {
+              "competitive": [
+                0,
+                143,
+                275,
+                539,
+                1004,
+                1701,
+                2489,
+                3285,
+                3521,
+                3905,
+                4524,
+                5391,
+                5647
+              ],
+              "fixed": [
+                0,
+                1,
+                2,
+                4,
+                10,
+                26,
+                48,
+                98,
+                223,
+                503,
+                1030,
+                2118,
+                5647
+              ],
+              "greedy": [
+                0,
+                143,
+                275,
+                539,
+                1004,
+                1701,
+                2489,
+                3285,
+                3521,
+                3905,
+                4524,
+                5391,
+                5647
+              ],
+              "lower": [
+                0,
+                143,
+                275,
+                539,
+                1004,
+                1701,
+                2489,
+                3285,
+                3521,
+                3905,
+                4524,
+                5391,
+                5647
+              ],
+              "upper": [
+                0,
+                143,
+                275,
+                539,
+                1004,
+                1701,
+                2489,
+                3285,
+                3521,
+                3905,
+                4524,
+                5391,
+                5647
+              ]
+            },
+            "lower_delta_count": [
+              [
+                143,
+                1
+              ],
+              [
+                132,
+                3
+              ],
+              [
+                121,
+                1
+              ],
+              [
+                117,
+                2
+              ],
+              [
+                110,
+                1
+              ],
+              [
+                108,
+                4
+              ],
+              [
+                81,
+                1
+              ],
+              [
+                72,
+                1
+              ],
+              [
+                56,
+                9
+              ],
+              [
+                48,
+                3
+              ],
+              [
+                42,
+                14
+              ],
+              [
+                36,
+                4
+              ],
+              [
+                35,
+                2
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                12,
+                4
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                283
+              ],
+              [
+                2,
+                504
+              ],
+              [
+                1,
+                413
+              ]
+            ],
+            "schedule_sha256": "9ed2bdf572a55a2af9716a2a9ccda4206aee321585cedbf8afc23e645650cb38",
+            "upper_delta_count": [
+              [
+                143,
+                1
+              ],
+              [
+                132,
+                3
+              ],
+              [
+                121,
+                1
+              ],
+              [
+                117,
+                2
+              ],
+              [
+                110,
+                1
+              ],
+              [
+                108,
+                4
+              ],
+              [
+                81,
+                1
+              ],
+              [
+                72,
+                1
+              ],
+              [
+                56,
+                9
+              ],
+              [
+                48,
+                3
+              ],
+              [
+                42,
+                14
+              ],
+              [
+                36,
+                4
+              ],
+              [
+                35,
+                2
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                12,
+                4
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                3,
+                283
+              ],
+              [
+                2,
+                504
+              ],
+              [
+                1,
+                413
+              ]
+            ],
+            "worst_vs_upper": {
+              "competitive": "1",
+              "fixed": "1/143",
+              "greedy": "1"
+            }
+          },
+          "choice": {
+            "allocation_exact": true,
+            "budget": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              37
+            ],
+            "curves": {
+              "competitive": [
+                0,
+                110,
+                182,
+                253,
+                318,
+                363,
+                390,
+                395
+              ],
+              "fixed": [
+                0,
+                2,
+                3,
+                6,
+                12,
+                24,
+                193,
+                395
+              ],
+              "greedy": [
+                0,
+                110,
+                182,
+                253,
+                318,
+                363,
+                390,
+                395
+              ],
+              "lower": [
+                0,
+                110,
+                182,
+                253,
+                318,
+                363,
+                390,
+                395
+              ],
+              "upper": [
+                0,
+                110,
+                182,
+                253,
+                318,
+                363,
+                390,
+                395
+              ]
+            },
+            "lower_delta_count": [
+              [
+                110,
+                1
+              ],
+              [
+                72,
+                1
+              ],
+              [
+                36,
+                1
+              ],
+              [
+                35,
+                1
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                1,
+                10
+              ]
+            ],
+            "schedule_sha256": "c61ae5ef7ccf59c4deb83e4046b3b509df954516c189fea0e55a90973e094bc4",
+            "upper_delta_count": [
+              [
+                110,
+                1
+              ],
+              [
+                72,
+                1
+              ],
+              [
+                36,
+                1
+              ],
+              [
+                35,
+                1
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                1,
+                10
+              ]
+            ],
+            "worst_vs_upper": {
+              "competitive": "1",
+              "fixed": "3/182",
+              "greedy": "1"
+            }
+          }
+        },
+        "proof_sha256": "0937fe60e5213605326948da07e3fbcb5c61e5be53384031b5e38e65e3aaa291",
+        "scope": "prior counted from trusted stage, full residual edge table independently rebuilt, no F0",
+        "threshold_ticks": 16,
+        "unit_bits": 44,
+        "version": "confirm-1",
+        "result_sha256": "03c5465b579c7329f8baf6dd47127cd80f49a185e3482ee45235d98c56192053",
+        "seconds": {
+          "rebuild_and_bind": 5.703355899997405,
+          "solve_and_independent_checks": 0.8861269000044558,
+          "reduce_and_seal": 0.11059680000471417,
+          "total": 6.700079600006575
+        }
+      }
+    },
+    {
+      "seed": 1951,
+      "result": {
+        "binding": {
+          "cells_sha256": "a18bccb6fa35632a40a917bc2ade46a356f5e106c33af6d181c008e0289bd363",
+          "edge_rows": 54457,
+          "edge_sha256": "e504f78c4937ed2cc0d35c049efab79c6929007753b36f344e432866b5e54251",
+          "residual_inputs": 145567,
+          "weights_sha256": "9073762f357ee9a99e132e22fb3c9b707332b437eee9d83a1ff67e76584fdfb4"
+        },
+        "by_root": {
+          "all": {
+            "competitive_pairwise": {
+              "beat_fixed": 7,
+              "beat_greedy": 3,
+              "equal_fixed": 2086,
+              "equal_greedy": 2090,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                34306,
+                34495,
+                34500,
+                34500
+              ],
+              "fixed": [
+                0,
+                34290,
+                34476,
+                34500,
+                34500
+              ],
+              "greedy": [
+                0,
+                34309,
+                34477,
+                34500,
+                34500
+              ],
+              "lower": [
+                0,
+                34309,
+                34495,
+                34500,
+                34500
+              ],
+              "upper": [
+                0,
+                34309,
+                34495,
+                34500,
+                34500
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 145567,
+            "prefix_perfect": 2090,
+            "roots": 19839,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 19839,
+            "stage_parents": 17893,
+            "support": 34500,
+            "whole": 10060,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 1,
+                "cell": 17667,
+                "ratio": "4/15",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          },
+          "choice": {
+            "competitive_pairwise": {
+              "beat_fixed": 7,
+              "beat_greedy": 3,
+              "equal_fixed": 32,
+              "equal_greedy": 36,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                1611,
+                1800,
+                1805,
+                1805
+              ],
+              "fixed": [
+                0,
+                1595,
+                1781,
+                1805,
+                1805
+              ],
+              "greedy": [
+                0,
+                1614,
+                1782,
+                1805,
+                1805
+              ],
+              "lower": [
+                0,
+                1614,
+                1800,
+                1805,
+                1805
+              ],
+              "upper": [
+                0,
+                1614,
+                1800,
+                1805,
+                1805
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 2113,
+            "prefix_perfect": 36,
+            "roots": 39,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 39,
+            "stage_parents": 37,
+            "support": 1805,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 1,
+                "cell": 17667,
+                "ratio": "4/15",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          },
+          "conflict": {
+            "competitive_pairwise": {
+              "beat_fixed": 3,
+              "beat_greedy": 3,
+              "equal_fixed": 0,
+              "equal_greedy": 0,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                225,
+                269,
+                273,
+                273
+              ],
+              "fixed": [
+                0,
+                225,
+                251,
+                273,
+                273
+              ],
+              "greedy": [
+                0,
+                228,
+                251,
+                273,
+                273
+              ],
+              "lower": [
+                0,
+                228,
+                269,
+                273,
+                273
+              ],
+              "upper": [
+                0,
+                228,
+                269,
+                273,
+                273
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 325,
+            "prefix_perfect": 0,
+            "roots": 3,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 3,
+            "stage_parents": 3,
+            "support": 273,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          },
+          "nested_up_to_three_nonempty": {
+            "competitive_pairwise": {
+              "beat_fixed": 7,
+              "beat_greedy": 3,
+              "equal_fixed": 501,
+              "equal_greedy": 505,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                31327,
+                31516,
+                31521,
+                31521
+              ],
+              "fixed": [
+                0,
+                31311,
+                31497,
+                31521,
+                31521
+              ],
+              "greedy": [
+                0,
+                31330,
+                31498,
+                31521,
+                31521
+              ],
+              "lower": [
+                0,
+                31330,
+                31516,
+                31521,
+                31521
+              ],
+              "upper": [
+                0,
+                31330,
+                31516,
+                31521,
+                31521
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 36205,
+            "prefix_perfect": 505,
+            "roots": 508,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 508,
+            "stage_parents": 467,
+            "support": 31521,
+            "whole": 8907,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 1,
+                "cell": 17667,
+                "ratio": "4/15",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          },
+          "three": {
+            "competitive_pairwise": {
+              "beat_fixed": 4,
+              "beat_greedy": 3,
+              "equal_fixed": 0,
+              "equal_greedy": 1,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                229,
+                276,
+                281,
+                281
+              ],
+              "fixed": [
+                0,
+                229,
+                257,
+                281,
+                281
+              ],
+              "greedy": [
+                0,
+                232,
+                258,
+                281,
+                281
+              ],
+              "lower": [
+                0,
+                232,
+                276,
+                281,
+                281
+              ],
+              "upper": [
+                0,
+                232,
+                276,
+                281,
+                281
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 341,
+            "prefix_perfect": 1,
+            "roots": 4,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 4,
+            "stage_parents": 4,
+            "support": 281,
+            "whole": 0,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 2,
+                "cell": 17681,
+                "ratio": "6/7",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          },
+          "two": {
+            "competitive_pairwise": {
+              "beat_fixed": 7,
+              "beat_greedy": 3,
+              "equal_fixed": 501,
+              "equal_greedy": 505,
+              "lost_to_fixed": 0,
+              "lost_to_greedy": 0
+            },
+            "curves": {
+              "competitive": [
+                0,
+                31327,
+                31516,
+                31521,
+                31521
+              ],
+              "fixed": [
+                0,
+                31311,
+                31497,
+                31521,
+                31521
+              ],
+              "greedy": [
+                0,
+                31330,
+                31498,
+                31521,
+                31521
+              ],
+              "lower": [
+                0,
+                31330,
+                31516,
+                31521,
+                31521
+              ],
+              "upper": [
+                0,
+                31330,
+                31516,
+                31521,
+                31521
+              ]
+            },
+            "exact_single_chain_conflicts": 3,
+            "inputs": 91736,
+            "prefix_perfect": 505,
+            "roots": 1900,
+            "roots_without_matching_bounds": 0,
+            "stage_cells": 1900,
+            "stage_parents": 1764,
+            "support": 31521,
+            "whole": 8907,
+            "worst_vs_upper": {
+              "competitive": {
+                "budget": 1,
+                "cell": 19417,
+                "ratio": "63/64",
+                "refinement": null
+              },
+              "fixed": {
+                "budget": 1,
+                "cell": 17667,
+                "ratio": "4/15",
+                "refinement": null
+              },
+              "greedy": {
+                "budget": 2,
+                "cell": 19417,
+                "ratio": "71/77",
+                "refinement": null
+              }
+            }
+          }
+        },
+        "choices": [
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 3319,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 2993,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 16197,
+            "columns": 2,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 14835,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 16582,
+            "columns": 3,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 15171,
+            "paths": {
+              "competitive": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              1,
+              0
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 16588,
+            "columns": 3,
+            "competitive": [
+              0,
+              6,
+              8
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              6,
+              8
+            ],
+            "greedy": [
+              0,
+              6,
+              8
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              6,
+              8
+            ],
+            "overlap": 1,
+            "parent": 15176,
+            "paths": {
+              "competitive": [
+                [
+                  5,
+                  7
+                ],
+                [
+                  2,
+                  5
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  5
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  5
+                ],
+                [
+                  5,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              7,
+              5,
+              7
+            ],
+            "upper": [
+              0,
+              6,
+              8
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 16656,
+            "columns": 3,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 15236,
+            "paths": {
+              "competitive": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              2,
+              3,
+              0
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 16660,
+            "columns": 3,
+            "competitive": [
+              0,
+              2,
+              3
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              2,
+              3
+            ],
+            "greedy": [
+              0,
+              2,
+              3
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              2,
+              3
+            ],
+            "overlap": 1,
+            "parent": 15240,
+            "paths": {
+              "competitive": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              2,
+              3
+            ],
+            "upper": [
+              0,
+              2,
+              3
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 16662,
+            "columns": 3,
+            "competitive": [
+              0,
+              4,
+              5
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              4,
+              5
+            ],
+            "greedy": [
+              0,
+              4,
+              5
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              4,
+              5
+            ],
+            "overlap": 1,
+            "parent": 15241,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              5,
+              7
+            ],
+            "upper": [
+              0,
+              4,
+              5
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 16793,
+            "columns": 4,
+            "competitive": [
+              0,
+              6,
+              7
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              6,
+              7
+            ],
+            "greedy": [
+              0,
+              6,
+              7
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              6,
+              7
+            ],
+            "overlap": 1,
+            "parent": 15326,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  2,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              7,
+              15
+            ],
+            "upper": [
+              0,
+              6,
+              7
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 17563,
+            "columns": 5,
+            "competitive": [
+              0,
+              4,
+              7
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              4,
+              7
+            ],
+            "greedy": [
+              0,
+              4,
+              7
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              4,
+              7
+            ],
+            "overlap": 1,
+            "parent": 15960,
+            "paths": {
+              "competitive": [
+                [
+                  4,
+                  15
+                ],
+                [
+                  11,
+                  4
+                ]
+              ],
+              "fixed": [
+                [
+                  15,
+                  4
+                ],
+                [
+                  4,
+                  11
+                ]
+              ],
+              "greedy": [
+                [
+                  15,
+                  4
+                ],
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              4,
+              4,
+              15,
+              4,
+              0
+            ],
+            "upper": [
+              0,
+              4,
+              7
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 17642,
+            "columns": 5,
+            "competitive": [
+              0,
+              20,
+              24
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              20,
+              24
+            ],
+            "greedy": [
+              0,
+              20,
+              24
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              20,
+              24
+            ],
+            "overlap": 1,
+            "parent": 16032,
+            "paths": {
+              "competitive": [
+                [
+                  23,
+                  31
+                ],
+                [
+                  8,
+                  23
+                ]
+              ],
+              "fixed": [
+                [
+                  31,
+                  23
+                ],
+                [
+                  23,
+                  8
+                ]
+              ],
+              "greedy": [
+                [
+                  31,
+                  23
+                ],
+                [
+                  23,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              31,
+              23,
+              31
+            ],
+            "upper": [
+              0,
+              20,
+              24
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 17643,
+            "columns": 5,
+            "competitive": [
+              0,
+              12,
+              14
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              12,
+              14
+            ],
+            "greedy": [
+              0,
+              12,
+              14
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              12,
+              14
+            ],
+            "overlap": 1,
+            "parent": 16033,
+            "paths": {
+              "competitive": [
+                [
+                  7,
+                  23
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  23
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  23
+                ],
+                [
+                  3,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              23
+            ],
+            "upper": [
+              0,
+              12,
+              14
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 17645,
+            "columns": 5,
+            "competitive": [
+              0,
+              12,
+              14
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              12,
+              14
+            ],
+            "greedy": [
+              0,
+              12,
+              14
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              12,
+              14
+            ],
+            "overlap": 1,
+            "parent": 16034,
+            "paths": {
+              "competitive": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  3,
+                  16
+                ]
+              ],
+              "fixed": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  3,
+                  16
+                ]
+              ],
+              "greedy": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  3,
+                  16
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              15
+            ],
+            "upper": [
+              0,
+              12,
+              14
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 17667,
+            "columns": 5,
+            "competitive": [
+              0,
+              15,
+              16
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              4,
+              16
+            ],
+            "greedy": [
+              0,
+              15,
+              16
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              15,
+              16
+            ],
+            "overlap": 1,
+            "parent": 16053,
+            "paths": {
+              "competitive": [
+                [
+                  11,
+                  31
+                ],
+                [
+                  4,
+                  16
+                ]
+              ],
+              "fixed": [
+                [
+                  15,
+                  16
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "greedy": [
+                [
+                  11,
+                  31
+                ],
+                [
+                  4,
+                  16
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              16,
+              31,
+              0
+            ],
+            "upper": [
+              0,
+              15,
+              16
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 17681,
+            "columns": 4,
+            "competitive": [
+              0,
+              4,
+              7,
+              8
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              4,
+              6,
+              8
+            ],
+            "greedy": [
+              0,
+              4,
+              7,
+              8
+            ],
+            "h": 3,
+            "lower": [
+              0,
+              4,
+              7,
+              8
+            ],
+            "overlap": 1,
+            "parent": 16062,
+            "paths": {
+              "competitive": [
+                [
+                  4,
+                  15
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  8,
+                  8
+                ]
+              ],
+              "fixed": [
+                [
+                  15,
+                  4
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "greedy": [
+                [
+                  15,
+                  4
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  8,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              4,
+              4,
+              15,
+              12
+            ],
+            "upper": [
+              0,
+              4,
+              7,
+              8
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 17706,
+            "columns": 5,
+            "competitive": [
+              0,
+              5,
+              7
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              3,
+              7
+            ],
+            "greedy": [
+              0,
+              5,
+              7
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              5,
+              7
+            ],
+            "overlap": 1,
+            "parent": 16078,
+            "paths": {
+              "competitive": [
+                [
+                  4,
+                  31
+                ],
+                [
+                  9,
+                  8
+                ]
+              ],
+              "fixed": [
+                [
+                  13,
+                  8
+                ],
+                [
+                  4,
+                  23
+                ]
+              ],
+              "greedy": [
+                [
+                  4,
+                  31
+                ],
+                [
+                  9,
+                  8
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              8,
+              0,
+              31,
+              8
+            ],
+            "upper": [
+              0,
+              5,
+              7
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 18251,
+            "columns": 7,
+            "competitive": [
+              0,
+              42,
+              48
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              42,
+              48
+            ],
+            "greedy": [
+              0,
+              42,
+              48
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              42,
+              48
+            ],
+            "overlap": 1,
+            "parent": 16595,
+            "paths": {
+              "competitive": [
+                [
+                  63,
+                  127
+                ],
+                [
+                  64,
+                  63
+                ]
+              ],
+              "fixed": [
+                [
+                  127,
+                  63
+                ],
+                [
+                  63,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  127,
+                  63
+                ],
+                [
+                  63,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              63
+            ],
+            "upper": [
+              0,
+              42,
+              48
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 18538,
+            "columns": 7,
+            "competitive": [
+              0,
+              7,
+              13
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              7,
+              13
+            ],
+            "greedy": [
+              0,
+              7,
+              13
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              7,
+              13
+            ],
+            "overlap": 1,
+            "parent": 16862,
+            "paths": {
+              "competitive": [
+                [
+                  64,
+                  127
+                ],
+                [
+                  63,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  127,
+                  64
+                ],
+                [
+                  64,
+                  63
+                ]
+              ],
+              "greedy": [
+                [
+                  127,
+                  64
+                ],
+                [
+                  64,
+                  63
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              64,
+              64,
+              64,
+              64,
+              64,
+              64,
+              127
+            ],
+            "upper": [
+              0,
+              7,
+              13
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 18952,
+            "columns": 7,
+            "competitive": [
+              0,
+              12,
+              13
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              12,
+              13
+            ],
+            "greedy": [
+              0,
+              12,
+              13
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              12,
+              13
+            ],
+            "overlap": 1,
+            "parent": 17187,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  1,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              63
+            ],
+            "upper": [
+              0,
+              12,
+              13
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 18954,
+            "columns": 2,
+            "competitive": [
+              0,
+              8,
+              9
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              5,
+              9
+            ],
+            "greedy": [
+              0,
+              8,
+              9
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              8,
+              9
+            ],
+            "overlap": 1,
+            "parent": 17187,
+            "paths": {
+              "competitive": [
+                [
+                  15,
+                  3
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              "fixed": [
+                [
+                  31,
+                  1
+                ],
+                [
+                  15,
+                  2
+                ]
+              ],
+              "greedy": [
+                [
+                  15,
+                  3
+                ],
+                [
+                  16,
+                  1
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3,
+              3,
+              3,
+              3,
+              1
+            ],
+            "upper": [
+              0,
+              8,
+              9
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 18955,
+            "columns": 5,
+            "competitive": [
+              0,
+              20,
+              24
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              20,
+              24
+            ],
+            "greedy": [
+              0,
+              20,
+              24
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              20,
+              24
+            ],
+            "overlap": 1,
+            "parent": 17187,
+            "paths": {
+              "competitive": [
+                [
+                  15,
+                  31
+                ],
+                [
+                  16,
+                  15
+                ]
+              ],
+              "fixed": [
+                [
+                  31,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ]
+              ],
+              "greedy": [
+                [
+                  31,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              31,
+              31,
+              31,
+              31,
+              15
+            ],
+            "upper": [
+              0,
+              20,
+              24
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19140,
+            "columns": 8,
+            "competitive": [
+              0,
+              14,
+              15
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              14,
+              15
+            ],
+            "greedy": [
+              0,
+              14,
+              15
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              14,
+              15
+            ],
+            "overlap": 1,
+            "parent": 17354,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              255,
+              191
+            ],
+            "upper": [
+              0,
+              14,
+              15
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 19142,
+            "columns": 8,
+            "competitive": [
+              0,
+              14,
+              15
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              14,
+              15
+            ],
+            "greedy": [
+              0,
+              14,
+              15
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              14,
+              15
+            ],
+            "overlap": 1,
+            "parent": 17355,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  191
+                ],
+                [
+                  1,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              255,
+              191
+            ],
+            "upper": [
+              0,
+              14,
+              15
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 19144,
+            "columns": 8,
+            "competitive": [
+              0,
+              14,
+              15
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              14,
+              15
+            ],
+            "greedy": [
+              0,
+              14,
+              15
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              14,
+              15
+            ],
+            "overlap": 1,
+            "parent": 17356,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  1,
+                  128
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  1,
+                  128
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  1,
+                  128
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              255,
+              127
+            ],
+            "upper": [
+              0,
+              14,
+              15
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19235,
+            "columns": 8,
+            "competitive": [
+              0,
+              56,
+              63
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              56,
+              63
+            ],
+            "greedy": [
+              0,
+              56,
+              63
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              56,
+              63
+            ],
+            "overlap": 1,
+            "parent": 17429,
+            "paths": {
+              "competitive": [
+                [
+                  127,
+                  255
+                ],
+                [
+                  128,
+                  127
+                ]
+              ],
+              "fixed": [
+                [
+                  255,
+                  127
+                ],
+                [
+                  127,
+                  128
+                ]
+              ],
+              "greedy": [
+                [
+                  255,
+                  127
+                ],
+                [
+                  127,
+                  128
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              255,
+              255,
+              255,
+              255,
+              255,
+              255,
+              255,
+              127
+            ],
+            "upper": [
+              0,
+              56,
+              63
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19399,
+            "columns": 9,
+            "competitive": [
+              0,
+              63,
+              77
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              63,
+              77
+            ],
+            "greedy": [
+              0,
+              63,
+              77
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              63,
+              77
+            ],
+            "overlap": 1,
+            "parent": 17537,
+            "paths": {
+              "competitive": [
+                [
+                  127,
+                  511
+                ],
+                [
+                  384,
+                  127
+                ]
+              ],
+              "fixed": [
+                [
+                  511,
+                  127
+                ],
+                [
+                  127,
+                  384
+                ]
+              ],
+              "greedy": [
+                [
+                  511,
+                  127
+                ],
+                [
+                  127,
+                  384
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              127,
+              127
+            ],
+            "upper": [
+              0,
+              63,
+              77
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19417,
+            "columns": 9,
+            "competitive": [
+              0,
+              63,
+              77,
+              78
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              63,
+              71,
+              78
+            ],
+            "greedy": [
+              0,
+              64,
+              71,
+              78
+            ],
+            "h": 3,
+            "lower": [
+              0,
+              64,
+              77,
+              78
+            ],
+            "overlap": 1,
+            "parent": 17546,
+            "paths": {
+              "competitive": [
+                [
+                  191,
+                  511
+                ],
+                [
+                  320,
+                  191
+                ],
+                [
+                  256,
+                  256
+                ]
+              ],
+              "fixed": [
+                [
+                  511,
+                  191
+                ],
+                [
+                  447,
+                  256
+                ],
+                [
+                  191,
+                  64
+                ]
+              ],
+              "greedy": [
+                [
+                  447,
+                  447
+                ],
+                [
+                  64,
+                  191
+                ],
+                [
+                  191,
+                  64
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              191,
+              511,
+              447
+            ],
+            "upper": [
+              0,
+              64,
+              77,
+              78
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 19418,
+            "columns": 9,
+            "competitive": [
+              0,
+              12,
+              14
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              12,
+              14
+            ],
+            "greedy": [
+              0,
+              12,
+              14
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              12,
+              14
+            ],
+            "overlap": 1,
+            "parent": 17547,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  2,
+                  384
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  2,
+                  384
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  63
+                ],
+                [
+                  2,
+                  384
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              63,
+              447
+            ],
+            "upper": [
+              0,
+              12,
+              14
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              1
+            ],
+            "cell": 19420,
+            "columns": 9,
+            "competitive": [
+              0,
+              14,
+              16
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              14,
+              16
+            ],
+            "greedy": [
+              0,
+              14,
+              16
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              14,
+              16
+            ],
+            "overlap": 1,
+            "parent": 17548,
+            "paths": {
+              "competitive": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  2,
+                  384
+                ]
+              ],
+              "fixed": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  2,
+                  384
+                ]
+              ],
+              "greedy": [
+                [
+                  3,
+                  127
+                ],
+                [
+                  2,
+                  384
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              127,
+              511
+            ],
+            "upper": [
+              0,
+              14,
+              16
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19437,
+            "columns": 10,
+            "competitive": [
+              0,
+              63,
+              77,
+              78
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              63,
+              71,
+              78
+            ],
+            "greedy": [
+              0,
+              64,
+              71,
+              78
+            ],
+            "h": 3,
+            "lower": [
+              0,
+              64,
+              77,
+              78
+            ],
+            "overlap": 1,
+            "parent": 17563,
+            "paths": {
+              "competitive": [
+                [
+                  351,
+                  511
+                ],
+                [
+                  160,
+                  351
+                ],
+                [
+                  32,
+                  32
+                ]
+              ],
+              "fixed": [
+                [
+                  511,
+                  351
+                ],
+                [
+                  383,
+                  32
+                ],
+                [
+                  351,
+                  128
+                ]
+              ],
+              "greedy": [
+                [
+                  383,
+                  383
+                ],
+                [
+                  128,
+                  351
+                ],
+                [
+                  351,
+                  128
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              383,
+              511,
+              351,
+              511,
+              0
+            ],
+            "upper": [
+              0,
+              64,
+              77,
+              78
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 19490,
+            "columns": 9,
+            "competitive": [
+              0,
+              10,
+              18
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              10,
+              18
+            ],
+            "greedy": [
+              0,
+              10,
+              18
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              10,
+              18
+            ],
+            "overlap": 1,
+            "parent": 17607,
+            "paths": {
+              "competitive": [
+                [
+                  1023,
+                  256
+                ],
+                [
+                  512,
+                  255
+                ]
+              ],
+              "fixed": [
+                [
+                  1023,
+                  256
+                ],
+                [
+                  512,
+                  255
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  256
+                ],
+                [
+                  512,
+                  255
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              511
+            ],
+            "upper": [
+              0,
+              10,
+              18
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 19529,
+            "columns": 10,
+            "competitive": [
+              0,
+              90,
+              91
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              90,
+              91
+            ],
+            "greedy": [
+              0,
+              90,
+              91
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              90,
+              91
+            ],
+            "overlap": 1,
+            "parent": 17643,
+            "paths": {
+              "competitive": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "fixed": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  512,
+                  512
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              1023
+            ],
+            "upper": [
+              0,
+              90,
+              91
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19530,
+            "columns": 10,
+            "competitive": [
+              0,
+              80,
+              96
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              80,
+              96
+            ],
+            "greedy": [
+              0,
+              80,
+              96
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              80,
+              96
+            ],
+            "overlap": 1,
+            "parent": 17644,
+            "paths": {
+              "competitive": [
+                [
+                  255,
+                  1023
+                ],
+                [
+                  768,
+                  255
+                ]
+              ],
+              "fixed": [
+                [
+                  1023,
+                  255
+                ],
+                [
+                  255,
+                  768
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  255
+                ],
+                [
+                  255,
+                  768
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              255,
+              255
+            ],
+            "upper": [
+              0,
+              80,
+              96
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19560,
+            "columns": 10,
+            "competitive": [
+              0,
+              90,
+              99
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              90,
+              99
+            ],
+            "greedy": [
+              0,
+              90,
+              99
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              90,
+              99
+            ],
+            "overlap": 1,
+            "parent": 17667,
+            "paths": {
+              "competitive": [
+                [
+                  511,
+                  1023
+                ],
+                [
+                  512,
+                  511
+                ]
+              ],
+              "fixed": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  511,
+                  512
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  511,
+                  512
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              1023,
+              511
+            ],
+            "upper": [
+              0,
+              90,
+              99
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19579,
+            "columns": 11,
+            "competitive": [
+              0,
+              90,
+              93
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              90,
+              93
+            ],
+            "greedy": [
+              0,
+              90,
+              93
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              90,
+              93
+            ],
+            "overlap": 1,
+            "parent": 17685,
+            "paths": {
+              "competitive": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  448,
+                  512
+                ]
+              ],
+              "fixed": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  448,
+                  512
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  511
+                ],
+                [
+                  448,
+                  512
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              511,
+              511,
+              511,
+              511,
+              511,
+              511,
+              1023,
+              1023,
+              1023,
+              511,
+              0
+            ],
+            "upper": [
+              0,
+              90,
+              93
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19625,
+            "columns": 12,
+            "competitive": [
+              0,
+              132,
+              142
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              132,
+              142
+            ],
+            "greedy": [
+              0,
+              132,
+              142
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              132,
+              142
+            ],
+            "overlap": 1,
+            "parent": 17719,
+            "paths": {
+              "competitive": [
+                [
+                  4095,
+                  2047
+                ],
+                [
+                  1023,
+                  2048
+                ]
+              ],
+              "fixed": [
+                [
+                  4095,
+                  2047
+                ],
+                [
+                  1023,
+                  2048
+                ]
+              ],
+              "greedy": [
+                [
+                  4095,
+                  2047
+                ],
+                [
+                  1023,
+                  2048
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              4095,
+              2047,
+              2047
+            ],
+            "upper": [
+              0,
+              132,
+              142
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19679,
+            "columns": 12,
+            "competitive": [
+              0,
+              99,
+              115,
+              117
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              99,
+              109,
+              117
+            ],
+            "greedy": [
+              0,
+              100,
+              109,
+              117
+            ],
+            "h": 3,
+            "lower": [
+              0,
+              100,
+              115,
+              117
+            ],
+            "overlap": 1,
+            "parent": 17767,
+            "paths": {
+              "competitive": [
+                [
+                  3071,
+                  767
+                ],
+                [
+                  255,
+                  2304
+                ],
+                [
+                  768,
+                  256
+                ]
+              ],
+              "fixed": [
+                [
+                  3071,
+                  767
+                ],
+                [
+                  1023,
+                  256
+                ],
+                [
+                  255,
+                  2048
+                ]
+              ],
+              "greedy": [
+                [
+                  1023,
+                  1023
+                ],
+                [
+                  2048,
+                  767
+                ],
+                [
+                  255,
+                  2048
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              3071,
+              3071,
+              3071,
+              3071,
+              3071,
+              3071,
+              3071,
+              3071,
+              1023,
+              1023,
+              0,
+              767
+            ],
+            "upper": [
+              0,
+              100,
+              115,
+              117
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19757,
+            "columns": 13,
+            "competitive": [
+              0,
+              156,
+              168
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              156,
+              168
+            ],
+            "greedy": [
+              0,
+              156,
+              168
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              156,
+              168
+            ],
+            "overlap": 1,
+            "parent": 17824,
+            "paths": {
+              "competitive": [
+                [
+                  4095,
+                  8191
+                ],
+                [
+                  4096,
+                  4095
+                ]
+              ],
+              "fixed": [
+                [
+                  8191,
+                  4095
+                ],
+                [
+                  4095,
+                  4096
+                ]
+              ],
+              "greedy": [
+                [
+                  8191,
+                  4095
+                ],
+                [
+                  4095,
+                  4096
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              4095
+            ],
+            "upper": [
+              0,
+              156,
+              168
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              0,
+              2
+            ],
+            "cell": 19779,
+            "columns": 14,
+            "competitive": [
+              0,
+              182,
+              183
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              182,
+              183
+            ],
+            "greedy": [
+              0,
+              182,
+              183
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              182,
+              183
+            ],
+            "overlap": 1,
+            "parent": 17845,
+            "paths": {
+              "competitive": [
+                [
+                  16383,
+                  8191
+                ],
+                [
+                  4096,
+                  8192
+                ]
+              ],
+              "fixed": [
+                [
+                  16383,
+                  8191
+                ],
+                [
+                  4096,
+                  8192
+                ]
+              ],
+              "greedy": [
+                [
+                  16383,
+                  8191
+                ],
+                [
+                  4096,
+                  8192
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              8191,
+              16383,
+              8191
+            ],
+            "upper": [
+              0,
+              182,
+              183
+            ],
+            "width": 1
+          },
+          {
+            "axes": [
+              1,
+              2
+            ],
+            "cell": 19783,
+            "columns": 14,
+            "competitive": [
+              0,
+              182,
+              195
+            ],
+            "exact": true,
+            "fixed": [
+              0,
+              182,
+              195
+            ],
+            "greedy": [
+              0,
+              182,
+              195
+            ],
+            "h": 2,
+            "lower": [
+              0,
+              182,
+              195
+            ],
+            "overlap": 1,
+            "parent": 17849,
+            "paths": {
+              "competitive": [
+                [
+                  8191,
+                  16383
+                ],
+                [
+                  8192,
+                  8191
+                ]
+              ],
+              "fixed": [
+                [
+                  16383,
+                  8191
+                ],
+                [
+                  8191,
+                  8192
+                ]
+              ],
+              "greedy": [
+                [
+                  16383,
+                  8191
+                ],
+                [
+                  8191,
+                  8192
+                ]
+              ]
+            },
+            "refinement": null,
+            "rows": [
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              16383,
+              8191
+            ],
+            "upper": [
+              0,
+              182,
+              195
+            ],
+            "width": 1
+          }
+        ],
+        "conditional_by_cap": {
+          "competitive": [
+            16631649,
+            16665955,
+            16666144,
+            16666149,
+            16666149
+          ],
+          "fixed": [
+            16631649,
+            16665939,
+            16666125,
+            16666149,
+            16666149
+          ],
+          "greedy": [
+            16631649,
+            16665958,
+            16666126,
+            16666149,
+            16666149
+          ],
+          "lower": [
+            16631649,
+            16665958,
+            16666144,
+            16666149,
+            16666149
+          ],
+          "upper": [
+            16631649,
+            16665958,
+            16666144,
+            16666149,
+            16666149
+          ]
+        },
+        "control": "input cell order, chain index, increasing nonempty neighborhood, first on ties",
+        "cost": "disjoint positive rectangles, no cross-cell merging, fixed stage prelude excluded",
+        "geometry": {
+          "active": {
+            "-1": 1390,
+            "0": 168,
+            "1": 236,
+            "10": 1,
+            "14": 1,
+            "15": 1,
+            "17": 2,
+            "2": 42,
+            "24": 1,
+            "27": 1,
+            "3": 19,
+            "4": 2,
+            "5": 5,
+            "6": 12,
+            "8": 14,
+            "9": 5
+          },
+          "all_by_free": [
+            2470,
+            15469,
+            1900
+          ],
+          "component_chain": 1900,
+          "envelope_exact": 1897,
+          "envelope_uncertain": 6,
+          "h": {
+            "0": 1392,
+            "1": 469,
+            "2": 35,
+            "3": 4
+          },
+          "mixed": 340,
+          "mixed_active_nested": 104,
+          "nested": 1900,
+          "nested3": 1900,
+          "overlap": {
+            "0": 1392,
+            "1": 508
+          },
+          "tiny_checked": 0,
+          "two": 1900,
+          "two_full": 168,
+          "two_inputs": 91736,
+          "two_zero": 1392,
+          "width": {
+            "0": 1392,
+            "1": 508
+          }
+        },
+        "global_coverage": {
+          "added_vs_feasible_k1": 191,
+          "added_vs_refined_whole": 24440,
+          "added_vs_whole": 24440,
+          "additional_from_stage": 34500,
+          "boxes_at_saturation": 2136,
+          "conditional_total": 16666149,
+          "domain": 16777216,
+          "extra_size_slices": 0,
+          "refined_whole": 10060,
+          "sliced_cells": 19839,
+          "stage_cells": 19839,
+          "stage_prior": 16631649,
+          "third_axis_whole_unchanged": true,
+          "whole_first": 10060,
+          "whole_total": 16641709
+        },
+        "information": "full model-derived projected tables, unknown stopping budget for irrevocable streams",
+        "per_root_cap": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pooled": {
+          "all": {
+            "allocation_exact": true,
+            "budget": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              2136
+            ],
+            "curves": {
+              "competitive": [
+                0,
+                224,
+                448,
+                868,
+                1708,
+                3299,
+                6302,
+                11470,
+                19726,
+                28348,
+                31582,
+                32891,
+                34412,
+                34500
+              ],
+              "fixed": [
+                0,
+                3,
+                6,
+                11,
+                18,
+                33,
+                58,
+                114,
+                226,
+                446,
+                926,
+                1820,
+                22478,
+                34500
+              ],
+              "greedy": [
+                0,
+                224,
+                448,
+                868,
+                1708,
+                3299,
+                6302,
+                11470,
+                19726,
+                28351,
+                31577,
+                32889,
+                34412,
+                34500
+              ],
+              "lower": [
+                0,
+                224,
+                448,
+                868,
+                1708,
+                3299,
+                6302,
+                11470,
+                19726,
+                28351,
+                31582,
+                32891,
+                34412,
+                34500
+              ],
+              "upper": [
+                0,
+                224,
+                448,
+                868,
+                1708,
+                3299,
+                6302,
+                11470,
+                19726,
+                28351,
+                31582,
+                32891,
+                34412,
+                34500
+              ]
+            },
+            "lower_delta_count": [
+              [
+                224,
+                2
+              ],
+              [
+                210,
+                8
+              ],
+              [
+                196,
+                1
+              ],
+              [
+                195,
+                12
+              ],
+              [
+                182,
+                12
+              ],
+              [
+                180,
+                2
+              ],
+              [
+                169,
+                2
+              ],
+              [
+                168,
+                2
+              ],
+              [
+                156,
+                25
+              ],
+              [
+                154,
+                2
+              ],
+              [
+                144,
+                5
+              ],
+              [
+                143,
+                13
+              ],
+              [
+                132,
+                17
+              ],
+              [
+                121,
+                3
+              ],
+              [
+                120,
+                3
+              ],
+              [
+                110,
+                22
+              ],
+              [
+                108,
+                1
+              ],
+              [
+                100,
+                3
+              ],
+              [
+                99,
+                11
+              ],
+              [
+                90,
+                20
+              ],
+              [
+                81,
+                3
+              ],
+              [
+                80,
+                5
+              ],
+              [
+                72,
+                12
+              ],
+              [
+                64,
+                4
+              ],
+              [
+                63,
+                8
+              ],
+              [
+                56,
+                15
+              ],
+              [
+                49,
+                6
+              ],
+              [
+                48,
+                9
+              ],
+              [
+                45,
+                1
+              ],
+              [
+                42,
+                20
+              ],
+              [
+                40,
+                10
+              ],
+              [
+                36,
+                3
+              ],
+              [
+                35,
+                9
+              ],
+              [
+                30,
+                7
+              ],
+              [
+                25,
+                2
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                22,
+                1
+              ],
+              [
+                20,
+                27
+              ],
+              [
+                18,
+                3
+              ],
+              [
+                16,
+                13
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                12,
+                23
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                8,
+                23
+              ],
+              [
+                7,
+                12
+              ],
+              [
+                6,
+                43
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                3,
+                288
+              ],
+              [
+                2,
+                724
+              ],
+              [
+                1,
+                615
+              ]
+            ],
+            "schedule_sha256": "d5f187e15c59d8fab0eae145a6f4cf8b67e8e0d197521f53fc6069554e5500e0",
+            "upper_delta_count": [
+              [
+                224,
+                2
+              ],
+              [
+                210,
+                8
+              ],
+              [
+                196,
+                1
+              ],
+              [
+                195,
+                12
+              ],
+              [
+                182,
+                12
+              ],
+              [
+                180,
+                2
+              ],
+              [
+                169,
+                2
+              ],
+              [
+                168,
+                2
+              ],
+              [
+                156,
+                25
+              ],
+              [
+                154,
+                2
+              ],
+              [
+                144,
+                5
+              ],
+              [
+                143,
+                13
+              ],
+              [
+                132,
+                17
+              ],
+              [
+                121,
+                3
+              ],
+              [
+                120,
+                3
+              ],
+              [
+                110,
+                22
+              ],
+              [
+                108,
+                1
+              ],
+              [
+                100,
+                3
+              ],
+              [
+                99,
+                11
+              ],
+              [
+                90,
+                20
+              ],
+              [
+                81,
+                3
+              ],
+              [
+                80,
+                5
+              ],
+              [
+                72,
+                12
+              ],
+              [
+                64,
+                4
+              ],
+              [
+                63,
+                8
+              ],
+              [
+                56,
+                15
+              ],
+              [
+                49,
+                6
+              ],
+              [
+                48,
+                9
+              ],
+              [
+                45,
+                1
+              ],
+              [
+                42,
+                20
+              ],
+              [
+                40,
+                10
+              ],
+              [
+                36,
+                3
+              ],
+              [
+                35,
+                9
+              ],
+              [
+                30,
+                7
+              ],
+              [
+                25,
+                2
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                22,
+                1
+              ],
+              [
+                20,
+                27
+              ],
+              [
+                18,
+                3
+              ],
+              [
+                16,
+                13
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                12,
+                23
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                8,
+                23
+              ],
+              [
+                7,
+                12
+              ],
+              [
+                6,
+                43
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                3,
+                288
+              ],
+              [
+                2,
+                724
+              ],
+              [
+                1,
+                615
+              ]
+            ],
+            "worst_vs_upper": {
+              "competitive": "8371/8372",
+              "fixed": "61/6666",
+              "greedy": "1830/1831"
+            }
+          },
+          "choice": {
+            "allocation_exact": true,
+            "budget": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              82
+            ],
+            "curves": {
+              "competitive": [
+                0,
+                182,
+                364,
+                652,
+                1021,
+                1428,
+                1646,
+                1787,
+                1805
+              ],
+              "fixed": [
+                0,
+                2,
+                3,
+                6,
+                17,
+                35,
+                167,
+                711,
+                1805
+              ],
+              "greedy": [
+                0,
+                182,
+                364,
+                652,
+                1022,
+                1431,
+                1634,
+                1785,
+                1805
+              ],
+              "lower": [
+                0,
+                182,
+                364,
+                652,
+                1022,
+                1431,
+                1646,
+                1787,
+                1805
+              ],
+              "upper": [
+                0,
+                182,
+                364,
+                652,
+                1022,
+                1431,
+                1646,
+                1787,
+                1805
+              ]
+            },
+            "lower_delta_count": [
+              [
+                182,
+                2
+              ],
+              [
+                156,
+                1
+              ],
+              [
+                132,
+                1
+              ],
+              [
+                100,
+                1
+              ],
+              [
+                90,
+                3
+              ],
+              [
+                80,
+                1
+              ],
+              [
+                64,
+                2
+              ],
+              [
+                63,
+                1
+              ],
+              [
+                56,
+                1
+              ],
+              [
+                42,
+                1
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                14,
+                5
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            "schedule_sha256": "8e46ba26cb0f0abda03f2863aa3e2794b22ff46be313fa932416be1f1b6b2faa",
+            "upper_delta_count": [
+              [
+                182,
+                2
+              ],
+              [
+                156,
+                1
+              ],
+              [
+                132,
+                1
+              ],
+              [
+                100,
+                1
+              ],
+              [
+                90,
+                3
+              ],
+              [
+                80,
+                1
+              ],
+              [
+                64,
+                2
+              ],
+              [
+                63,
+                1
+              ],
+              [
+                56,
+                1
+              ],
+              [
+                42,
+                1
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                14,
+                5
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            "worst_vs_upper": {
+              "competitive": "409/410",
+              "fixed": "3/364",
+              "greedy": "1674/1691"
+            }
+          }
+        },
+        "proof_sha256": "e00bec4de2fed0ef2f31c3227c2ef46cd287ffc7b9f3b550553b3456ed7ecb8e",
+        "scope": "prior counted from trusted stage, full residual edge table independently rebuilt, no F0",
+        "threshold_ticks": 16,
+        "unit_bits": 44,
+        "version": "confirm-1",
+        "result_sha256": "62e0997703e1879af47291ddde46f217ff53d96203130a01fbbdce074b78c8ec",
+        "seconds": {
+          "rebuild_and_bind": 6.87679520000529,
+          "solve_and_independent_checks": 1.9625174999964656,
+          "reduce_and_seal": 0.17736020000302233,
+          "total": 9.016672900004778
+        }
+      }
+    }
+  ]
+}

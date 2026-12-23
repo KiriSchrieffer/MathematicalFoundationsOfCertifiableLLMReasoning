@@ -1,0 +1,141 @@
+{
+  "report": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "ff940db3c2b3a8cd1f3f4d6d51b099845d514120d5fa3db39c2c3ad4736f9c1f",
+      "archive": "6c52776f1842eeb570cec38eb0142eb87152ff81f193840e1a184eb3c545d129",
+      "k": 4,
+      "v": 64,
+      "d": 32,
+      "domain": 16777216
+    },
+    "identity": "7f709097108273f0effb2f9f0e3d0b124864a6d948b352a6dd392ae5ce1e47b7",
+    "model": [
+      {
+        "front": 0.011077499992097728,
+        "constants": 0.03739730000961572,
+        "projection": 0.08396009998978116,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.012166600005002692,
+        "constants": 0.03837799999746494,
+        "projection": 0.0483752000000095,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 16777216,
+      "reverse": 2883,
+      "band": 1,
+      "reverse_groups": 453,
+      "band_groups": 1,
+      "slices": 4482,
+      "whole_pass": 4166,
+      "whole_reverse": 52,
+      "active_total": 347,
+      "all_rival_inputs": 9211876,
+      "all_rival_classes": 1052,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 1,
+      "directions": 1,
+      "box_single": 1,
+      "proved": 16774332,
+      "refuted": 2884,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.03547410003375262,
+        "search": 0.16635650000534952,
+        "box": 0.0018888000486185774,
+        "total": 0.20439869999245275
+      },
+      "exp_cache": {
+        "hits": 4,
+        "misses": 4,
+        "maxsize": 65536,
+        "currsize": 4
+      }
+    },
+    "verified": {
+      "inputs": 16777216,
+      "reverse": 2883,
+      "band": 1,
+      "terminal_groups": 1,
+      "proved": 16774332,
+      "refuted": 2884,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 1,
+        "directions": 1,
+        "box_single": 1
+      },
+      "seconds": {
+        "enclosure": 0.029875500040361658,
+        "rectangles": 0.18076579993066844,
+        "box": 0.0019694999646162614,
+        "total": 0.21305310000025202
+      }
+    },
+    "bytes": 2069,
+    "uncompressed": 15405,
+    "seconds": {
+      "load_prepare": 0.1904004999960307,
+      "search_generate": 0.204417500004638,
+      "archive": 0.003304300000309013,
+      "clear_rebuild": 0.17027620000590105,
+      "reload": 0.008658299993840046,
+      "replay": 0.21306959999492392,
+      "materialize": 0.0005420000088633969,
+      "candidate": 0.3981223000009777,
+      "checking": 0.392004099994665,
+      "without_ids": 0.7901263999956427,
+      "total": 0.7906684000045061,
+      "build_separate": 2.3566087999934098
+    }
+  },
+  "ids": "95400eca16e24341f9489c3da34eaa1182818652efa42782157353228c0680fa",
+  "mapping": [
+    {
+      "kind": "proof",
+      "load": 0.007622799996170215,
+      "equivalence": 0.046527600003173575,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "1b71db05a35b8dd69f3e857ad3b55759c2fa33608737681eab83fbe89c776ea4",
+        "wide_weights": "96a6ac4cb7c9d2bb5608f3245902409be7974a737c0f96fb638b1d117fff1622",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "4a41758e344001700f460389f164fbc403470ced96d02692f67b1c0eef4ad0c1",
+          "62252ca9cfb3cdc67e10fa3b8ebae295de00e4a78570cb430b5a1092a4884a90",
+          "77a413330dfa74a7cac0acc27a4de9bb108b9b2bd3095942cf93f25c1a43a9fc"
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "load": 0.007835299998987466,
+      "equivalence": 0.04994960001204163,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "1b71db05a35b8dd69f3e857ad3b55759c2fa33608737681eab83fbe89c776ea4",
+        "wide_weights": "96a6ac4cb7c9d2bb5608f3245902409be7974a737c0f96fb638b1d117fff1622",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "4a41758e344001700f460389f164fbc403470ced96d02692f67b1c0eef4ad0c1",
+          "62252ca9cfb3cdc67e10fa3b8ebae295de00e4a78570cb430b5a1092a4884a90",
+          "77a413330dfa74a7cac0acc27a4de9bb108b9b2bd3095942cf93f25c1a43a9fc"
+        ]
+      }
+    }
+  ]
+}

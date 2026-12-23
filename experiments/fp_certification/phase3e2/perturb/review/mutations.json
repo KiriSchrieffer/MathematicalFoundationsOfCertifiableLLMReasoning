@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "baseline": [
+      1,
+      0,
+      7,
+      0
+    ],
+    "rejected": [
+      "invalid_price",
+      "too_low",
+      "too_high",
+      "wrong_rival",
+      "negative_mask",
+      "excess_mask",
+      "floating_witness",
+      "wrong_cost",
+      "missing_witness",
+      "boolean_price",
+      "weight_mismatch",
+      "wrong_radius",
+      "boolean_radius",
+      "wrong_schema",
+      "wrong_count",
+      "missing_query",
+      "bad_domain",
+      "bad_safe_all",
+      "bad_band",
+      "bad_definite_fail",
+      "truncated",
+      "surplus",
+      "invalid_header"
+    ],
+    "untrusted_telemetry": "band_regions"
+  },
+  "midpoints": {
+    "new": [
+      -713623846352979940529142984724747568191373312,
+      0
+    ],
+    "old": [
+      0,
+      713623846352979940529142984724747568191373312
+    ],
+    "scale": 713623846352979940529142984724747568191373312
+  },
+  "sources": {
+    "phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "phase3e2/fast/engine.py": "18fc82fc13517fc3bc1fbc0dd8e5f166d8b43e3710f6c5805665cadf460f373e",
+    "phase3e2/numerics/terminal.py": "62431a696ce10d613b330e48884ed5729755dbad7841bdd168062b27def9ad01",
+    "phase3e2/perturb/check.py": "679cad827d3c831c3a7c9a16c1818be85df188ae02dc6a92f9d25ccef45795c7",
+    "phase3e2/perturb/cover.py": "b42e0997bdac558535aaf139360d3c29e2a3e371a0317b58bcf2a78ae96904ea",
+    "phase3e2/perturb/review/mutations.py": "5a02f1ba18d2ec1715cf47ae7aecbbbcc97748a0523eb326084d24bd8c24f864",
+    "phase3e2/perturb/rows.py": "f381060bc264d67d8f23feabb16ac87de05fd3a246c89712fff58319854feee5"
+  }
+}

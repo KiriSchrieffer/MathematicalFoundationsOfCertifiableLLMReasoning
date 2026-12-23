@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\scripts\pilot.py", line 96, in <module>
+    execute(x.panel,x.seed,x.out,x.methods)
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\scripts\pilot.py", line 75, in execute
+    record["check"]=audit_cells(load()[0],state,packet,failed,low,detail["claimed"],detail["ceiling"],missing)
+                                                                                    ~~~~~~^^^^^^^^^^^
+KeyError: 'ceiling'

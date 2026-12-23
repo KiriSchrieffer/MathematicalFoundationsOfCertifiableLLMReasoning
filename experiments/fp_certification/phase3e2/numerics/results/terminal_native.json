@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+    "terminal_native.py": "2feae09aaa22e29386fd4503713f292cac56347192da3fc5dff1700b231d4f47",
+    "terminal.py": "62431a696ce10d613b330e48884ed5729755dbad7841bdd168062b27def9ad01",
+    "terminal_audit.py": "d495cd5b81de2c3f52cfb563e3a2fd524aa9eae0c84c1dbf9f51e25682223489",
+    "terminal_near.py": "0ee735ca0bd832eca3d54b81475a9c2a306e7a8bfc7ac8cb81fcc3eaf633a9e5",
+    "test_terminal.py": "a7be72e77b81bf607d95c32e97a67222958cff471d6477d236a0d946a7d45c83",
+    "arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "small.py": "699d5540984dc800af55e6859571f1c3b6a1d3878e30d0aeb7994dc96d7bc9ac"
+  },
+  "build": {
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-mavx2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-static",
+      "-shared"
+    ],
+    "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0"
+  },
+  "models": [
+    {
+      "name": "123",
+      "counts": {
+        "front": 26624,
+        "end_operands": 1116,
+        "calls": 93,
+        "varying": 73,
+        "tie": 0
+      }
+    },
+    {
+      "name": "17194",
+      "counts": {
+        "front": 26624,
+        "end_operands": 1116,
+        "calls": 93,
+        "varying": 73,
+        "tie": 0
+      }
+    },
+    {
+      "name": "1951",
+      "counts": {
+        "front": 26624,
+        "end_operands": 1116,
+        "calls": 93,
+        "varying": 73,
+        "tie": 0
+      }
+    },
+    {
+      "name": "untrained-synthetic",
+      "counts": {
+        "front": 32768,
+        "end_operands": 1104,
+        "calls": 92,
+        "varying": 71,
+        "tie": 0
+      }
+    },
+    {
+      "name": "small-3",
+      "counts": {
+        "front": 75,
+        "end_operands": 1080,
+        "calls": 90,
+        "varying": 28,
+        "tie": 0
+      }
+    },
+    {
+      "name": "small-4",
+      "counts": {
+        "front": 96,
+        "end_operands": 7728,
+        "calls": 644,
+        "varying": 267,
+        "tie": 0
+      }
+    },
+    {
+      "name": "small-5",
+      "counts": {
+        "front": 117,
+        "end_operands": 57096,
+        "calls": 4758,
+        "varying": 2873,
+        "tie": 0
+      }
+    },
+    {
+      "name": "ties",
+      "counts": {
+        "front": 80,
+        "end_operands": 6432,
+        "calls": 402,
+        "varying": 0,
+        "tie": 388
+      }
+    },
+    {
+      "name": "subnormal",
+      "counts": {
+        "front": 80,
+        "end_operands": 6432,
+        "calls": 402,
+        "varying": 0,
+        "tie": 12
+      }
+    }
+  ],
+  "total": {
+    "front": 113088,
+    "end_operands": 83220,
+    "calls": 6667,
+    "varying": 3458,
+    "tie": 400
+  }
+}

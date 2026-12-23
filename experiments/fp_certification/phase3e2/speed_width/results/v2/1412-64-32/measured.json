@@ -1,0 +1,138 @@
+{
+  "task": {
+    "seed": 1412,
+    "sha256": "0998c4ebcd4ba2a6078288082e609492f3c3046482673e8ed6cd72a330892c2e",
+    "v": 64,
+    "d": 32,
+    "oracle_first": true,
+    "label": "1412-64-32"
+  },
+  "measured": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "b22d2fe450416df1a51a37a6ed8bfa8f78e3a71aa2e24335825a39e5964d7c75",
+      "archive": "0998c4ebcd4ba2a6078288082e609492f3c3046482673e8ed6cd72a330892c2e",
+      "k": 4,
+      "v": 64,
+      "d": 32,
+      "domain": 16777216
+    },
+    "identity": "c10ca3b242b1899c43db45a759bc099c04b802e1a572f0e981903b268e3df242",
+    "model": [
+      {
+        "front": 0.010821400006534532,
+        "constants": 0.03684600000269711,
+        "projection": 0.04236029999447055,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.011849300004541874,
+        "constants": 0.038304000001517124,
+        "projection": 0.041981899994425476,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 16777216,
+      "reverse": 4051,
+      "band": 1,
+      "reverse_groups": 308,
+      "band_groups": 1,
+      "slices": 4179,
+      "whole_pass": 3960,
+      "whole_reverse": 71,
+      "active_total": 160,
+      "all_rival_inputs": 10283407,
+      "all_rival_classes": 1178,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 1,
+      "directions": 1,
+      "box_single": 1,
+      "proved": 16773164,
+      "refuted": 4052,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.028521100044599734,
+        "search": 0.11432139990210999,
+        "box": 0.001529500019387342,
+        "total": 0.1447863000066718
+      },
+      "exp_cache": {
+        "hits": 4,
+        "misses": 4,
+        "maxsize": 65536,
+        "currsize": 4
+      }
+    },
+    "verified": {
+      "inputs": 16777216,
+      "reverse": 4051,
+      "band": 1,
+      "terminal_groups": 1,
+      "proved": 16773164,
+      "refuted": 4052,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 1,
+        "directions": 1,
+        "box_single": 1
+      },
+      "seconds": {
+        "enclosure": 0.029956800062791444,
+        "rectangles": 0.14287709994823672,
+        "box": 0.0015185999945970252,
+        "total": 0.17471340000338387
+      }
+    },
+    "bytes": 1537,
+    "uncompressed": 10765,
+    "seconds": {
+      "load_prepare": 0.09777730000496376,
+      "search_generate": 0.1448041999974521,
+      "archive": 0.010073400000692345,
+      "clear_rebuild": 0.10998029999609571,
+      "reload": 0.005041700002038851,
+      "replay": 0.17472900000575464,
+      "materialize": 0.0005647999932989478,
+      "candidate": 0.2526549000031082,
+      "checking": 0.2897510000038892,
+      "without_ids": 0.5424059000069974,
+      "total": 0.5429707000002963,
+      "build_separate": 2.4348700999980792
+    }
+  },
+  "peak_bytes": 93085696,
+  "proof_cpu": 0.515625,
+  "oracle": {
+    "fixed": true,
+    "timing": {
+      "validate_pack": 0.00547230000665877,
+      "front": 0.00019279999833088368,
+      "exponent": 0.0074284000002080575,
+      "prepare": 0.013141199990059249,
+      "scan": 1.972911100005149,
+      "compact": 0.0007712999940849841
+    },
+    "target_ties": 0,
+    "strict_wrong": 4052,
+    "fallbacks": 2,
+    "load_s": 0.00667309999698773,
+    "total_s": 1.9940795000002254,
+    "cpu_s": 1.96875,
+    "source": "0998c4ebcd4ba2a6078288082e609492f3c3046482673e8ed6cd72a330892c2e",
+    "strict": 16773164,
+    "failed": 4052,
+    "raw_ids": "c9cda521128ee70a69418a988b849eef10a55fbe4e7f551d01ffffcf22b32400"
+  },
+  "ids_file": "fad80b57bde0025ea011d21f7d61499b3b4dbe8ae31df2752c640d8814aab2d8",
+  "sealed": "c2a0e25c713270082831fdd52c7a2d630d85dcf55797a529126098dd5dda5f28",
+  "completed": "2026-12-22T08:48:18.633795+00:00"
+}

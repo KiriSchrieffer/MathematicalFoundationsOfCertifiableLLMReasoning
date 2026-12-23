@@ -1,0 +1,53 @@
+{
+  "alternate_costs": {
+    "4-64": {
+      "max_aggregation_difference": 0.0028060502445466096,
+      "proof_only_model_reuse": {
+        "2": 96
+      },
+      "ratio_of_medians_changes": 69,
+      "raw_repeats": {
+        "first_use_proof_only_median": 1.3329329339905778,
+        "proof_installation_only": {
+          "2": 288
+        },
+        "symmetric": {
+          "1": 288
+        }
+      }
+    },
+    "5-64": {
+      "max_aggregation_difference": 0.0,
+      "proof_only_model_reuse": {
+        "1": 32
+      },
+      "ratio_of_medians_changes": 0,
+      "raw_repeats": {
+        "first_use_proof_only_median": 0.02391881333991501,
+        "proof_installation_only": {
+          "1": 32
+        },
+        "symmetric": {
+          "1": 32
+        }
+      }
+    }
+  },
+  "cumulative_peak_nondecreasing": true,
+  "largest_peak": 246341632,
+  "max_window": 136.124,
+  "negative_checks": {
+    "empty_rectangle": "invalid ordering",
+    "extra": "certificate and F0 membership mismatch",
+    "header": "packet header",
+    "lost_archive": "stage mismatch for candidate",
+    "lost_build_separate": "proof stage omitted",
+    "lost_clear_rebuild": "stage mismatch for checking",
+    "lost_materialize": "stage mismatch for total",
+    "lost_replay": "stage mismatch for checking",
+    "lost_scan_output": "scan stage omitted",
+    "same_size_wrong_id": "certificate and F0 membership mismatch",
+    "target_tie_omitted": "certificate and F0 membership mismatch",
+    "truncated": "missing query header"
+  }
+}

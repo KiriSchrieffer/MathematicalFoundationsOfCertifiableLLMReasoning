@@ -1,0 +1,24 @@
+seed 76001 step,loss,correct,total 1,4.1389184,1,128
+seed 76001 step,loss,correct,total 500,0.04427841678,127,128
+seed 76001 step,loss,correct,total 1000,0.00682600867,128,128
+seed 76001 step,loss,correct,total 1500,0.001084793126,128,128
+seed 76001 step,loss,correct,total 2000,0.0009069741354,128,128
+seed 76001 step,loss,correct,total 2500,0.01769422367,127,128
+seed 76001 step,loss,correct,total 3000,0.0009527609218,128,128
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\pairing\study.py", line 242, in <module>
+    elif a.worker is not None:worker(a.worker,a.audit,False)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\pairing\study.py", line 202, in worker
+    if init:run(w,path,(tiles,kernel,direct),seed,pilot)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\pairing\study.py", line 150, in run
+    rows,pending=replay_all(w,path,tiles,kernel)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3e2\pairing\study.py", line 131, in replay_all
+    require(0<=area<=(R-s)*(2*s+1) and s>=r,"area")
+  File "C:\Users\REDACTED\Documents\ChatGPT\MathematicalFoundationsofCertifiableLLMReasoning\experiments\fp_certification\phase3c\checker.py", line 31, in require
+    raise Invalid(reason)
+experiments.fp_certification.phase3c.checker.Invalid: area

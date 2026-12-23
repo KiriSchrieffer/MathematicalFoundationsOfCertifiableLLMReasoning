@@ -1,0 +1,77 @@
+{
+  "edge_cases": {
+    "counterexample": {
+      "blocks": [
+        [
+          16777215,
+          [
+            16777213,
+            16777214,
+            16777215
+          ]
+        ]
+      ],
+      "opposite": false,
+      "value": 3,
+      "x": 16777213,
+      "y": 16777213
+    },
+    "diagonal": [
+      4,
+      3,
+      4,
+      5
+    ],
+    "rejections": 9
+  },
+  "long": {
+    "blocks": 4226,
+    "cases": 27,
+    "covered_by_repetition": 2563,
+    "largest_left_suffix": 5,
+    "max_blocks": 1086,
+    "raw_nonpositive": 19,
+    "strict": 8,
+    "swapped": 21,
+    "three_coarse": 428,
+    "three_final": 422
+  },
+  "narrow": {
+    "all_pairs": 656600,
+    "blocks": 54845,
+    "cases": 95770,
+    "covered_by_repetition": 1225,
+    "feasible_pairs": 418080,
+    "largest_left_suffix": 3,
+    "max_blocks": 4,
+    "raw_nonpositive": 60020,
+    "strict": 39712,
+    "swapped": 31260,
+    "three_coarse": 53,
+    "three_final": 53
+  },
+  "random_grid": {
+    "all_pairs": 146970,
+    "blocks": 1940,
+    "cases": 2144,
+    "covered_by_repetition": 166,
+    "feasible_pairs": 75442,
+    "largest_left_suffix": 10,
+    "max_blocks": 9,
+    "raw_nonpositive": 1039,
+    "strict": 1027,
+    "swapped": 952,
+    "three_coarse": 16,
+    "three_final": 15
+  },
+  "sources": {
+    "phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "phase3e2/residue/check.py": "e375be6fd7a33b9835135e35a13749fd42f60c6e2894db342a2440a5b52c4cbe",
+    "phase3e2/residue/review/fixed.py": "24f512e82c0fda4b296fe460711f60d33cbc7eb2a9aae406130a58d3b74af7bd",
+    "phase3e2/residue/review/fixed_audit.py": "2bc452f74851832497a616eabd50f93d01340c66811a51faf280ce93d051cde4",
+    "phase3e2/residue/review/runtime.py": "52f406758518a64ec6debb7571e1308592156898ee487ede749d09d2bfb9d769",
+    "phase3e2/residue/suffix.py": "ed5757468e83b854f38dd00bfa116d640c7db391ae9a93e6dbe94131755ac7d0",
+    "phase3e2/rounding/grid.py": "1a58d7c65946f9793ac927a4d2198321e5d8b7f85c2e78b3d65a02139719f3bb",
+    "preflight.py": "6f855e418151a5b37732659eab5b2679f2099d7208e1231a67fa52e1284684d5"
+  }
+}

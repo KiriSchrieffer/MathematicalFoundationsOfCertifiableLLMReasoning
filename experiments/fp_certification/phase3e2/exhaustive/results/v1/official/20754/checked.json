@@ -1,0 +1,58 @@
+{
+  "domain": 16777216,
+  "strict": 16756708,
+  "target_ties": 0,
+  "strict_wrong": 20508,
+  "variant": 3,
+  "graph": "F-binary32-rne-gradual-sum-left-mul-add-separate-crsqrt-crexp-last-max-strict",
+  "strict_only": true,
+  "exponent_slots": 790123,
+  "mpfr_fallbacks": 2,
+  "timing": {
+    "validate_pack": 0.0057151999935740605,
+    "front": 0.00018689999706111848,
+    "exponent": 0.00652950000949204,
+    "prepare": 0.012481199999456294,
+    "scan": 1.7947763999982271,
+    "compact": 0.0005751999997301027
+  },
+  "elapsed_s": 1.8078327999974135,
+  "cohort": "official",
+  "seed": 20754,
+  "start": "2026-12-22T07:55:46.315290+00:00",
+  "shape": [
+    4,
+    64,
+    32
+  ],
+  "weight": "fa16d4a36d9242ca9bfa51832d21d670fcaa2653fb3dc7b71aee44bf7047f4de",
+  "failed": 20508,
+  "cpu_s": 1.796875,
+  "load_s": 0.00697990000480786,
+  "scan_call_s": 1.8085621000063838,
+  "failed_archive": {
+    "sha256": "60e8433b538b956acf845ca7d9fb163c59bd4a13415add2a79cfbbad2a6b8bcd",
+    "bytes": 33566,
+    "raw": "fc1ac0f059680d97a26f0e92956a3427d75ad10217ca187822bcf7c75d0adc07",
+    "shape": [
+      20508
+    ],
+    "dtype": "<u4"
+  },
+  "save_replay_s": 0.008798299997579306,
+  "old_F0_exact": true,
+  "prior_failed_digest": "45796738026e1e7205b415c8f087b553a7c2bba659c43139930dd40295cb88d8",
+  "old_seconds": 12.72238780000771,
+  "old_workers": 1,
+  "independent": {
+    "front": 26624,
+    "id_probes": 6,
+    "logits": 384,
+    "probe_digest": "0352ef9e66c1e267df9b60c2f639146671fe2c77e6c9ee417ffd6465d7ac39e8",
+    "front_audit_s": 0.8035862999968231,
+    "probe_s": 0.05480480000551324
+  },
+  "peak_bytes": 199274496,
+  "end": "2026-12-22T07:55:48.999793+00:00",
+  "job_s": 2.683831200003624
+}

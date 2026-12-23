@@ -1,0 +1,142 @@
+{
+  "task": {
+    "seed": 104,
+    "sha256": "b80ca12d4f1f8e44097a86712481b2d08c53c5f1dd45f7a4869d7af8a4a4d02c",
+    "v": 16,
+    "d": 32,
+    "oracle_first": true,
+    "label": "104-16-32"
+  },
+  "measured": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "f9ec578df222a1fd1777197076fe25622a18551b000f980ff30d130e83e1c2a3",
+      "archive": "2807508a881d0f50060795b6aaee0147b2b85dc503b07da8264361fede48de15",
+      "k": 4,
+      "v": 16,
+      "d": 32,
+      "domain": 65536
+    },
+    "identity": "47579ba67a7ec39a64a2fc680aad2301be9da75efff577dba96d01135068e569",
+    "model": [
+      {
+        "front": 0.004553799997665919,
+        "constants": 0.011711600003764033,
+        "projection": 0.003112699996563606,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.004476799993426539,
+        "constants": 0.011875700001837686,
+        "projection": 0.0029058999934932217,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 65536,
+      "reverse": 4241,
+      "band": 3,
+      "reverse_groups": 476,
+      "band_groups": 3,
+      "slices": 282,
+      "whole_pass": 119,
+      "whole_reverse": 92,
+      "active_total": 190,
+      "all_rival_inputs": 34910,
+      "all_rival_classes": 64,
+      "win_inputs": 1,
+      "win_groups": 1,
+      "win_singletons": 1,
+      "lose_inputs": 2,
+      "lose_groups": 2,
+      "lose_singletons": 2,
+      "box_calls": 3,
+      "directions": 3,
+      "box_single": 3,
+      "proved": 61293,
+      "refuted": 4243,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.0007248999318107963,
+        "search": 0.0009231000585714355,
+        "box": 0.0004437999741639942,
+        "total": 0.00216609999188222
+      },
+      "exp_cache": {
+        "hits": 14,
+        "misses": 10,
+        "maxsize": 65536,
+        "currsize": 10
+      }
+    },
+    "verified": {
+      "inputs": 65536,
+      "reverse": 4241,
+      "band": 3,
+      "terminal_groups": 3,
+      "proved": 61293,
+      "refuted": 4243,
+      "ties": 0,
+      "terminal": {
+        "win_inputs": 1,
+        "win_groups": 1,
+        "win_singletons": 1,
+        "lose_inputs": 2,
+        "lose_groups": 2,
+        "lose_singletons": 2
+      },
+      "calls": {
+        "box_calls": 3,
+        "directions": 3,
+        "box_single": 3
+      },
+      "seconds": {
+        "enclosure": 0.0008295000152429566,
+        "rectangles": 0.0010655000078259036,
+        "box": 0.0004830000107176602,
+        "total": 0.0024554999981774017
+      }
+    },
+    "bytes": 2808,
+    "uncompressed": 15822,
+    "seconds": {
+      "load_prepare": 0.026876999996602535,
+      "search_generate": 0.002178300012019463,
+      "archive": 0.00442629998724442,
+      "clear_rebuild": 0.03392600000370294,
+      "reload": 0.00519160000840202,
+      "replay": 0.0024659999908180907,
+      "materialize": 0.00024850000045262277,
+      "candidate": 0.03348159999586642,
+      "checking": 0.04158360000292305,
+      "without_ids": 0.07506519999878947,
+      "total": 0.07531369999924209,
+      "build_separate": 2.4269347000081325
+    }
+  },
+  "peak_bytes": 51064832,
+  "proof_cpu": 0.0625,
+  "oracle": {
+    "fixed": false,
+    "timing": {
+      "front": 0.0036579000006895512,
+      "exponent": 0.0004931000003125519,
+      "scan": 0.004425600011018105,
+      "compact": 4.6499990276061e-05
+    },
+    "target_ties": 0,
+    "strict_wrong": 4243,
+    "fallbacks": 0,
+    "load_s": 0.00676279999606777,
+    "total_s": 0.015392000001156703,
+    "cpu_s": 0.015625,
+    "source": "2807508a881d0f50060795b6aaee0147b2b85dc503b07da8264361fede48de15",
+    "strict": 61293,
+    "failed": 4243,
+    "raw_ids": "5a0db0b592cbd791e5961370d867043ec7590ae78abdc97a42ad3370f8444405"
+  },
+  "ids_file": "3ef0efd3dc646d9b691442462fa3d765918e0440247e26016adb49b1b19f55b6",
+  "sealed": "f70a80f74386cbd8e848076346c35f0310eed322ffd663c6711e5d539e9a0280",
+  "completed": "2026-12-22T08:44:08.759001+00:00"
+}

@@ -1,0 +1,137 @@
+{
+  "task": {
+    "seed": 1490,
+    "sha256": "5fe3e33c123ae93dc1808403f4a6c8d0a53c5d7697c4c42ddb47d09d62c510be",
+    "v": 16,
+    "d": 32,
+    "oracle_first": true,
+    "label": "1490-16-32"
+  },
+  "packet": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "7a660378208417ac3a6395e48c0cac5819a8fa74e9389228764a114b50a8662b",
+      "archive": "0f4f6230ad05acdd9f134135467b920915862f9b4b3aaae436f365455aa8ac55",
+      "k": 4,
+      "v": 16,
+      "d": 32,
+      "domain": 65536
+    },
+    "identity": "1b6e41e645a920390bfd398517e94b787919a259462313077b3c0154d0ac0c89",
+    "model": [
+      {
+        "front": 0.004730899992864579,
+        "constants": 0.01195739999820944,
+        "projection": 0.0035028999991482124,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.00492780000786297,
+        "constants": 0.01232700000400655,
+        "projection": 0.0033576999994693324,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 65536,
+      "reverse": 4750,
+      "band": 0,
+      "reverse_groups": 354,
+      "band_groups": 0,
+      "slices": 317,
+      "whole_pass": 106,
+      "whole_reverse": 96,
+      "active_total": 224,
+      "all_rival_inputs": 27667,
+      "all_rival_classes": 48,
+      "proved": 60786,
+      "refuted": 4750,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.0008587000047555193,
+        "search": 0.0012965999922016636,
+        "box": 0.0001317999849561602,
+        "total": 0.0024172000121325254
+      },
+      "exp_cache": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 65536,
+        "currsize": 0
+      }
+    },
+    "verified": {
+      "inputs": 65536,
+      "reverse": 4750,
+      "band": 0,
+      "terminal_groups": 0,
+      "proved": 60786,
+      "refuted": 4750,
+      "ties": 0,
+      "terminal": {},
+      "calls": {},
+      "seconds": {
+        "enclosure": 0.0008762000070419163,
+        "rectangles": 0.001351499988231808,
+        "box": 0.00024489997304044664,
+        "total": 0.0025744000013219193
+      }
+    },
+    "bytes": 1901,
+    "uncompressed": 11816,
+    "seconds": {
+      "load_prepare": 0.03662489999260288,
+      "search_generate": 0.002446300000883639,
+      "archive": 0.0048688000097172335,
+      "clear_rebuild": 0.04100219999963883,
+      "reload": 0.00994969999010209,
+      "replay": 0.0025926000089384615,
+      "materialize": 0.0004893000004813075,
+      "candidate": 0.04394000000320375,
+      "checking": 0.053544499998679385,
+      "without_ids": 0.09748450000188313,
+      "total": 0.09797380000236444,
+      "build_separate": 2.5761401999916416
+    }
+  },
+  "ids": "fdf59330232e857c1685d83166062d06c19254f709df0d883230796d30ca8a02",
+  "compile": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-mavx2",
+      "-mpopcnt",
+      "-mno-fma",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-mfpmath=sse",
+      "-shared",
+      "-static",
+      "-DTRANSPOSE_V2",
+      "-DTOP_GATE"
+    ],
+    "parallel_compile": false,
+    "unit_sha256": "8a4b088eec1c3fb16ce8f6e6b3b7040b1a01915943e6614cf5f30b798479284c",
+    "compile": 2.5761401999916416,
+    "sources": {
+      "fast/propose.cpp": "1ec55a9ddb0e89f3516d66e34a4d56eaf487f3040e7d2826c0ef92483a636237",
+      "fast/interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+      "fast/ids.cpp": "169d358c12aa997b0cec31e5fb87f6ec4729897c786c0c22c0e8f4604afa6bd0",
+      "verification/sparse.cpp": "89309cd9f08b5e924c9681d2cb28bfde92b45cbbe3b617da321dc31262bc35c6",
+      "fast/columns.cpp": "9077b2fe545557e362a34b8dc5ae1a9b080bdcee09e6951cdad96543188a1d26",
+      "fast/local.hpp": "0cdcacbea3702ca4351274b2806a03fbb9c0a9034b4582a9519f143e672e5162",
+      "fast/gate.hpp": "f5ab2067a7bf2e3dbd5a23a63d473eec2b1e1e5402d732e825e579347ee55880",
+      "verification/gate.hpp": "feaba724d787a991f8ca6ae58358f371a8caabf4668f4b920343620c345ce41a",
+      "verification/scale.cpp": "886042dfcb7d6e0733fac35ef0fdfa7d2e0da48837ccf432de39071a2b67f79e",
+      "scale/scale.cpp": "16fb773ae49a08f5fae219240dbf0c6e1625b000692e7246ac16bf9499e9c6f4",
+      "native.cpp": "9a92eedb5c64ff083cc57b893c2f77950ece0c2f3ef9673ea31e8a47eb8e2a17"
+    }
+  },
+  "completed": "2026-12-22T08:49:16.329100+00:00",
+  "cpu_s": 0.109375,
+  "peak_bytes": 50618368
+}

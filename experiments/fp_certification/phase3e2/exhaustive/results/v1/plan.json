@@ -1,0 +1,983 @@
+{
+  "version": "exhaustive-v1",
+  "sources": {
+    "__init__.py": "6ea82bbcb604974ea3d6fe5dcd50d9b7d3ebdcf0468532d805b6987c820892dd",
+    "strict.cpp": "4bcdc321ba64ed1a5c700ef0a2ff4d119d28569f30b3bfc735ef5041a05ff3c5",
+    "engine.py": "2b153d51b390c828f5ef8d2583d97f6c98a8fb8f12782cf4f8c8b3f6f4bb7661",
+    "audit.py": "d2371e5db6e45a0754f472108238ab39df80898137e05aff420a7900fd773d69",
+    "calibration.py": "f83b4dc819015fdc549c50fb56071e0358fc50717de49cc4023d7cb25759a385",
+    "run.py": "36eda260f50d8920c104522ab7f5520f5aff40aa5c545013332a66aee875fca8",
+    "../scale/engine.py": "b2843626a2230d6310d6f7551f973383ec031a2201533905c40b3bc49357ded8",
+    "../scale/bench.py": "857b616d8b7fd8231c7cbb2a45898e1559f9d7ba4ce43afc5523dce36eae2194",
+    "../scale/certificate.py": "204c3732bc22d81db8ffda95bff2aa350441e17836819dbc9794b9795f41bf94",
+    "../../phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "../../phase3c/checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "../../phase3d2/fresh.py": "af3aff7d6776c1d04562ce35e917ee83e6f66a44d14767f319c986fe68615eae"
+  },
+  "scale_design": "2d96a11c4e71ce9eacf8548ed5505195d1d317cd12b07b7963aa50647f88a56b",
+  "archive": "6f5208411367ea015c08638277be592757b7a8aeb7299fd99eee80ace627b1ac",
+  "selection": {
+    "4-64-50": {
+      "shape": "4-64",
+      "seed": 50,
+      "weight": "e74c7855055819f601a924b3032998a7d3cd373c68cf261f9df300014623ebd2",
+      "audit": "ea975b92fd10a5e088d17b2e01d41ff26e9430c09472cc764f7eaa15e3ea3fbf",
+      "seal": "d067a3871d3f07bbdce06cd3f7f0c36c550210b56880c6d35bac8695b235740a",
+      "samples": "fec231e0dc013ba365b7927aa615cef389007cb99912e5a3ef0a78b2db80abb7",
+      "certificate": "d7cb8207be54174a2cf3ff8370dc73110ed61349f509aef6cc2a90467d6a1157"
+    },
+    "4-64-104": {
+      "shape": "4-64",
+      "seed": 104,
+      "weight": "b80ca12d4f1f8e44097a86712481b2d08c53c5f1dd45f7a4869d7af8a4a4d02c",
+      "audit": "73782360d00f12e691737a35737768ef3c258ee84955e33ba04e09573222ae6f",
+      "seal": "45e3a50ea5f5548dd51b32041d18afd79fdf73b08b31cabc3dc556e57be58afd",
+      "samples": "aee6f925ba83efa8ad380fc99ca852862cfe33ab76f3791d1d9cc1beedce5272",
+      "certificate": "2a04f13b5a4ccce9224bbac98539213aee895dde75767c13a95f6c00683ede81"
+    },
+    "4-64-123": {
+      "shape": "4-64",
+      "seed": 123,
+      "weight": "f9e6e310ba814f42dd6394824796d57161a176c6cef5d76aa900bcc6e0c5d428",
+      "audit": "148cc1e0fd792b696f037e8f3890fef772dce9db37ede1bcec24af6fce76692c",
+      "seal": "cc6715f57ed391c99285abd83d69544cbe4f38a3783d94c8a2ade53f2942c007",
+      "samples": "d92e10fbae1ef5d0058097229f2a27b4425a0eddacafb4a3b83b6ebbb5540aa6",
+      "certificate": "071b7b90e0f0ac125a38f15caa1884102fc13be24814c54b16357e78fc436864"
+    },
+    "4-64-519": {
+      "shape": "4-64",
+      "seed": 519,
+      "weight": "80f182ce7890c795596ea2c23303ca8b5629860fd0d10af69cded9bf574aa656",
+      "audit": "b1827f0f9dbd85948477918a0fa45a0facad4ada5474f545bbf430163fc94725",
+      "seal": "ef46b36565761a0d488300a0db34f498cab06298a35f14b016c7d3a1693b8055",
+      "samples": "042900be97cbd1d76aacdf118fbdb2116ab342df7df40c0a6fb04f3a1fec0fa5",
+      "certificate": "2d20df05d821c37e06960a144f170064828b89aab70327e26d1afaf10b954497"
+    },
+    "4-64-742": {
+      "shape": "4-64",
+      "seed": 742,
+      "weight": "fc6c3e40727d936c996cd9dec3a605c587205140583bf675bab9a384ba9be49a",
+      "audit": "f5fa03b6f09b38fd44a6003c8257865437c0db07154f8263a1cbbd1272f6ddec",
+      "seal": "f25c3fe058d0de64e40cf63738108fc1948778b5e64433344a4aeff1bed1888d",
+      "samples": "9a8446272b3cee92eceedf19177a0759d6e213ef7504b04adb58f5c8461b3a09",
+      "certificate": "ecdd5c996f5ed8d21c44848f5842906035eb3e89b452a920ee88a9dfca885430"
+    },
+    "4-64-913": {
+      "shape": "4-64",
+      "seed": 913,
+      "weight": "b9645cb898837a039ba27c9633d2970425f717a747b64b4a3b6db4b7badffbc8",
+      "audit": "e6da8ffc95897a4ea0b8c8f5c17837df6a6440c64da090d4358a68fd0d935c1d",
+      "seal": "4979ce328f8ce535348b9260ce70e8b3ca164e7e14d1d6df66112d2aae1c6304",
+      "samples": "c194fd086124badfaa08f04bb44f26e7b97bf5ed5a487f1a9c45307b94357166",
+      "certificate": "c191c1bc73d74cd99bdebae92018034f969c9a6a9c59019888070f75c9e5a882"
+    },
+    "4-64-1185": {
+      "shape": "4-64",
+      "seed": 1185,
+      "weight": "302c95a7f5ad07b3efe5aa1bfd3c148b2dfe89f13b127e4774c65375c008553e",
+      "audit": "64e617165c2c90beb2b199fced23f97262479d83fa4c8638b92d347dc7ba67f1",
+      "seal": "ae69f3205fbeb76eb0e316db06fa9233ca2e53c886550ae6bd1702adabaf4292",
+      "samples": "a443d0e84dca5d23c269cb59b260b14be0817f1a086a395feb6c40398e6fd018",
+      "certificate": "69d80275581f94d67efabdc1644ab1218b4a708bb5e92a633e18910d5e907e57"
+    },
+    "4-64-1283": {
+      "shape": "4-64",
+      "seed": 1283,
+      "weight": "c9da1509b3324a100a994b75b36f137b8819f814aa879d3da294cfeebba02015",
+      "audit": "1621d199a9229228e4780d7524c9c65e82c2d271853664efeda7eee486630205",
+      "seal": "0302b3b2119879e922250674b34c3fbda90676552eef3dfa88f27ada342ebfc9",
+      "samples": "bedb7a8d6d015e24e55c2177b38fa364b596eba4155f8af512f0e0876b9b77c8",
+      "certificate": "bc07782d0a81c574382554cb21e3c47aa0e07c054524fb9accbee151ed182f43"
+    },
+    "4-64-1412": {
+      "shape": "4-64",
+      "seed": 1412,
+      "weight": "0998c4ebcd4ba2a6078288082e609492f3c3046482673e8ed6cd72a330892c2e",
+      "audit": "abe876fb5177b253992ed2914d69289d63f8ca2b201ca8b2b7d3b7192d11a12d",
+      "seal": "a6f13a3fbb75df7ba76eb03c7bfc19f078bc886bb5beb16038bdba961b21d55f",
+      "samples": "53699bc5698517044d3c84e6a1b4a3b24e5df240596e6971b27f65e78b8f5e8f",
+      "certificate": "f99d0a97f8e866b4661c5dfd6b2517726c32d2ba0204e856257896d9ea81c6fd"
+    },
+    "4-64-1490": {
+      "shape": "4-64",
+      "seed": 1490,
+      "weight": "5fe3e33c123ae93dc1808403f4a6c8d0a53c5d7697c4c42ddb47d09d62c510be",
+      "audit": "c9f477a5aa212a873b8a8d6e9a1781e216f768b0d22425c4f105bb36559b2bd0",
+      "seal": "bba1ff8c14eaca63c97d1bbe57f51c265eb42dc75ab67abd98f850c83a90ce80",
+      "samples": "ebafefe384569897eb5ec684499574d5ccac75b302805b4be42253a86f998b96",
+      "certificate": "d6bc981fb22d1341cf091b1405c203c468220919aa43e921e62f776364a57504"
+    },
+    "5-64-50": {
+      "shape": "5-64",
+      "seed": 50,
+      "weight": "2650eb0cbfad82770185b1170a3b43579bd284734bf531d524ad3cfbe0db24ce",
+      "audit": "c2226b9bf68d74cb889a298a6cd08022d0e876e83947e85bab9f3e6f5d4d2fd6",
+      "seal": "0a18cabf1f9f2dd93dc0e414a31753acb1b4c47178ce4a6ac36e02550fea8b97",
+      "samples": "074e5b0b2acfffe5c2d5a98d60d8b812c2e2380259b82b6e826abd74fe62f490",
+      "certificate": "a6a0c77247b952613706cd23e366ea4326478e05a9601a67d2164836d712f058"
+    },
+    "5-64-104": {
+      "shape": "5-64",
+      "seed": 104,
+      "weight": "5a66e0ffa579ff80dcde1a8c4f22aabee53c8fc73a25f00f4e2d61eb553c63b6",
+      "audit": "06b0a111bfac476cc0ea42fdba167a1f9407f85a0375830e7133f6627926ef49",
+      "seal": "532a2ca3c1c962d6c22d05e2f2a0d0c72b445b23606d38bb55db41ad2989293d",
+      "samples": "fdcea233a6af91edacfb80bc401444aab3ff4f7d8abc43c494280712da154301",
+      "certificate": "b5daf99d7a4e58ea43b7f41e1988cfb65b4810387726b80074258f027e66898a"
+    },
+    "5-64-123": {
+      "shape": "5-64",
+      "seed": 123,
+      "weight": "3cce3219ed3c1606028f37389b925c9eea37d7ecd57d8fac84eb19db724f63e8",
+      "audit": "7be6c71c662b20fcaf9919cf478a7c619a7af712c334eb10c3643e51ab3d02f9",
+      "seal": "496cd26979bd8f08bab74b9b5597576cb8ea4088fcde1e967fa69528a382bcb3",
+      "samples": "6fdec492ae3a422524c31a556c93d95098676af9c434d6a8fdfc4a85d6773ae0",
+      "certificate": "15b309b81947aa4a9184fdaa95d1ccc50dd49fe0b17604f19b8b7b9895783459"
+    },
+    "5-64-519": {
+      "shape": "5-64",
+      "seed": 519,
+      "weight": "0b09dbc344987def150e7aff37dc7b387062beb7c7204885c43033154e0f1cfc",
+      "audit": "68eff922015f858a30f7001068b77a3b7033fe91c14c2306969ce6410f14e8f3",
+      "seal": "b9f1bdc1cbe1c348f7c0e3a1947d5080057df4caf177ffaf5ac993c592ace30a",
+      "samples": "b3679715a8ecda5fd9db02d6af401a30756d53b51035f726aca7363d8a11588e",
+      "certificate": "683f90baea71860391469486da5f660071a49933ea965c8f2ae89367f8aa08cd"
+    },
+    "5-64-742": {
+      "shape": "5-64",
+      "seed": 742,
+      "weight": "c8dd340ecebc288d35e61f190a51a74e744b3ee65f80d94d080092f48e6dc807",
+      "audit": "87a13888d86836bc6759f1087e63ba84e4dabc2e3a988caa94f6ad803a6b14e5",
+      "seal": "627cb7aaa5556a95566053db71c135ab0eaa597bc7e960a0896fc570fa5a60c3",
+      "samples": "77f66aa8d47eccfadcec769fe73ab74aa33dcf2ec317f22aff350c5629810824",
+      "certificate": "ec5aa35d6639b2e7ce909878bb1796ac1c2c981ca0bc87cf8122f3a163c043b5"
+    },
+    "5-64-913": {
+      "shape": "5-64",
+      "seed": 913,
+      "weight": "c0d6994c506c49c0f44a773cd5f5e9c0acb22d98e46b41e8225dbb7d23a7d89b",
+      "audit": "04746703aade6b16f82e4f9b821094226dc414e94f704e4fe7a44f7740b51d92",
+      "seal": "39168563c0a9fa578b8a6a330fe2e00f988593563e36fca726cf08e92f7d4150",
+      "samples": "afee33473a71e578b770a7bc08a23e5e6e0a1955136a9b4e9259c71880053c9a",
+      "certificate": "ceae88dda1891fdde2b52dc350ea6e6316f29989aeeae56f215181a0ef7cf808"
+    },
+    "5-64-1185": {
+      "shape": "5-64",
+      "seed": 1185,
+      "weight": "fa53f607069ae3b4ba8f403250c3689ba23a684825c9840ecf172a38b4573ee5",
+      "audit": "9dedafbff02ad0f93a802bea8b750fe98fc39b5a3959677954d5ce3098979dc8",
+      "seal": "eb23ade3a3cf8cef4d96ca9e282630aca821970816310a7bd06a6773a0fe5e9e",
+      "samples": "331f5c7bd022b408e13673b9af292b192222b812bc6b5dc36145a19c80772193",
+      "certificate": "a703346f8a5dd855e10a5da5534e2a39f5dbd73270c81ca5e0c25a572d3acdea"
+    },
+    "5-64-1283": {
+      "shape": "5-64",
+      "seed": 1283,
+      "weight": "33f3f0bf2ae2ccc7e4e676ad163e75f93dcda791bb562a5c2c1d7830fee3c444",
+      "audit": "32a882b4dedfaf5b03a1eb957f6406fa3ae4258aea0912f053030f57f1481f21",
+      "seal": "c26f15f64cea1149b19786641023454433944af75b14328b48e7dac0feb36498",
+      "samples": "215611aaf501e134f18f9bcdc8ca01527ff1b4a81d24a65cf1f8d442df62ad11",
+      "certificate": "e89a9878a2fdbf6ca61466f585cbf844b72aeb73cd4aa44c122cb6da49c056c7"
+    },
+    "5-64-1412": {
+      "shape": "5-64",
+      "seed": 1412,
+      "weight": "f9f439683358cc7ad452fe783f977c24c432d5437b3719b6e75e574dfaa11f70",
+      "audit": "27ade40a7335ce04bfc8af6fec5a239e217f8133b4d874413086e150f3f4555d",
+      "seal": "4bd775665ce4475c5c11f4281ce6b6f72505c539b2e43dd09425113ce61a8490",
+      "samples": "a3f537ce5dfba5a03575224ea8f65b9280e26c8d0b678fbbfd02234fb5f031b0",
+      "certificate": "05ee926bdb754031b947e3fcb6ba806543080cafb4aa6f0d77dbc15373677dee"
+    },
+    "5-64-1490": {
+      "shape": "5-64",
+      "seed": 1490,
+      "weight": "b027f26034ece75275144c2e2cf4aeefa73c5df6235eed7975b41cf2c608451f",
+      "audit": "bbe6daed5c94238c0bdae129a1df060d2ab79abff763f4c09beb8d654e8d91b0",
+      "seal": "b5d5c047fcd23391a447ca5516386c500e3e8adcf21e5a290d8b43e227c04e4b",
+      "samples": "0ec656d916dd16850b16129af07c455e75b1f0da7a1afe76c069e7ceaaaf81d0",
+      "certificate": "7e1dc9887e7e4df3ef27959ec403765f55ac7b05d9a07bf51d1da71f9a2b79dc"
+    }
+  },
+  "jobs": [
+    [
+      "five",
+      50
+    ],
+    [
+      "five",
+      104
+    ],
+    [
+      "five",
+      123
+    ],
+    [
+      "five",
+      519
+    ],
+    [
+      "five",
+      742
+    ],
+    [
+      "five",
+      913
+    ],
+    [
+      "five",
+      1185
+    ],
+    [
+      "five",
+      1283
+    ],
+    [
+      "five",
+      1412
+    ],
+    [
+      "five",
+      1490
+    ],
+    [
+      "official",
+      50
+    ],
+    [
+      "official",
+      104
+    ],
+    [
+      "official",
+      123
+    ],
+    [
+      "official",
+      519
+    ],
+    [
+      "official",
+      742
+    ],
+    [
+      "official",
+      913
+    ],
+    [
+      "official",
+      1185
+    ],
+    [
+      "official",
+      1283
+    ],
+    [
+      "official",
+      1412
+    ],
+    [
+      "official",
+      1490
+    ],
+    [
+      "official",
+      1681
+    ],
+    [
+      "official",
+      1696
+    ],
+    [
+      "official",
+      1895
+    ],
+    [
+      "official",
+      1951
+    ],
+    [
+      "official",
+      2236
+    ],
+    [
+      "official",
+      2306
+    ],
+    [
+      "official",
+      2345
+    ],
+    [
+      "official",
+      2549
+    ],
+    [
+      "official",
+      2743
+    ],
+    [
+      "official",
+      2773
+    ],
+    [
+      "official",
+      3175
+    ],
+    [
+      "official",
+      3254
+    ],
+    [
+      "official",
+      3284
+    ],
+    [
+      "official",
+      4157
+    ],
+    [
+      "official",
+      4305
+    ],
+    [
+      "official",
+      4430
+    ],
+    [
+      "official",
+      4647
+    ],
+    [
+      "official",
+      4729
+    ],
+    [
+      "official",
+      4800
+    ],
+    [
+      "official",
+      4810
+    ],
+    [
+      "official",
+      5358
+    ],
+    [
+      "official",
+      5615
+    ],
+    [
+      "official",
+      5781
+    ],
+    [
+      "official",
+      5928
+    ],
+    [
+      "official",
+      6082
+    ],
+    [
+      "official",
+      6155
+    ],
+    [
+      "official",
+      6159
+    ],
+    [
+      "official",
+      6204
+    ],
+    [
+      "official",
+      6532
+    ],
+    [
+      "official",
+      6549
+    ],
+    [
+      "official",
+      6589
+    ],
+    [
+      "official",
+      6910
+    ],
+    [
+      "official",
+      7098
+    ],
+    [
+      "official",
+      7238
+    ],
+    [
+      "official",
+      7310
+    ],
+    [
+      "official",
+      7467
+    ],
+    [
+      "official",
+      7790
+    ],
+    [
+      "official",
+      7884
+    ],
+    [
+      "official",
+      8048
+    ],
+    [
+      "official",
+      8299
+    ],
+    [
+      "official",
+      8721
+    ],
+    [
+      "official",
+      8745
+    ],
+    [
+      "official",
+      8840
+    ],
+    [
+      "official",
+      8893
+    ],
+    [
+      "official",
+      9132
+    ],
+    [
+      "official",
+      9134
+    ],
+    [
+      "official",
+      9504
+    ],
+    [
+      "official",
+      9816
+    ],
+    [
+      "official",
+      10248
+    ],
+    [
+      "official",
+      11124
+    ],
+    [
+      "official",
+      11130
+    ],
+    [
+      "official",
+      11498
+    ],
+    [
+      "official",
+      11598
+    ],
+    [
+      "official",
+      11611
+    ],
+    [
+      "official",
+      12141
+    ],
+    [
+      "official",
+      12287
+    ],
+    [
+      "official",
+      12457
+    ],
+    [
+      "official",
+      12493
+    ],
+    [
+      "official",
+      12552
+    ],
+    [
+      "official",
+      12561
+    ],
+    [
+      "official",
+      13036
+    ],
+    [
+      "official",
+      13293
+    ],
+    [
+      "official",
+      13468
+    ],
+    [
+      "official",
+      13654
+    ],
+    [
+      "official",
+      13716
+    ],
+    [
+      "official",
+      14095
+    ],
+    [
+      "official",
+      14929
+    ],
+    [
+      "official",
+      15043
+    ],
+    [
+      "official",
+      15399
+    ],
+    [
+      "official",
+      15622
+    ],
+    [
+      "official",
+      15662
+    ],
+    [
+      "official",
+      16069
+    ],
+    [
+      "official",
+      16149
+    ],
+    [
+      "official",
+      16197
+    ],
+    [
+      "official",
+      16284
+    ],
+    [
+      "official",
+      17080
+    ],
+    [
+      "official",
+      17096
+    ],
+    [
+      "official",
+      17194
+    ],
+    [
+      "official",
+      17197
+    ],
+    [
+      "official",
+      18146
+    ],
+    [
+      "official",
+      18289
+    ],
+    [
+      "official",
+      18668
+    ],
+    [
+      "official",
+      19004
+    ],
+    [
+      "official",
+      19093
+    ],
+    [
+      "official",
+      19451
+    ],
+    [
+      "official",
+      19488
+    ],
+    [
+      "official",
+      19538
+    ],
+    [
+      "official",
+      19917
+    ],
+    [
+      "official",
+      20013
+    ],
+    [
+      "official",
+      20294
+    ],
+    [
+      "official",
+      20338
+    ],
+    [
+      "official",
+      20415
+    ],
+    [
+      "official",
+      20539
+    ],
+    [
+      "official",
+      20751
+    ],
+    [
+      "official",
+      20754
+    ],
+    [
+      "official",
+      20976
+    ],
+    [
+      "official",
+      21317
+    ],
+    [
+      "official",
+      21598
+    ],
+    [
+      "official",
+      22261
+    ],
+    [
+      "official",
+      22286
+    ],
+    [
+      "official",
+      22401
+    ],
+    [
+      "official",
+      22545
+    ],
+    [
+      "official",
+      23241
+    ],
+    [
+      "official",
+      23367
+    ],
+    [
+      "official",
+      23447
+    ],
+    [
+      "official",
+      23633
+    ],
+    [
+      "official",
+      23696
+    ],
+    [
+      "official",
+      24144
+    ],
+    [
+      "official",
+      24173
+    ],
+    [
+      "official",
+      24202
+    ],
+    [
+      "official",
+      24262
+    ],
+    [
+      "official",
+      24438
+    ],
+    [
+      "official",
+      24566
+    ],
+    [
+      "official",
+      25516
+    ],
+    [
+      "official",
+      26278
+    ],
+    [
+      "official",
+      26374
+    ],
+    [
+      "official",
+      26829
+    ],
+    [
+      "official",
+      26932
+    ],
+    [
+      "official",
+      27300
+    ],
+    [
+      "official",
+      27484
+    ],
+    [
+      "official",
+      27584
+    ],
+    [
+      "official",
+      27671
+    ],
+    [
+      "official",
+      27714
+    ],
+    [
+      "official",
+      28090
+    ],
+    [
+      "official",
+      28716
+    ],
+    [
+      "official",
+      28778
+    ],
+    [
+      "official",
+      29022
+    ],
+    [
+      "official",
+      29052
+    ],
+    [
+      "official",
+      29110
+    ],
+    [
+      "official",
+      29195
+    ],
+    [
+      "official",
+      29565
+    ],
+    [
+      "official",
+      29725
+    ],
+    [
+      "official",
+      29726
+    ],
+    [
+      "official",
+      30371
+    ],
+    [
+      "official",
+      30463
+    ],
+    [
+      "official",
+      30684
+    ],
+    [
+      "official",
+      30899
+    ],
+    [
+      "official",
+      31308
+    ],
+    [
+      "official",
+      32103
+    ],
+    [
+      "official",
+      32374
+    ],
+    [
+      "official",
+      32382
+    ],
+    [
+      "prospective",
+      50001
+    ],
+    [
+      "prospective",
+      50002
+    ],
+    [
+      "prospective",
+      50003
+    ],
+    [
+      "prospective",
+      50004
+    ],
+    [
+      "prospective",
+      50005
+    ],
+    [
+      "prospective",
+      50006
+    ],
+    [
+      "prospective",
+      50007
+    ],
+    [
+      "prospective",
+      50008
+    ],
+    [
+      "prospective",
+      50009
+    ],
+    [
+      "prospective",
+      50010
+    ],
+    [
+      "prospective",
+      50011
+    ],
+    [
+      "prospective",
+      50012
+    ],
+    [
+      "prospective",
+      50013
+    ],
+    [
+      "prospective",
+      50014
+    ],
+    [
+      "prospective",
+      50015
+    ],
+    [
+      "prospective",
+      50016
+    ],
+    [
+      "prospective",
+      50017
+    ],
+    [
+      "prospective",
+      50018
+    ],
+    [
+      "prospective",
+      50019
+    ],
+    [
+      "prospective",
+      50020
+    ],
+    [
+      "prospective",
+      50021
+    ],
+    [
+      "prospective",
+      50022
+    ],
+    [
+      "prospective",
+      50023
+    ],
+    [
+      "prospective",
+      50024
+    ],
+    [
+      "prospective",
+      50025
+    ],
+    [
+      "prospective",
+      50026
+    ],
+    [
+      "prospective",
+      50027
+    ],
+    [
+      "prospective",
+      50028
+    ],
+    [
+      "prospective",
+      50029
+    ],
+    [
+      "prospective",
+      50030
+    ],
+    [
+      "prospective",
+      50031
+    ],
+    [
+      "prospective",
+      50032
+    ]
+  ],
+  "variant": 3,
+  "strict_only": true,
+  "extra_low": "only the ten archived official scale-v1 4-64 models",
+  "direct_mpfr": "all reachable slots for all 20 archived scale-v1 4-64 and 5-64",
+  "probes": "all archived scale-v1 samples plus deterministic corners and failure witnesses",
+  "dtype": "<u4",
+  "thread_count": 1,
+  "peak_limit": 4294967296
+}

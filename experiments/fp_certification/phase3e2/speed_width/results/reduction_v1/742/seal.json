@@ -1,0 +1,127 @@
+{
+  "report": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "e0cb9777930c01142d8ac42f11db9623f86d32ae119ed596bc9f8cac5fbef642",
+      "archive": "f15df2cb04734e612a2c49c639b9a12cd64eb84939ec36a9c4a865f4461e24e0",
+      "k": 4,
+      "v": 64,
+      "d": 32,
+      "domain": 16777216
+    },
+    "identity": "c43cca3e836f5718c7064919a1a2d2a8e7fea5039cc05c6726c0dc36648c7a93",
+    "model": [
+      {
+        "front": 0.011064999998779967,
+        "constants": 0.03738599999633152,
+        "projection": 0.042740500008221716,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.01130159999593161,
+        "constants": 0.03788499999791384,
+        "projection": 0.0418136000080267,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 16777216,
+      "reverse": 5598,
+      "band": 0,
+      "reverse_groups": 479,
+      "band_groups": 0,
+      "slices": 5346,
+      "whole_pass": 4941,
+      "whole_reverse": 120,
+      "active_total": 321,
+      "all_rival_inputs": 7481126,
+      "all_rival_classes": 721,
+      "proved": 16771618,
+      "refuted": 5598,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.029400700019323267,
+        "search": 0.18978209988563322,
+        "box": 0.0013600000384030864,
+        "total": 0.22111740001128055
+      },
+      "exp_cache": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 65536,
+        "currsize": 0
+      }
+    },
+    "verified": {
+      "inputs": 16777216,
+      "reverse": 5598,
+      "band": 0,
+      "terminal_groups": 0,
+      "proved": 16771618,
+      "refuted": 5598,
+      "ties": 0,
+      "terminal": {},
+      "calls": {},
+      "seconds": {
+        "enclosure": 0.02995900002133567,
+        "rectangles": 0.2427857000293443,
+        "box": 0.0025972999865189195,
+        "total": 0.2757809000031557
+      }
+    },
+    "bytes": 1968,
+    "uncompressed": 16203,
+    "seconds": {
+      "load_prepare": 0.1479686000093352,
+      "search_generate": 0.22112909999850672,
+      "archive": 0.004459000003407709,
+      "clear_rebuild": 0.1590211000002455,
+      "reload": 0.009568199995555915,
+      "replay": 0.2757953999971505,
+      "materialize": 0.0006451000081142411,
+      "candidate": 0.37355670001124963,
+      "checking": 0.44438469999295194,
+      "without_ids": 0.8179414000042016,
+      "total": 0.8185865000123158,
+      "build_separate": 2.3566087999934098
+    }
+  },
+  "ids": "24ea37e71e01cd2c3f753e6e5e0bd6106c491045b68deadded48e4c603353611",
+  "mapping": [
+    {
+      "kind": "proof",
+      "load": 0.008799499992164783,
+      "equivalence": 0.04624330000660848,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "46380ecd0e8aae7cf5742b26dccdfa0c097d49aaa557e71d2f6a52b4b5374a0d",
+        "wide_weights": "52ddc6f531200e5447e9d3fbaea1582678b7e4b8addf6488ca10b238df86c9cd",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "21e47660b1e4ef8e52ae3d0bebea77b900900e5de1dc1281dd5f8323a05ff26a",
+          "9cbdbcfcc5507c74d691eb4ec7ee72fc2e271661a474ec0dfc80185cd1ec70cf",
+          "b86438bf1fde8270004ff176e926f4752da31f04b2d8a9d4019011cc50debd8e"
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "load": 0.0077825000043958426,
+      "equivalence": 0.04769110000052024,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "46380ecd0e8aae7cf5742b26dccdfa0c097d49aaa557e71d2f6a52b4b5374a0d",
+        "wide_weights": "52ddc6f531200e5447e9d3fbaea1582678b7e4b8addf6488ca10b238df86c9cd",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "21e47660b1e4ef8e52ae3d0bebea77b900900e5de1dc1281dd5f8323a05ff26a",
+          "9cbdbcfcc5507c74d691eb4ec7ee72fc2e271661a474ec0dfc80185cd1ec70cf",
+          "b86438bf1fde8270004ff176e926f4752da31f04b2d8a9d4019011cc50debd8e"
+        ]
+      }
+    }
+  ]
+}

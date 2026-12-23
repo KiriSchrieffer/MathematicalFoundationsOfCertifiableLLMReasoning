@@ -1,0 +1,147 @@
+{
+  "report": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "50bdbb68f227af934da0c7801ae22a7497d0f52a51b18300fc508bc5ec0aeaf8",
+      "archive": "b5b8770ddd951f96724c4bb9cfd69a70eedf9257a3e1ead258c70de4c68c6dab",
+      "k": 4,
+      "v": 64,
+      "d": 32,
+      "domain": 16777216
+    },
+    "identity": "592a31caf9479785c23a5d774d7409b6a85a5b0865880622238ccd56f282fe5c",
+    "model": [
+      {
+        "front": 0.011207100003957748,
+        "constants": 0.03797199999098666,
+        "projection": 0.04773080001177732,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.010932999997748993,
+        "constants": 0.03758059999381658,
+        "projection": 0.04570490001060534,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 16777216,
+      "reverse": 6148,
+      "band": 5,
+      "reverse_groups": 473,
+      "band_groups": 5,
+      "slices": 4548,
+      "whole_pass": 4245,
+      "whole_reverse": 106,
+      "active_total": 298,
+      "all_rival_inputs": 9100296,
+      "all_rival_classes": 962,
+      "lose_inputs": 2,
+      "lose_groups": 2,
+      "lose_singletons": 2,
+      "win_inputs": 3,
+      "win_groups": 3,
+      "win_singletons": 3,
+      "box_calls": 5,
+      "directions": 5,
+      "box_single": 5,
+      "proved": 16771066,
+      "refuted": 6150,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.02997259996482171,
+        "search": 0.15652440003759693,
+        "box": 0.0022789999638916925,
+        "total": 0.18936180000309832
+      },
+      "exp_cache": {
+        "hits": 24,
+        "misses": 16,
+        "maxsize": 65536,
+        "currsize": 16
+      }
+    },
+    "verified": {
+      "inputs": 16777216,
+      "reverse": 6148,
+      "band": 5,
+      "terminal_groups": 5,
+      "proved": 16771066,
+      "refuted": 6150,
+      "ties": 0,
+      "terminal": {
+        "lose_inputs": 2,
+        "lose_groups": 2,
+        "lose_singletons": 2,
+        "win_inputs": 3,
+        "win_groups": 3,
+        "win_singletons": 3
+      },
+      "calls": {
+        "box_calls": 5,
+        "directions": 5,
+        "box_single": 5
+      },
+      "seconds": {
+        "enclosure": 0.033053599967388436,
+        "rectangles": 0.20875680002791341,
+        "box": 0.002849099997547455,
+        "total": 0.24524699999892619
+      }
+    },
+    "bytes": 2405,
+    "uncompressed": 16181,
+    "seconds": {
+      "load_prepare": 0.15328230000159238,
+      "search_generate": 0.18938189999607857,
+      "archive": 0.003580699994927272,
+      "clear_rebuild": 0.163648200003081,
+      "reload": 0.009784000008949079,
+      "replay": 0.2452688999910606,
+      "materialize": 0.0007864000072004274,
+      "candidate": 0.3462448999925982,
+      "checking": 0.4187011000030907,
+      "without_ids": 0.7649459999956889,
+      "total": 0.7657324000028893,
+      "build_separate": 2.3566087999934098
+    }
+  },
+  "ids": "ca693d45f1e4bc299c0acf3028a141da9ba3d391244b2b699e7b318b678dcf30",
+  "mapping": [
+    {
+      "kind": "proof",
+      "load": 0.00755840000056196,
+      "equivalence": 0.04692660000000615,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "fff30ee5c8e372d40df34330026835d9828cbc70305031c8d3c3210ef7d8a28a",
+        "wide_weights": "82fd60031137a5dc51648a01923ee76cea4a9cad4614581bf4df55a27abaa361",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "04cc80ed665f9517d5f3e4d12854471e64b327bf730bf63d0489a866b2856119",
+          "0ba94a89168c71e2f73ca8365d8bda54b28256b559e6732c2aa170d48c198033",
+          "35dee421dd413dd9678a755642e1d8686348b391afc1ed51cfe22a8d8ec79188"
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "load": 0.007665500001166947,
+      "equivalence": 0.04820629999449011,
+      "link": {
+        "rule": "drop-structural-zero-suffix-after-bit-exact-front-v1",
+        "wide_source": "fff30ee5c8e372d40df34330026835d9828cbc70305031c8d3c3210ef7d8a28a",
+        "wide_weights": "82fd60031137a5dc51648a01923ee76cea4a9cad4614581bf4df55a27abaa361",
+        "effective_width": 32,
+        "query_factor": 2,
+        "front": [
+          "04cc80ed665f9517d5f3e4d12854471e64b327bf730bf63d0489a866b2856119",
+          "0ba94a89168c71e2f73ca8365d8bda54b28256b559e6732c2aa170d48c198033",
+          "35dee421dd413dd9678a755642e1d8686348b391afc1ed51cfe22a8d8ec79188"
+        ]
+      }
+    }
+  ]
+}

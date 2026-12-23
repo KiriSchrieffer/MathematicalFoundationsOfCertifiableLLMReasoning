@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>认证能力、覆盖与计算成本 · 3E.2</title>
+<style>
+:root{color-scheme:light dark;--surface:Canvas;--ink:CanvasText;--muted:color-mix(in srgb,var(--ink) 68%,var(--surface));--grid:color-mix(in srgb,var(--ink) 14%,var(--surface));--pale:color-mix(in srgb,var(--ink) 4%,var(--surface));--blue:light-dark(#2352a3,#98bfff);--green:light-dark(#08735e,#6fdfbc);--warn:light-dark(#a33919,#ffb096);--line:color-mix(in srgb,var(--blue) 24%,var(--surface));font:16px/1.66 system-ui,"Microsoft YaHei UI",sans-serif;color:var(--ink);background:var(--surface)}
+*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:40px clamp(14px,4vw,44px) 36px}
+h1,h2,h3,p,figure{margin:0}h1{font-weight:650;font-size:clamp(22px,4vw,34px);line-height:1.32;letter-spacing:.01em}h2{font-weight:620;font-size:20px;line-height:1.4}h3{font-size:16px;font-weight:600}small,.note{color:var(--muted);font-size:13px}
+header{margin-bottom:24px}header p{margin-top:8px;color:var(--muted)}a{color:var(--blue);text-underline-offset:4px}
+.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:700;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+button,input,select{font:inherit;color:inherit;accent-color:var(--blue)}select{max-width:100%;padding:6px;border:1px solid var(--grid);background:var(--surface);border-radius:6px}
+nav{display:flex;gap:5px 16px;flex-wrap:wrap;border-bottom:1px solid var(--grid);margin-bottom:26px}
+nav button{min-height:45px;background:transparent;border:none;padding:6px 4px;color:var(--muted);border-bottom:3px solid transparent;cursor:pointer;font-weight:560;white-space:nowrap}
+nav button[aria-pressed=true]{color:var(--blue);border-bottom-color:currentColor}section[hidden]{display:none}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;margin:16px 0 24px}.controls label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.num,table,output,.scale,.axis,.bars{font-variant-numeric:tabular-nums}
+.caption{max-width:80ch;font-size:14px;color:var(--muted);margin-top:10px}
+.focal{font-size:clamp(22px,3.3vw,34px);font-weight:630;line-height:1.4;color:var(--blue)}
+.focal span{color:var(--muted);font-weight:400;font-size:16px}
+.bars{display:grid;gap:18px;margin:16px 0 18px}.bars>div{display:grid;grid-template-columns:115px minmax(0,1fr) minmax(120px,auto);align-items:center;gap:12px}
+.bars strong{font-size:16px;font-weight:610;text-align:right}
+.track{height:16px;position:relative;background:var(--pale);border-radius:2px}
+.track i{display:block;height:100%;background:var(--blue);border-radius:2px}
+.track i.green{background:var(--green)}
+.track i.warn{background:var(--warn)}
+.track b{position:absolute;width:2px;top:-6px;height:28px;background:var(--ink)}
+.bartext{font-size:15px;font-weight:580}.bartext small{display:block;font-size:12px;font-weight:400}
+.rule{border-top:1px solid var(--grid);margin:22px 0}
+.positive{color:var(--green)}.negative{color:var(--warn)}
+.scope{display:inline-flex;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.rows{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}th,td{padding:10px 6px;border-bottom:1px solid var(--grid);white-space:nowrap}th{color:var(--muted);font-weight:500}td:first-child,th:first-child{text-align:left}
+summary{cursor:pointer;color:var(--blue)}details{margin-top:18px;font-size:14px}details p{margin-top:12px}
+.axis{display:flex;align-items:center;gap:12px;margin:8px 0 18px}.axis input{width:100%;min-width:0;flex:1}.axis strong{min-width:68px;font-weight:550}
+.cellgrid{display:grid;gap:3px;max-width:430px;aspect-ratio:var(--shape);margin:10px 0 12px}
+.cellgrid span{background:color-mix(in srgb,var(--green) 24%,var(--surface));display:grid;place-items:center;border-radius:2px}
+.cellgrid .uncertain{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--warn) 17%,var(--surface)) 0 4px,color-mix(in srgb,var(--warn) 31%,var(--surface)) 4px 6px)}
+.key{font-size:13px;display:flex;gap:12px;flex-wrap:wrap;color:var(--muted)}.mark{display:inline-block;width:12px;height:12px;margin-right:5px;background:var(--green);vertical-align:-1px}.mark.unsure{background:var(--warn)}
+.chart{height:240px;width:100%;display:block}.chart text{font-size:12px;fill:var(--muted);font-family:system-ui,"Microsoft YaHei UI",sans-serif}
+.context{background:var(--pale);padding:16px 18px;border-radius:7px;font-size:14px;margin-top:18px}
+.context strong{color:var(--blue)}
+footer{border-top:1px solid var(--grid);margin-top:32px;padding-top:14px;display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+@media(max-width:720px){.split{grid-template-columns:1fr;gap:20px}.bars>div{grid-template-columns:1fr 1fr;gap:6px}.track{grid-column:1/-1;grid-row:2}.bartext small{display:inline;padding-left:6px}nav{gap:0 9px}nav button{font-size:14px}.controls{gap:12px}main{padding-top:24px}td,th{padding:8px 5px}.chart{height:205px}}
+@media(max-width:505px){.bartext small{display:block;padding:0}.controls select{min-height:40px}nav button{flex:1 1 calc(50% - 10px)}}
+</style>
+</head>
+<body>
+<main id="study">
+<header><div class="eyebrow">数学研究记录　/　Phase 3E.2</div>
+<h1>认证能力、覆盖与计算成本</h1>
+<p>同一模型能证多少，取决于证据规则、能看到的信息和可用预算。</p></header>
+<nav aria-label="研究内容">
+<button aria-pressed="true" aria-controls="budget">预算与保证</button>
+<button aria-pressed="false" aria-controls="coverage">实际覆盖</button>
+<button aria-pressed="false" aria-controls="cost">同集成本</button>
+<button aria-pressed="false" aria-controls="exceptions">三个边界例</button>
+</nav>
+<section id="budget">
+<h2>一个障碍点，随时停止会损失多少覆盖</h2>
+<p class="caption">每次只沿一个轴切开一块。图中采取针对最坏情况的固定路径，障碍留在最大的候选块中。每个格子等权。</p>
+<div class="controls">
+<label>根形状 <select id="gridChoice"></select></label>
+<label>反馈权限 <select id="feedback"><option value="2">二元通过状态</option><option value="3">最多三类的占用提示</option><option value="4">最多四类的占用提示</option><option value="16">可定位单个符号</option></select></label>
+</div>
+<div class="axis"><label for="moves">切口预算</label><input type="range" min="0" max="5" value="2" id="moves"><strong id="step"></strong></div>
+<div class="split">
+<figure><div id="grid" class="cellgrid" role="img"></div>
+<figcaption class="key"><span><i class="mark"></i>可认证</span><span><i class="mark unsure"></i>仍含障碍</span></figcaption></figure>
+<div>
+<div id="net" aria-live="polite" class="focal num"></div>
+<p id="known" class="caption"></p>
+<svg class="chart" id="pc" role="img" aria-label="每个停止位置可保证的覆盖"></svg>
+<div class="key"><span style="color:var(--blue)">实线　事前固定路径</span><span style="color:var(--warn)">虚线　已知停止点</span></div>
+</div></div>
+<div class="context" id="risk"></div>
+<details id="field"><summary>实际查询费用　·　独立补充 32 个模型</summary>
+<p>每项以实际完成相同终态所用切口对同模型布尔策略取比，再报告模型中位数。小于一表示切口更少。两种尺寸各自只包含完整等形块，未计尾段。</p>
+<div class="rows"><table><thead><tr><th>格子</th><th>四类提示</th><th>符号提示</th><th>信号切分</th><th>有分母模型</th></tr></thead><tbody id="livecost"></tbody></table></div>
+</details>
+<details><summary>模型假设及适用边界</summary><p>已知一个根中恰有一个障碍。每次先指定一条轴及其分组，核验器指出一个有障碍的子类，必须为这次划分付费。对任意确定性策略，最坏的固定障碍都可以沿回答路径选取。数字采用原子计数。<a href="information/THEORY.md">查看计算式</a>　<a href="information/review/GENERAL.md">查看通用最优比</a></p></details>
+</section>
+<section id="coverage" hidden>
+<h2>相同数值表和秩组上限下的认证增量</h2>
+<div class="controls">
+<label>数据 <select id="phase"><option value="confirm">主前瞻</option><option value="public">历史探索</option></select></label>
+<label>每根切口 <select id="fee"><option value="full">开放全部秩</option><option value="2">至多 2 刀</option><option value="1">至多 1 刀</option><option value="0">不切</option></select></label>
+</div>
+<div id="cutBars" class="bars" aria-live="polite"></div>
+<div class="key"><span>从零起算，单位为百分点</span><span>│ 0.1 个百分点</span></div>
+<div class="rows"><table><thead><tr><th>模型</th><th>自然序</th><th>选优</th><th>上界</th><th>达到 0.1 的模型</th></tr></thead><tbody id="cutTable"></tbody></table></div>
+<p id="cutExplain" class="caption"></p>
+<div class="context">选优额外计算三个顺序，组数上限相同。只有四位和五位有全域真值核查。更长输入的数字是组合证明下界。此处基线为同一 S1 表上的自然序，旧信号树的上限另计。</div>
+<details><summary>原始指标与分区限制</summary><p>原 183 个模型的信号树加 H 还可提高约 0.00001684 个百分点，无法再提高 0.1 个百分点。表中两档受限预算均允许对已核验证书按 C3 规则前移。数字为同形状内模型等权平均。<a href="scale/CHAIN.md">理论上界</a>　<a href="configs/PROSPECTIVE.md">主协议</a></p></details>
+</section>
+<section id="cost" hidden>
+<h2>交付完全相同的严格判定集合</h2>
+<div class="controls">
+<label>队列 <select id="costCohort"></select></label>
+<label>编译口径 <select id="cold"><option value="warm">已编译，每次重建权重表</option><option value="cold">每次均计入编译的推算</option></select></label>
+</div>
+<div id="timeTop" class="focal num" aria-live="polite"></div><p id="timeBand" class="caption"></p>
+<div class="bars" id="timeBars"></div>
+<div class="rule"></div>
+<h3>同一处理器上的规模交叉</h3>
+<p class="caption">历史词表控制，4 位、宽度 32。比值小于 1 时，证书路径更快。每档为同一组 10 个官方模型。</p>
+<div class="bars" id="cross"></div>
+<div class="context">认证含两次读取和建表、选区、末端、证书写入与同步、重读复核及 ID 输出。穷举仅要求一次完整扫描和 ID 输出。比值逐模型配对后取中位，和两项时间中位数相除有差异。<a href="configs/SPEED.md">查看成本口径</a></div>
+</section>
+<section id="exceptions" hidden>
+<h2>前三十一项已精确，差异仍取决于最后一次舍入</h2>
+<div class="controls"><label>独立模型和输入 <select id="caseID"></select></label></div>
+<p class="caption">横轴以相邻输出之间的公共中点为零，单位为一个 ULP。圆点是最后加法舍入前的位置，竖线标出两端能取到的浮点值。</p>
+<svg id="finalcell" class="chart" role="img" aria-label="舍入前后相对中点的位置"></svg>
+<div class="focal num" id="cellresult" aria-live="polite"></div>
+<div class="rows"><table><thead><tr><th>方向</th><th>舍入前</th><th>舍入后</th><th>改变量</th></tr></thead><tbody id="roundRows"></tbody></table></div>
+<div class="context">三个输入分别来自第一版双向前沿法的未决单例。快速证据使用舍入单元比较，在这三个案例上给出两次严格落败与一次严格胜出，均经独立整数计算确认。<a href="analysis/corner/outcomes.json">精确分数记录</a></div>
+</section>
+<footer><a href="README.md">研究索引</a><a href="FINAL_REPORT.md">结论与限制</a><a href="EXPERIMENTS.md">实验口径</a><a href="information/SUPPLEMENT.md">补充协议</a><span class="note">内部研究资料　·　离线数据</span></footer>
+</main>
+<script id="data" type="application/json">{"game":{"3 × 5":{"2":{"best":[15,9,5,3,2,1],"path":[[3,5],[3,3],[2,3],[1,3],[1,2],[1,1]],"floor":"9/10"},"3":{"best":[15,5,2,1],"path":[[3,5],[1,5],[1,2],[1,1]],"floor":"1"},"4":{"best":[15,5,2,1],"path":[[3,5],[1,5],[1,2],[1,1]],"floor":"1"},"16":{"best":[15,3,1],"path":[[3,5],[3,1],[1,1]],"floor":"1"}},"8 × 8":{"2":{"best":[64,32,16,8,4,2,1],"path":[[8,8],[4,8],[2,8],[1,8],[1,4],[1,2],[1,1]],"floor":"1"},"3":{"best":[64,24,8,3,1],"path":[[8,8],[3,8],[1,8],[1,3],[1,1]],"floor":"1"},"4":{"best":[64,16,4,2,1],"path":[[8,8],[2,8],[2,2],[1,2],[1,1]],"floor":"1"},"16":{"best":[64,8,1],"path":[[8,8],[1,8],[1,1]],"floor":"1"}},"7 × 10":{"2":{"best":[70,35,20,10,5,3,2,1],"path":[[7,10],[7,5],[4,5],[2,5],[1,5],[1,3],[1,2],[1,1]],"floor":"1"},"3":{"best":[70,28,10,4,2,1],"path":[[7,10],[7,4],[3,4],[1,4],[1,2],[1,1]],"floor":"29/30"},"4":{"best":[70,20,6,2,1],"path":[[7,10],[2,10],[2,3],[2,1],[1,1]],"floor":"1"},"16":{"best":[70,7,1],"path":[[7,10],[7,1],[1,1]],"floor":"1"}},"8 × 2":{"2":{"best":[16,8,4,2,1],"path":[[8,2],[4,2],[2,2],[1,2],[1,1]],"floor":"1"},"3":{"best":[16,6,2,1],"path":[[8,2],[3,2],[1,2],[1,1]],"floor":"1"},"4":{"best":[16,4,2,1],"path":[[8,2],[2,2],[1,2],[1,1]],"floor":"1"},"16":{"best":[16,2,1],"path":[[8,2],[1,2],[1,1]],"floor":"1"}},"4 × 7":{"2":{"best":[28,14,7,4,2,1],"path":[[4,7],[2,7],[1,7],[1,4],[1,2],[1,1]],"floor":"1"},"3":{"best":[28,12,4,2,1],"path":[[4,7],[4,3],[4,1],[2,1],[1,1]],"floor":"1"},"4":{"best":[28,7,2,1],"path":[[4,7],[1,7],[1,2],[1,1]],"floor":"1"},"16":{"best":[28,4,1],"path":[[4,7],[4,1],[1,1]],"floor":"1"}},"5 × 9":{"2":{"best":[45,25,15,9,5,3,2,1],"path":[[5,9],[5,5],[3,5],[3,3],[2,3],[1,3],[1,2],[1,1]],"floor":"39/40"},"3":{"best":[45,15,5,2,1],"path":[[5,9],[5,3],[5,1],[2,1],[1,1]],"floor":"1"},"4":{"best":[45,15,5,2,1],"path":[[5,9],[5,3],[5,1],[2,1],[1,1]],"floor":"1"},"16":{"best":[45,5,1],"path":[[5,9],[5,1],[1,1]],"floor":"1"}}},"cost":{"主前瞻 4-64　·　96 个模型":{"warm":[0.6052541500030202,1.9786386499981745,0.3058772810744525,0.29788209177205144,0.3144068622613107],"cold":[2.637124050008424,4.116644550005731,0.6410480016573743,0.636301273164208,0.6443242962829118]},"主前瞻 5-64　·　32 个模型":{"warm":[1.0145263500016881,127.50913734999631,0.008008715458758772,0.00786707311697464,0.00804527417849947],"cold":[3.046396250007092,129.64714325000386,0.02352546860816255,0.02327920725877061,0.023755687709036712]},"历史配对 4-64　·　183 个模型":{"warm":[0.6531577999994624,2.033282099990174,0.31945703419889127,0.31453193155009657,0.32585492805209737],"cold":[3.030496799998218,4.4146303999878,0.6847279050964815,0.6830822256175126,0.6879795733799426]},"历史配对 5-64　·　10 个模型":{"warm":[1.0841921499959426,129.44822014999954,0.008371709689629912,0.007667577440900799,0.009184603860604238],"cold":[3.4615311499946984,131.82956844999717,0.02599207486015944,0.025583056333054896,0.026887877579031057]}},"width":[[16,4.947951367288416],[32,1.4611325237867319],[48,0.6098346936843666],[64,0.3039076691580983]],"extra":[["8 × 8",0.9242653344935923,0.7521798040831273,0.7190460496200677,32],["3 × 5",0.9161112680707446,0.9541054070691309,0.8704050051903317,32]],"cases":[{"name":"61035　(2, 6, 2, 6)","two":[["目标类 6",-0.15625,-0.5,-0.34375],["对手 8",0.53515625,0.5,-0.03515625]],"gap":-1},{"name":"61045　(11, 6, 5, 10)","two":[["目标类 11",0.21875,0.5,0.28125],["对手 10",-0.0625,-0.5,-0.4375]],"gap":1},{"name":"61089　(9, 11, 7, 6)","two":[["目标类 11",-0.6875,-0.5,0.1875],["对手 9",0.28125,0.5,0.21875]],"gap":-1}],"rank":{"public":[["4-64",10,{"0":[95.94904720783234,95.94904720783234,95.94904720783234,0.0,0],"1":[99.68104124069214,99.87243175506592,99.87243175506592,0.1913905143737793,4],"2":[99.68191087245941,99.88326787948608,99.88326787948608,0.20135700702667236,4],"full":[99.68215942382812,99.88387405872345,99.88387405872345,0.2017146348953247,4]}],["5-64",10,{"0":[90.30094953253865,90.30094953253865,90.30094953253865,0.0,0],"1":[99.11052809096873,99.63937506079674,99.63954034261405,0.5288469698280096,10],"2":[99.11351269111037,99.68751932494342,99.68782342039049,0.5740066338330507,10],"full":[99.11392140202224,99.68851989135146,99.68883693218231,0.5745984893292189,10]}],["10-64",10,{"0":[79.62975498940288,79.62975498940288,79.62983015907758,0.0,0],"1":[96.8467654604098,97.47702899386694,97.47741235524686,0.6302635334571287,10],"2":[96.84800305977302,97.50343396984555,97.50400190482996,0.6554309100725352,10],"full":[96.84826564747543,97.50425207065996,97.5047246789034,0.6559864231845305,10]}],["20-64",10,{"0":[82.52203040386364,82.52203040386364,82.52310842639747,0.0,0],"1":[94.24558795904622,94.40558847365881,94.40880580060133,0.16000051461258652,6],"2":[94.24782221069918,94.40981803823877,94.41414389503777,0.16199582753958822,6],"full":[94.24895238264955,94.41053745752359,94.41494933437824,0.1615850748740479,6]}],["10-128",10,{"0":[43.007886033067244,43.007886033067244,43.0081993800564,0.0,0],"1":[93.78039207867664,94.08461708078866,94.08503744690611,0.30422500211202175,10],"2":[93.78230532088051,94.33561956335838,94.336256185127,0.5533142424778684,10],"full":[93.78353897094307,94.33798013704265,94.33883623083364,0.5544411660995778,10]}]],"confirm":[["4-64",96,{"0":[95.3860292211175,95.3860292211175,95.38605604320765,0.0,0],"1":[99.61437632640202,99.83116164803505,99.83117630084355,0.21678532163302103,60],"2":[99.61559114356835,99.8531957467397,99.85322176168363,0.23760460317134857,61],"full":[99.61590555806954,99.85353977729876,99.8535714422663,0.23763421922922134,61]}],["5-64",32,{"0":[90.2621189103229,90.2621189103229,90.26220862579066,0.0,0],"1":[99.11165380035527,99.57811689819209,99.5782076526666,0.46646309783682227,31],"2":[99.11354566575028,99.60638186603319,99.60645538812969,0.492836200282909,31],"full":[99.11406406899914,99.60748532321304,99.60757333319634,0.4934212542138994,31]}],["10-64",32,{"0":[79.02643008703176,79.02643008703176,79.02667679969402,0.0,0],"1":[96.71005407791877,97.25367578479434,97.25393000135458,0.5436217068755775,32],"2":[96.71114201275105,97.2801795826208,97.28060739320996,0.5690375698697517,32],"full":[96.71144433932085,97.28115850211758,97.28173498223671,0.5697141627967316,32]}],["20-64",32,{"0":[77.60388909657296,77.60388909657296,77.60501477504516,0.0,0],"1":[93.3456969014875,93.61313939239237,93.61762348889444,0.26744249090487615,27],"2":[93.34997401497309,93.62777372843347,93.63224446412524,0.27779971346039045,28],"full":[93.35051921257656,93.63002806491431,93.63609837922323,0.27950885233774986,28]}],["10-128",16,{"0":[39.16460654857423,39.16460654857423,39.16474779690136,0.0,0],"1":[93.08109079889972,93.47933248990512,93.47970928502218,0.3982416910053943,16],"2":[93.0826730956369,93.69655876548643,93.6971431870332,0.6138856698495219,16],"full":[93.08407412695455,93.699222571728,93.69998485146562,0.6151484447734513,16]}]]}}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("data").textContent);
+const menu=Array.from(document.querySelectorAll("nav button"));
+const pct=x=>x.toFixed(5)+"%";
+const sign=(x,k=4)=>(x>0?"+":"")+x.toFixed(k);
+function options(elem,rows) {
+  elem.replaceChildren(...rows.map(([value,text])=>new Option(text,value)));
+}
+function svg(host,markup) {
+  host.setAttribute("viewBox","0 0 "+host.clientWidth+" "+host.clientHeight);
+  host.innerHTML=markup;
+}
+function seg(x,y,a,b,color="var(--grid)",extra=""){
+  return '<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color+'" '+extra+' />';
+}
+function label(x,y,v,where="middle"){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="'+where+'">'+v+'</text>';
+}
+function budget(reset){
+  const item=db.game[$("gridChoice").value][$("feedback").value];
+  const steps=item.path.length-1;
+  $("moves").max=steps;
+  if(reset)$("moves").value=Math.min(2,steps);
+  const b=Math.min(steps,Number($("moves").value));
+  const [m,n]=item.path[0],[h,w]=item.path[b],N=m*n,left=h*w;
+  $("step").textContent=b+" / "+steps;
+  const gr=$("grid");
+  gr.style.gridTemplateColumns="repeat("+n+",1fr)";
+  gr.style.setProperty("--shape",n+" / "+m);
+  gr.innerHTML=Array.from({length:N},(_,i)=>'<span class="'+(i%n<w&&Math.floor(i/n)<h?"uncertain":"")+'"></span>').join("");
+  gr.setAttribute("aria-label",N+" 个格子中尚未认证 "+left+" 个");
+  $("net").innerHTML=(N-left)+" <span>/ "+N+" 格已认证</span>";
+  $("known").textContent="已知预算时最多保证 "+(N-item.best[b])+" 格，当前相差 "+(left-item.best[b])+" 格。";
+  $("risk").innerHTML="<strong>所有停止点中的最低保证比为 "+item.floor+"。</strong> 比较对象在同样的信息权限下预先知道最终预算。"+(left===1?"唯一未通过的格子就是障碍。":"阴影块只能确定含有障碍，不能把所有阴影格都认作坏输入。");
+  const panel=$("pc"),W=panel.clientWidth,H=panel.clientHeight;
+  if(!W)return;
+  const X=i=>30+i*(W-51)/steps,Y=a=>H-30-(H-51)*a/N;
+  let s="";
+  for(const v of [0,Math.floor(N/2),N])s+=seg(30,Y(v),W-14,Y(v))+label(24,Y(v)+4,v,"end");
+  s+=seg(X(b),13,X(b),H-24,"var(--muted)",'stroke-dasharray="2,4"');
+  for(let i=0;i<=steps;i++)s+=label(X(i),H-7,i);
+  for(const [xs,color,dash] of [[item.best,"var(--warn)",true],[item.path.map(a=>a[0]*a[1]),"var(--blue)",false]]){
+    const points=xs.map((x,i)=>X(i)+","+Y(N-x)).join(" ");
+    s+='<polyline points="'+points+'" stroke="'+color+'" fill="none" stroke-width="'+(dash?5:2)+'" '+(dash?'stroke-dasharray="3,5"':'')+'/>';
+    s+='<circle cx="'+X(b)+'" cy="'+Y(N-xs[b])+'" r="'+(dash?6:4)+'" fill="'+color+'"/>';
+  }
+  svg(panel,s);
+}
+function bar(n,desc,val,unit,max,ref,kind,k=4){
+  const width=Math.max(0,val)*100/max;
+  return '<div><div class="bartext">'+n+(desc?'<small>'+desc+'</small>':'')+'</div><div class="track"><i class="'+kind+'" style="width:'+width+'%"></i>'+(ref?'<b style="left:'+ref*100/max+'%"></b>':'')+'</div><strong>'+val.toFixed(k)+unit+'</strong></div>';
+}
+function coverage(){
+  const phase=$("phase").value,fee=$("fee").value;
+  const rows=db.rank[phase].map(r=>[r[0],r[1],...r[2][fee]]);
+  const top=Math.max(.12,...rows.map(r=>r[5]))*1.04;
+  $("cutBars").innerHTML=rows.map(([name,n,a,b,u,d,count])=>bar(name,n+" 个模型",d," pp",top,.1,"green",5)).join("");
+  $("cutTable").innerHTML=rows.map(([name,n,a,b,u,d,count])=>"<tr><td>"+name+"</td><td>"+pct(a)+"</td><td>"+pct(b)+"</td><td>"+pct(u)+"</td><td>"+count+" / "+n+"</td></tr>").join("");
+  $("cutExplain").textContent=fee==="0"?"零切时只能接受整根，单二符号上界在高阶冲突时可能宽松。":(phase==="public"?"历史探索包含已用来设计方法的权重。":"主前瞻的指定覆盖比较为五位输入的全档预算。");
+}
+function cost(){
+  const name=$("costCohort").value,key=$("cold").value;
+  const [g,f,r,lo,hi]=db.cost[name][key];
+  $("timeTop").innerHTML=r.toFixed(4)+" <span>认证耗时 / 穷举耗时</span>";
+  $("timeBand").textContent="模型配对中位数的 95% 重采样区间为 "+lo.toFixed(4)+" 至 "+hi.toFixed(4)+"。";
+  const hi0=Math.max(g,f);
+  $("timeBars").innerHTML=bar("完整证书","中位时间",g," 秒",hi0,0,"green",3)+bar("优化穷举","中位时间",f," 秒",hi0,0,"",3);
+  const axis=Math.max(...db.width.map(r=>r[1]))*1.05;
+  $("cross").innerHTML=db.width.map(([v,r])=>bar(v+" 词",r<1?"证书快":"穷举快",r," 倍",axis,1,r<1?"green":"warn",3)).join("");
+}
+function rounding(){
+  const row=db.cases[Number($("caseID").value)],g=$("finalcell"),w=g.clientWidth;
+  if(!w)return;
+  const X=x=>24+(x+1)*(w-48)/2;
+  let s="";
+  for(let t=-.5;t<=.5;t+=.5){
+    s+=seg(X(t),32,X(t),188,t===0?"var(--muted)":"var(--grid)",'stroke-dasharray="4,4"');
+    s+=label(X(t),20,t===0?"公共中点":String(t));
+  }
+  let trace="";
+  row.two.forEach(([tag,pre,post,cor],j)=>{
+    const y=78+85*j,c=j?"var(--warn)":"var(--blue)";
+    s+=label(8,y-18,tag,"start")+seg(X(pre),y,X(post),y,c,'stroke-width="3"');
+    s+='<circle cx="'+X(pre)+'" cy="'+y+'" r="5" fill="'+c+'"/>';
+    s+='<rect x="'+(X(post)-3)+'" y="'+(y-9)+'" width="6" height="18" fill="'+c+'"/>';
+    trace+="<tr><td>"+tag+"</td><td>"+sign(pre,6)+"</td><td>"+sign(post,1)+"</td><td>"+sign(cor,6)+"</td></tr>";
+  });
+  svg(g,s);$("roundRows").innerHTML=trace;
+  $("cellresult").innerHTML=sign(row.gap,0)+' ULP <span>'+ (row.gap>0?"目标严格胜出":"目标严格落败")+'</span>';
+}
+function render(){
+  const visible=menu.find(b=>b.getAttribute("aria-pressed")==="true").getAttribute("aria-controls");
+  if(visible==="budget")budget(false);
+  if(visible==="coverage")coverage();
+  if(visible==="cost")cost();
+  if(visible==="exceptions")rounding();
+}
+menu.forEach(btn=>btn.addEventListener("click",()=>{
+  for(const other of menu){
+    const selected=other===btn;
+    other.setAttribute("aria-pressed",String(selected));
+    $(other.getAttribute("aria-controls")).hidden=!selected;
+  }
+  render();
+}));
+options($("gridChoice"),Object.keys(db.game).map(k=>[k,k]));
+options($("costCohort"),Object.keys(db.cost).map(k=>[k,k]));
+options($("caseID"),db.cases.map((r,i)=>[i,r.name]));$("caseID").value="1";
+$("field").hidden=!db.extra.length;
+$("livecost").innerHTML=db.extra.map(([name,f,s,g,n])=>"<tr><td>"+name+"</td><td>"+f.toFixed(3)+"</td><td>"+s.toFixed(3)+"</td><td>"+g.toFixed(3)+"</td><td>"+n+"</td></tr>").join("");
+for(const name of ["gridChoice","feedback"])$(name).addEventListener("change",()=>budget(true));
+for(const name of ["phase","fee","costCohort","cold","caseID"])$(name).addEventListener("change",render);
+$("moves").addEventListener("input",()=>budget(false));
+new ResizeObserver(render).observe($("study"));
+render();
+</script>
+</body>
+</html>

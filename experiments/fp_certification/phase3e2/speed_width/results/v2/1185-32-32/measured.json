@@ -1,0 +1,142 @@
+{
+  "task": {
+    "seed": 1185,
+    "sha256": "302c95a7f5ad07b3efe5aa1bfd3c148b2dfe89f13b127e4774c65375c008553e",
+    "v": 32,
+    "d": 32,
+    "oracle_first": true,
+    "label": "1185-32-32"
+  },
+  "measured": {
+    "header": {
+      "graph": "binary32-RN-even-gradual-ordered-dot-no-fma-crsqrt-crexp-last-query-strict",
+      "rule": "S1-T44-first-max-slices-complement-exception-ordered-interval-v1-column",
+      "weights": "6555b4687fdedaa8fe8371e66eb11696a44c8996f6456620dc909b56c5d7c621",
+      "archive": "d9d7d65ffd3a3748fdb1ad2630f9c83ffab24bf51c6c52cdec79a48ad3d418c1",
+      "k": 4,
+      "v": 32,
+      "d": 32,
+      "domain": 1048576
+    },
+    "identity": "e38f00e6c29734eea03e6a1bfd25acd700518dee286f42bb5e318a476b03ac04",
+    "model": [
+      {
+        "front": 0.00613020001037512,
+        "constants": 0.02037069998914376,
+        "projection": 0.007447100011631846,
+        "mode": "shared_columns"
+      },
+      {
+        "front": 0.006237099994905293,
+        "constants": 0.02030830000876449,
+        "projection": 0.007753099998808466,
+        "mode": "shared_columns"
+      }
+    ],
+    "produced": {
+      "inputs": 1048576,
+      "reverse": 3475,
+      "band": 3,
+      "reverse_groups": 419,
+      "band_groups": 3,
+      "slices": 1440,
+      "whole_pass": 1142,
+      "whole_reverse": 88,
+      "active_total": 344,
+      "all_rival_inputs": 293630,
+      "all_rival_classes": 166,
+      "win_inputs": 2,
+      "win_groups": 2,
+      "win_singletons": 2,
+      "lose_inputs": 1,
+      "lose_groups": 1,
+      "lose_singletons": 1,
+      "box_calls": 3,
+      "directions": 3,
+      "box_single": 3,
+      "proved": 1045100,
+      "refuted": 3476,
+      "ties": 0,
+      "seconds": {
+        "enclosure": 0.003934499953174964,
+        "search": 0.014846700039925054,
+        "box": 0.0006960999744478613,
+        "total": 0.019612299991422333
+      },
+      "exp_cache": {
+        "hits": 15,
+        "misses": 9,
+        "maxsize": 65536,
+        "currsize": 9
+      }
+    },
+    "verified": {
+      "inputs": 1048576,
+      "reverse": 3475,
+      "band": 3,
+      "terminal_groups": 3,
+      "proved": 1045100,
+      "refuted": 3476,
+      "ties": 0,
+      "terminal": {
+        "win_inputs": 2,
+        "win_groups": 2,
+        "win_singletons": 2,
+        "lose_inputs": 1,
+        "lose_groups": 1,
+        "lose_singletons": 1
+      },
+      "calls": {
+        "box_calls": 3,
+        "directions": 3,
+        "box_single": 3
+      },
+      "seconds": {
+        "enclosure": 0.004017600018414669,
+        "rectangles": 0.01706489999196492,
+        "box": 0.0008032000041566789,
+        "total": 0.021999200005666353
+      }
+    },
+    "bytes": 2018,
+    "uncompressed": 14128,
+    "seconds": {
+      "load_prepare": 0.04174099999363534,
+      "search_generate": 0.01963409999734722,
+      "archive": 0.004045200010295957,
+      "clear_rebuild": 0.052628099991125055,
+      "reload": 0.00455740001052618,
+      "replay": 0.022013800000422634,
+      "materialize": 0.0003338999958941713,
+      "candidate": 0.06542030000127852,
+      "checking": 0.07919930000207387,
+      "without_ids": 0.1446196000033524,
+      "total": 0.14495349999924656,
+      "build_separate": 2.458951499997056
+    }
+  },
+  "peak_bytes": 56049664,
+  "proof_cpu": 0.140625,
+  "oracle": {
+    "fixed": false,
+    "timing": {
+      "front": 0.004330300012952648,
+      "exponent": 0.0013054000010015443,
+      "scan": 0.0874061999929836,
+      "compact": 9.760000102687627e-05
+    },
+    "target_ties": 0,
+    "strict_wrong": 3476,
+    "fallbacks": 0,
+    "load_s": 0.007189699987065978,
+    "total_s": 0.10033529999782331,
+    "cpu_s": 0.09375,
+    "source": "d9d7d65ffd3a3748fdb1ad2630f9c83ffab24bf51c6c52cdec79a48ad3d418c1",
+    "strict": 1045100,
+    "failed": 3476,
+    "raw_ids": "26567ecf5194472d364a22abd17c8ac5b981658d65bdd5d47ae9cf7285c1692c"
+  },
+  "ids_file": "b0ebfa497000bd620a60f5209d6b63e5b759fa90c2a498872622deb838f3fada",
+  "sealed": "8630c7376c8a2395ccac76856e66efa2eecfed8560580afd429eed94aeed60d7",
+  "completed": "2026-12-22T08:46:49.207465+00:00"
+}

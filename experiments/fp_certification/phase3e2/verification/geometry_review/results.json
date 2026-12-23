@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": {
+    "audit.py": "f938a2dab8810401630c863550f11c622dff2e84fe40ef50064a8a985a15d0b3",
+    "budget_matching.py": "50b8b92ae4331b6e7d3938f1ac1453f7f472a253bb825e4f97810b2ebe349bcc",
+    "lp_check.py": "a8cc07afcfa3f916f01cca97cec0b0999dc569b6f624235945e2ec67b29b8152",
+    "perturbation.py": "fac5678974632c60a34fa566b4746168e1a48e92093a4a630cca986a6ee33d56",
+    "../matrix.py": "32db23651f9dbdede15a252d68713f222f86edc77d36fee536862a71ee44aecd",
+    "../cover.py": "7475738f24604f1af0b34d77f8cd2bf1f9c20b53bfafd915ee698b2ae06cb578",
+    "../../cover.py": "f505c5978f0d504f9c6a97b9906d40b94b31e714bad8115f3216cfe5ca4bf2f7",
+    "../../rectangles.py": "77c19a4f3904692980ae465161b732866ed269bb6f22914e50261c7d227d6d62",
+    "../../diagnostics/ferrers.py": "15fdfad8524b88f890c4cb423b63532aa1910ebd84153f6f15a6559e190e70d0",
+    "../../diagnostics/frontiers.py": "bf442504d2e5b8709a6a7ac48e8ea617d86b12bc4586ce32fef318961aa598bb",
+    "../../MATCHING.md": "aeb3b28a51268e41c2ec1ad9a464042fb24a4adfb09d3a55022e8b2f4f5adb97",
+    "../../PROOFS.md": "245657a292ac8a1e78fa685628a84391477f42974c4616973bfe443b7606c25e",
+    "../../diagnostics/FERRERS.md": "67335710b29b44eb9f78f3babcf50b1867728cdee3ab7e93a6064d6f7bb12111",
+    "../../diagnostics/TWO_BUDGETS.md": "5f6af3360c13c12ef4f1d29a3c199fce89139eb64e0b8dfb86aa17e304b1885a",
+    "TWO_AXES.md": "b0844de797ac8dbd6e2a6a037b33f9ae5f7a40c31b3c52f74372eebdaf3dba14",
+    "MATCHING_VECTOR.md": "6c8aabd2057e3d6880f04215684d1cceca4b9918de2c6a9a20401428da809769"
+  },
+  "checks": {
+    "matching": {
+      "tree_checks": 23640,
+      "oracle_budgets": 21240,
+      "placements": 893,
+      "explicit_maxima": 497,
+      "orbits_3": 6,
+      "orbits_4": 16,
+      "orbits_5": 34,
+      "scalar_envelopes": 17040,
+      "closed_checks": 85540,
+      "strict_steps": 34216,
+      "invalid_rejected": 6,
+      "fixed_pattern": {
+        "masks": [
+          3,
+          12,
+          5,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "column_budget": 3,
+        "losses": [
+          32,
+          16,
+          12,
+          10,
+          10,
+          8
+        ]
+      }
+    },
+    "lp": {
+      "ferrers": {
+        "binary_roots": 35,
+        "distinct_binary_roots": 22,
+        "dual_pairs": 60572,
+        "dual_scalar": 25480,
+        "forests": 4221,
+        "price_witnesses": 30266,
+        "two_step": 51263,
+        "strict": 862,
+        "junctions": 892,
+        "max_conflict_points": 12,
+        "verified_conflicts": 862,
+        "ratio_tight": 219,
+        "mass_tight_positive": 612,
+        "uniform_roots": 20,
+        "sharp_cases": 256,
+        "long_examples": 6
+      },
+      "general": {
+        "two_step": 7578,
+        "dual_pairs": 5891,
+        "dual_scalar": 1699,
+        "forests": 180,
+        "price_witnesses": 3947,
+        "strict": 11,
+        "ratio_tight": 0,
+        "mass_tight_positive": 0
+      }
+    },
+    "perturbation": {
+      "support_tables": 256,
+      "budget_vectors": 125,
+      "singleton_equalities": 32,
+      "repairs": 1856,
+      "overlap": 1116,
+      "inequality_checks": 15360000,
+      "matched_domains": 10,
+      "edge_atoms": 11081,
+      "edge_cells": 600,
+      "edge_positive": 34,
+      "edge_negative": 6587,
+      "edge_unknown": 4460
+    }
+  }
+}

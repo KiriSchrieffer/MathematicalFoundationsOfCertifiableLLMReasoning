@@ -1,0 +1,258 @@
+{
+  "nonconfirmatory": true,
+  "old_joined": 183,
+  "features": {
+    "numeric_gap": {
+      "old": [
+        0.0,
+        79.0
+      ],
+      "new": [
+        0,
+        7
+      ],
+      "outside": 0
+    },
+    "residual_gap": {
+      "old": [
+        0.0,
+        139.0
+      ],
+      "new": [
+        0,
+        15
+      ],
+      "outside": 0
+    },
+    "proxy_primary_opportunity": {
+      "old": [
+        0.0,
+        6924.0
+      ],
+      "new": [
+        0,
+        2320
+      ],
+      "outside": 0
+    },
+    "proxy_row_last_narrow": {
+      "old": [
+        0.0,
+        13.0
+      ],
+      "new": [
+        0,
+        2
+      ],
+      "outside": 0
+    }
+  },
+  "row_loss_bound": {
+    "min": 0.000662065978687778,
+    "median": 0.0007852142599090938,
+    "max": 0.000978037468367199
+  },
+  "targets": {
+    "split": {
+      "raw_exact_nonzero": 34,
+      "raw_exact_zero": 8,
+      "raw_vs_fitted_rho": 1.0,
+      "residual_correct_rho": 0.8621754005582812,
+      "influence": {
+        "constant": {
+          "minimum_loo_mean": 2.8503613377473243,
+          "maximum_loo_mean": 3.023727192783352,
+          "median_delta": 1.1563212139540235,
+          "max_single_gain": 14.970898167349793
+        },
+        "accuracy": {
+          "minimum_loo_mean": 1.5657129439037327,
+          "maximum_loo_mean": 1.749947216122352,
+          "median_delta": 0.5188159806924276,
+          "max_single_gain": 13.396004519740751
+        },
+        "margin": {
+          "minimum_loo_mean": 2.2193063169470233,
+          "maximum_loo_mean": 2.440901787043624,
+          "median_delta": 1.0992113557465275,
+          "max_single_gain": 19.46368020409313
+        },
+        "prior": {
+          "minimum_loo_mean": 1.2906605778012141,
+          "maximum_loo_mean": 1.4605340392837423,
+          "median_delta": 0.4631026907361171,
+          "max_single_gain": 12.366215863292444
+        },
+        "joint": {
+          "minimum_loo_mean": 0.70404654404529,
+          "maximum_loo_mean": 0.8047864682461838,
+          "median_delta": 0.20307861823393258,
+          "max_single_gain": 8.169719259446051
+        },
+        "raw_proxy": {
+          "minimum_loo_mean": 0.0913775094542098,
+          "maximum_loo_mean": 0.10543932203195643,
+          "median_delta": -0.006966164995569722,
+          "max_single_gain": 1.1808980573013512
+        },
+        "zero": {
+          "minimum_loo_mean": 15.23680765289066,
+          "maximum_loo_mean": 15.82796156628172,
+          "median_delta": 11.54567970340832,
+          "max_single_gain": 52.60315426746606
+        }
+      }
+    },
+    "H": {
+      "raw_exact_nonzero": 30,
+      "raw_exact_zero": 54,
+      "raw_vs_fitted_rho": 0.989643500585021,
+      "residual_correct_rho": 0.29089696593843395,
+      "influence": {
+        "constant": {
+          "minimum_loo_mean": 0.21159304284149874,
+          "maximum_loo_mean": 0.24542245411936164,
+          "median_delta": 0.21676549727014846,
+          "max_single_gain": 2.5408099990849946
+        },
+        "accuracy": {
+          "minimum_loo_mean": 0.24373178070763077,
+          "maximum_loo_mean": 0.2704420850471959,
+          "median_delta": 0.1375764130317449,
+          "max_single_gain": 2.065393726436588
+        },
+        "margin": {
+          "minimum_loo_mean": 0.15000101804296462,
+          "maximum_loo_mean": 0.16873373454614188,
+          "median_delta": 0.08373671969266977,
+          "max_single_gain": 1.2105282189409439
+        },
+        "prior": {
+          "minimum_loo_mean": 0.2457144891256467,
+          "maximum_loo_mean": 0.2718601308566911,
+          "median_delta": 0.12819804889726327,
+          "max_single_gain": 2.099000037659394
+        },
+        "joint": {
+          "minimum_loo_mean": 0.18057054928644983,
+          "maximum_loo_mean": 0.20433541483923812,
+          "median_delta": 0.09933397241300387,
+          "max_single_gain": 1.7376328996890036
+        },
+        "raw_proxy": {
+          "minimum_loo_mean": -0.0007863289039505719,
+          "maximum_loo_mean": 0.0033318000039195645,
+          "median_delta": -0.000286556192218751,
+          "max_single_gain": 0.316912835038235
+        },
+        "zero": {
+          "minimum_loo_mean": 0.33154519453980474,
+          "maximum_loo_mean": 0.3857701386441653,
+          "median_delta": -0.000286556192218751,
+          "max_single_gain": 4.261333564139912
+        }
+      }
+    },
+    "frontier": {
+      "raw_exact_nonzero": 14,
+      "raw_exact_zero": 63,
+      "raw_vs_fitted_rho": 1.0,
+      "residual_correct_rho": 0.42284423118123216,
+      "influence": {
+        "constant": {
+          "minimum_loo_mean": 0.13015860623544948,
+          "maximum_loo_mean": 0.22529551079037735,
+          "median_delta": 0.17309413788960645,
+          "max_single_gain": 4.718210864002367
+        },
+        "accuracy": {
+          "minimum_loo_mean": 0.15191640685775015,
+          "maximum_loo_mean": 0.23331423123370942,
+          "median_delta": 0.06179494377213714,
+          "max_single_gain": 4.190475737830692
+        },
+        "margin": {
+          "minimum_loo_mean": 0.1193888085771356,
+          "maximum_loo_mean": 0.2028187261053985,
+          "median_delta": 0.07139825255579918,
+          "max_single_gain": 3.826615692790731
+        },
+        "prior": {
+          "minimum_loo_mean": 0.16917943323889822,
+          "maximum_loo_mean": 0.2395303409106649,
+          "median_delta": 0.04262600817356033,
+          "max_single_gain": 3.6525456409701405
+        },
+        "joint": {
+          "minimum_loo_mean": 0.18167434882670042,
+          "maximum_loo_mean": 0.22705008056884582,
+          "median_delta": 0.03609229648710184,
+          "max_single_gain": 2.3762784289744388
+        },
+        "raw_proxy": {
+          "minimum_loo_mean": 0.04912035266725693,
+          "maximum_loo_mean": 0.08472152395168138,
+          "median_delta": -0.0006160837428191393,
+          "max_single_gain": 2.840030601341514
+        },
+        "zero": {
+          "minimum_loo_mean": 0.1706799514230083,
+          "maximum_loo_mean": 0.2889730885233636,
+          "median_delta": -0.0006160837428191393,
+          "max_single_gain": 6.744342734185549
+        }
+      }
+    },
+    "headroom": {
+      "raw_exact_nonzero": 15,
+      "raw_exact_zero": 63,
+      "raw_vs_fitted_rho": 1.0,
+      "residual_correct_rho": 0.4227121131051948,
+      "influence": {
+        "constant": {
+          "minimum_loo_mean": 0.1322637206005004,
+          "maximum_loo_mean": 0.22740062515542828,
+          "median_delta": 0.17309413788960645,
+          "max_single_gain": 4.718210864002367
+        },
+        "accuracy": {
+          "minimum_loo_mean": 0.15706178369191265,
+          "maximum_loo_mean": 0.2384596080678719,
+          "median_delta": 0.06710522614067826,
+          "max_single_gain": 4.190475737830692
+        },
+        "margin": {
+          "minimum_loo_mean": 0.11610295941496415,
+          "maximum_loo_mean": 0.199532876943227,
+          "median_delta": 0.06452833411797831,
+          "max_single_gain": 3.826615692790731
+        },
+        "prior": {
+          "minimum_loo_mean": 0.17423818573688696,
+          "maximum_loo_mean": 0.24458909340865362,
+          "median_delta": 0.04589972250886936,
+          "max_single_gain": 3.6525456409701405
+        },
+        "joint": {
+          "minimum_loo_mean": 0.18753549743483577,
+          "maximum_loo_mean": 0.23291122917698115,
+          "median_delta": 0.038480626628690395,
+          "max_single_gain": 2.3762784289744388
+        },
+        "raw_proxy": {
+          "minimum_loo_mean": 0.04719264045056277,
+          "maximum_loo_mean": 0.08279381173498722,
+          "median_delta": -0.0006160837428191393,
+          "max_single_gain": 2.840030601341514
+        },
+        "zero": {
+          "minimum_loo_mean": 0.17886703949932894,
+          "maximum_loo_mean": 0.29716017659968424,
+          "median_delta": -0.0006160837428191393,
+          "max_single_gain": 6.744342734185549
+        }
+      }
+    }
+  },
+  "source": "fe385ed6d879b60c5276715b816acd2bf89efed7c4d3eceac7cb8e90e509f46c"
+}

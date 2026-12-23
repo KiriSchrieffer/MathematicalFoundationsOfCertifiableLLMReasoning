@@ -1,0 +1,457 @@
+{
+  "abstract_counts": {
+    "ambiguous": 43612,
+    "both_blocked_to_live": 10846,
+    "decision_cases": 140351,
+    "finite_beyond_permanent": 8022,
+    "finite_stops_tested": 67303,
+    "legal_finite_stops": 8143,
+    "no_safe_slab": 80451,
+    "reach_cases": 2896,
+    "single_to_multi": 298,
+    "strict_updates": 11554,
+    "support_pairs": 27378
+  },
+  "attacks": {
+    "rejected": {
+      "bad_H_index": 3,
+      "bad_H_weight": 1,
+      "bad_configuration": 4,
+      "changed_record": 8,
+      "disallowed_version": 1,
+      "dropped_action": 1,
+      "duplicate_H": 1,
+      "duplicate_action": 1,
+      "extra_field": 1,
+      "false_early_stop": 1,
+      "invalid_proposal": 6,
+      "missing_H": 1,
+      "mutated_action": 9,
+      "spurious_action_index": 4
+    },
+    "total": 42,
+    "valid_noncanonical_fallback": "accepted by structural check, distinguished by exact rerun"
+  },
+  "controls": {
+    "cases": {
+      "ambiguous_old_H_saved": [
+        [
+          0,
+          0,
+          0,
+          63
+        ]
+      ],
+      "empty_G_split_counts": [
+        1,
+        1,
+        0
+      ],
+      "empty_U_but_surviving_point": [
+        [
+          1,
+          0,
+          0,
+          63
+        ]
+      ],
+      "nonlocal_H_indices": [
+        5,
+        3
+      ],
+      "option_charge": [
+        20,
+        22
+      ],
+      "prefix_H_and_members": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "semantic_thresholds": [
+        16,
+        -4294967296
+      ],
+      "single_to_multi": [
+        {
+          "accepted": 1,
+          "charged": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "first_single": 1,
+          "layers": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "accepted": 2,
+          "charged": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "first_single": 0,
+          "layers": [
+            0,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "unrecoverable_without_parent": 2
+    },
+    "tests": {
+      "H_attempted": 30,
+      "H_received": 24,
+      "action_finish": 2,
+      "action_rescue": 2,
+      "action_retire": 3,
+      "earlier_delivery": 3,
+      "larger_first_group": 4,
+      "positive_owner_comparisons": 38,
+      "prune_H_prefix_increase": 2,
+      "prune_volume_prefix_increase": 1,
+      "records": 105,
+      "runs": 30,
+      "sibling_cuts": 36,
+      "sibling_prefix_pairs": 46,
+      "terminal_H_prefix_increase": 0,
+      "terminal_volume_prefix_increase": 0
+    }
+  },
+  "finite_obstructions": {
+    "boundary_case": 0,
+    "distinct_rivals": [
+      [
+        1,
+        [
+          1,
+          0
+        ],
+        -1
+      ],
+      [
+        2,
+        [
+          0,
+          1
+        ],
+        -1
+      ]
+    ],
+    "less_restrictive": [
+      [
+        1,
+        [
+          1
+        ],
+        -1
+      ],
+      [
+        2,
+        [
+          1
+        ],
+        -1
+      ]
+    ],
+    "mixed_rival": [
+      [
+        1,
+        [
+          1,
+          1
+        ],
+        -1
+      ]
+    ],
+    "mutations_rejected": 6
+  },
+  "grid_sweeps": [
+    {
+      "ambiguous": 194,
+      "both_blocked_to_live": 96,
+      "decision_cases": 455,
+      "finite_stops_tested": 65,
+      "legal_finite_stops": 15,
+      "no_safe_slab": 55,
+      "reach_cases": 32,
+      "single_to_multi": 48,
+      "sizes": [
+        4
+      ],
+      "strict_updates": 156,
+      "support_pairs": 81
+    },
+    {
+      "ambiguous": 1320,
+      "both_blocked_to_live": 990,
+      "decision_cases": 3165,
+      "finite_stops_tested": 211,
+      "legal_finite_stops": 31,
+      "no_safe_slab": 285,
+      "reach_cases": 64,
+      "single_to_multi": 250,
+      "sizes": [
+        5
+      ],
+      "strict_updates": 1380,
+      "support_pairs": 243
+    },
+    {
+      "ambiguous": 60,
+      "both_blocked_to_live": 4,
+      "decision_cases": 130,
+      "finite_beyond_permanent": 16,
+      "finite_stops_tested": 162,
+      "legal_finite_stops": 26,
+      "no_safe_slab": 46,
+      "reach_cases": 48,
+      "sizes": [
+        2,
+        2
+      ],
+      "strict_updates": 4,
+      "support_pairs": 81
+    },
+    {
+      "ambiguous": 1076,
+      "both_blocked_to_live": 240,
+      "decision_cases": 2660,
+      "finite_beyond_permanent": 156,
+      "finite_stops_tested": 1718,
+      "legal_finite_stops": 174,
+      "no_safe_slab": 1096,
+      "reach_cases": 192,
+      "sizes": [
+        2,
+        3
+      ],
+      "strict_updates": 270,
+      "support_pairs": 729
+    },
+    {
+      "ambiguous": 35112,
+      "both_blocked_to_live": 9228,
+      "decision_cases": 115026,
+      "finite_beyond_permanent": 4698,
+      "finite_stops_tested": 45086,
+      "legal_finite_stops": 4724,
+      "no_safe_slab": 66582,
+      "reach_cases": 1536,
+      "sizes": [
+        3,
+        3
+      ],
+      "strict_updates": 9456,
+      "support_pairs": 19683
+    },
+    {
+      "ambiguous": 5850,
+      "both_blocked_to_live": 288,
+      "decision_cases": 18915,
+      "finite_beyond_permanent": 3152,
+      "finite_stops_tested": 20061,
+      "legal_finite_stops": 3173,
+      "no_safe_slab": 12387,
+      "reach_cases": 1024,
+      "sizes": [
+        2,
+        2,
+        2
+      ],
+      "strict_updates": 288,
+      "support_pairs": 6561
+    }
+  ],
+  "mixtures": {
+    "checked_dual_certificates": 3004,
+    "genuinely_new_rejections": 104,
+    "missed_by_mixture": 49,
+    "points": 15319,
+    "strictly_better_than_single": 576,
+    "trials": 4268
+  },
+  "policy_counts": {
+    "H_attempted": 13470,
+    "H_received": 7260,
+    "action_finish": 10,
+    "action_rescue": 5,
+    "action_retire": 756,
+    "earlier_delivery": 1752,
+    "frozen_baselines": 328,
+    "larger_first_group": 4,
+    "positive_owner_comparisons": 15706,
+    "prune_H_prefix_increase": 2401,
+    "prune_volume_prefix_increase": 900,
+    "records": 39378,
+    "runs": 2553,
+    "sibling_cuts": 17751,
+    "sibling_prefix_pairs": 14498,
+    "terminal_H_prefix_increase": 0,
+    "terminal_volume_prefix_increase": 0
+  },
+  "randomized_forests": {
+    "H_attempted": 6777,
+    "H_received": 3081,
+    "action_finish": 2,
+    "action_rescue": 2,
+    "action_retire": 486,
+    "earlier_delivery": 586,
+    "frozen_baselines": 128,
+    "larger_first_group": 0,
+    "positive_owner_comparisons": 4976,
+    "prune_H_prefix_increase": 1225,
+    "prune_volume_prefix_increase": 489,
+    "records": 24028,
+    "runs": 1920,
+    "sibling_cuts": 10574,
+    "sibling_prefix_pairs": 8922,
+    "terminal_H_prefix_increase": 0,
+    "terminal_volume_prefix_increase": 0
+  },
+  "scope": "Synthetic integer tables and abstract pointwise support masks only.",
+  "signal_all_two_rival_statuses": {
+    "one_failed": 130,
+    "protected": 1090,
+    "tested": 6305,
+    "two_failed_strict": 576
+  },
+  "signal_dominant": {
+    "at_least_two_failed": 68,
+    "cost": [
+      0,
+      1,
+      1
+    ],
+    "runs": {
+      "H_attempted": 1407,
+      "H_received": 669,
+      "action_finish": 3,
+      "action_retire": 103,
+      "earlier_delivery": 430,
+      "frozen_baselines": 80,
+      "larger_first_group": 0,
+      "positive_owner_comparisons": 3528,
+      "prune_H_prefix_increase": 367,
+      "prune_volume_prefix_increase": 108,
+      "records": 4644,
+      "runs": 240,
+      "sibling_cuts": 2202,
+      "sibling_prefix_pairs": 1798,
+      "terminal_H_prefix_increase": 0,
+      "terminal_volume_prefix_increase": 0
+    },
+    "weak_counterexample": [
+      [
+        -4,
+        -4
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "signal_one_rival": {
+    "invariants": {
+      "earlier_in_BFS": 733,
+      "same_depth_and_first_size": 3582,
+      "saved_cuts": 296
+    },
+    "run_counts": {
+      "H_attempted": 5256,
+      "H_received": 3486,
+      "action_finish": 2,
+      "action_retire": 164,
+      "earlier_delivery": 733,
+      "frozen_baselines": 120,
+      "larger_first_group": 0,
+      "positive_owner_comparisons": 7164,
+      "prune_H_prefix_increase": 807,
+      "prune_volume_prefix_increase": 302,
+      "records": 10592,
+      "runs": 360,
+      "sibling_cuts": 4936,
+      "sibling_prefix_pairs": 3728,
+      "terminal_H_prefix_increase": 0,
+      "terminal_volume_prefix_increase": 0
+    }
+  },
+  "signal_separation": {
+    "counts": {
+      "H_attempted": 0,
+      "H_received": 0,
+      "action_finish": 1,
+      "action_rescue": 1,
+      "prune_H_prefix_increase": 0,
+      "prune_volume_prefix_increase": 0,
+      "records": 9,
+      "runs": 3,
+      "sibling_cuts": 3,
+      "sibling_prefix_pairs": 4,
+      "terminal_H_prefix_increase": 0,
+      "terminal_volume_prefix_increase": 0
+    },
+    "coverage": [
+      0,
+      2,
+      2
+    ],
+    "rows": [
+      [
+        -4,
+        2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "sources": {
+    "phase3d2/cells.py": "d00c1fd753f14e08dc47e8ea9cb9272c49d253dfcc3855a0af20863ea2cb73fa",
+    "phase3d2/experiment.py": "bd7501eb79e8f1958db8ecf15dd4376b78e34b3086d697f6077d0d480de4ddab",
+    "phase3e2/guard/check.py": "563dcb40286b7e6c4d37f287a05719fc179252aec5a8190f40296b63cc30c5dc",
+    "phase3e2/guard/review/__init__.py": "925ee80a37511603ca88f7f421010c9309672f4ec97c6df8abb3096ead7303e3",
+    "phase3e2/guard/review/abstract.py": "69bdcbd1090707655569fdc914d9b2edec641d069637bb7ec91c101e28c78d6b",
+    "phase3e2/guard/review/adversarial.py": "3bd1083b1043b5710299871b62b83c2ee8412ec2178bc6436b5aff9990dfd488",
+    "phase3e2/guard/review/finite.py": "24b4b7b974b6d9ed8447b5f4fbf2bb473ce716b18976e6d882dc5f0abe783116",
+    "phase3e2/guard/review/objections.py": "59c0b3c21cf251738005876d0cf18eda58d8d7c5b916c57b5794118ef19ad297",
+    "phase3e2/guard/review/run.py": "3896f5ff93a834f94e3a09e7028f2d48c7a800679b57adf9a72ae0b9df557f79",
+    "phase3e2/guard/review/signal.py": "73b684d11ec8674ffbb2c1d4a81fff7f67e65f6ab43b31df030c2b2e8582340f",
+    "phase3e2/guard/review/two_rivals.py": "07556386ac0f019b46147bf4bff97e52920937eaabc260059f1fd74ce27b8254",
+    "phase3e2/guard/solver.py": "dd4348d76e58da268922d3ec4d96c3f2bf4e8dac5676f80e774dd6126d9b80cb"
+  }
+}

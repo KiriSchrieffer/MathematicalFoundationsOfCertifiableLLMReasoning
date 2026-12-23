@@ -1,0 +1,165 @@
+{
+  "domain": 1073741824,
+  "strict": 1073423812,
+  "target_ties": 0,
+  "strict_wrong": 318012,
+  "variant": 3,
+  "graph": "F-binary32-rne-gradual-sum-left-mul-add-separate-crsqrt-crexp-last-max-strict",
+  "strict_only": true,
+  "exponent_slots": 1408631,
+  "mpfr_fallbacks": 3,
+  "timing": {
+    "validate_pack": 0.005917799993767403,
+    "front": 0.00021430000197142363,
+    "exponent": 0.012866699995356612,
+    "prepare": 0.019049499998800457,
+    "scan": 120.11075400000846,
+    "compact": 0.03629999999247957
+  },
+  "elapsed_s": 120.16610349999974,
+  "cohort": "five",
+  "seed": 1412,
+  "start": "2026-12-22T07:52:32.352968+00:00",
+  "shape": [
+    5,
+    64,
+    32
+  ],
+  "weight": "101e615e7fd61b302c5b2b8059185a934c5d44b8e1d3cab6481bb17408830397",
+  "failed": 318012,
+  "cpu_s": 117.171875,
+  "load_s": 0.008563399998820387,
+  "scan_call_s": 120.173054400002,
+  "failed_archive": {
+    "sha256": "3d439a678434eca1928b988a35e88beac1caf463932db544d71278002182a2b6",
+    "bytes": 400913,
+    "raw": "1c3d5b3daca2dc3aa69a83c100db65b633350df94cddc2cd54f59292184aa74a",
+    "shape": [
+      318012
+    ],
+    "dtype": "<u4"
+  },
+  "save_replay_s": 0.038640099999611266,
+  "archived": {
+    "domain": 1073741824,
+    "strict": 1073423812,
+    "failed": 318012,
+    "false_accept": 0
+  },
+  "groups": {
+    "coarse": {
+      "joint": {
+        "groups": 8380,
+        "certified": 1030921975,
+        "proved_groups": 7851,
+        "unproved": 42819849,
+        "unproved_strict": 42501837,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 249,
+        "mixed_strict": 42501837,
+        "all_failed_groups": 280,
+        "false_accept": 0
+      },
+      "separate": {
+        "groups": 8380,
+        "certified": 1030921975,
+        "proved_groups": 7851,
+        "unproved": 42819849,
+        "unproved_strict": 42501837,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 249,
+        "mixed_strict": 42501837,
+        "all_failed_groups": 280,
+        "false_accept": 0
+      },
+      "signal_failed": 0
+    },
+    "natural": {
+      "joint": {
+        "groups": 266176,
+        "certified": 1068999171,
+        "proved_groups": 264094,
+        "unproved": 4742653,
+        "unproved_strict": 4424641,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 475,
+        "mixed_strict": 4424641,
+        "all_failed_groups": 1607,
+        "false_accept": 0
+      },
+      "separate": {
+        "groups": 266176,
+        "certified": 1068999171,
+        "proved_groups": 264094,
+        "unproved": 4742653,
+        "unproved_strict": 4424641,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 475,
+        "mixed_strict": 4424641,
+        "all_failed_groups": 1607,
+        "false_accept": 0
+      },
+      "signal_failed": 0
+    },
+    "mechanism": {
+      "joint": {
+        "groups": 266176,
+        "certified": 1069769502,
+        "proved_groups": 263439,
+        "unproved": 3972322,
+        "unproved_strict": 3654310,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 1105,
+        "mixed_strict": 3654310,
+        "all_failed_groups": 1632,
+        "false_accept": 0
+      },
+      "separate": {
+        "groups": 266176,
+        "certified": 1069769502,
+        "proved_groups": 263439,
+        "unproved": 3972322,
+        "unproved_strict": 3654310,
+        "failed": 318012,
+        "unproved_all_strict_groups": 0,
+        "mixed_groups": 1105,
+        "mixed_strict": 3654310,
+        "all_failed_groups": 1632,
+        "false_accept": 0
+      },
+      "signal_failed": 0
+    }
+  },
+  "group_audit_s": 0.15884210000513121,
+  "group_archive": {
+    "sha256": "27e89e8f5719b9e2c874a84138c568fcac9ee77ebf2063514a1ce9c2613570dd",
+    "bytes": 57671,
+    "raw": "91b0c48f36e537652f582fc9427ce47919e5cb05931476efe9e5f523b77aeb88",
+    "shape": [
+      2,
+      64,
+      64,
+      5,
+      64
+    ],
+    "dtype": "<u4"
+  },
+  "independent": {
+    "front": 32768,
+    "id_probes": 262,
+    "logits": 16768,
+    "exp_checked": 1408631,
+    "mpfr_direct": 1400462,
+    "probe_digest": "22393d22bc71ddb67b5e7d0c0063edee9e548c26c71c785a4dacd59cc00efb0e",
+    "front_audit_s": 3.989177800001926,
+    "probe_s": 2.8468073999974877
+  },
+  "peak_bytes": 198815744,
+  "end": "2026-12-22T07:54:39.607567+00:00",
+  "job_s": 127.25473499999498
+}

@@ -1,0 +1,245 @@
+{
+  "artifacts": {
+    "fast/engine.py": "18fc82fc13517fc3bc1fbc0dd8e5f166d8b43e3710f6c5805665cadf460f373e",
+    "fast/box.py": "d02f939826179ec9d7e3884336f69be701c1ac5e7f0b5ff4b500eda15fb6d326",
+    "fast/packet.py": "2eee749ad7233c21ca6ec586cab82625890da0d36a22523112763e1dc60380d8",
+    "fast/propose.cpp": "1ec55a9ddb0e89f3516d66e34a4d56eaf487f3040e7d2826c0ef92483a636237",
+    "fast/local.hpp": "0cdcacbea3702ca4351274b2806a03fbb9c0a9034b4582a9519f143e672e5162",
+    "fast/gate.hpp": "f5ab2067a7bf2e3dbd5a23a63d473eec2b1e1e5402d732e825e579347ee55880",
+    "fast/columns.cpp": "9077b2fe545557e362a34b8dc5ae1a9b080bdcee09e6951cdad96543188a1d26",
+    "fast/columns.py": "eb0c4ca6008a0d8f1b19b4a89b35df8de70f550e19ce5ae8d221690c51684498",
+    "fast/standalone.py": "01bba52c9e5218e164c6b11a0aee4f0113f5e09b220af75be6b4ad399d5ef9b8",
+    "fast/ids.cpp": "169d358c12aa997b0cec31e5fb87f6ec4729897c786c0c22c0e8f4604afa6bd0",
+    "fast/interval.cpp": "6cddeb8173b4cd2b2eb34b503111f3a26d1639fcb8c24b001324b4d0b47df71c",
+    "verification/sparse.cpp": "89309cd9f08b5e924c9681d2cb28bfde92b45cbbe3b617da321dc31262bc35c6",
+    "verification/scale.cpp": "886042dfcb7d6e0733fac35ef0fdfa7d2e0da48837ccf432de39071a2b67f79e",
+    "verification/gate.hpp": "feaba724d787a991f8ca6ae58358f371a8caabf4668f4b920343620c345ce41a",
+    "scale/engine.py": "b2843626a2230d6310d6f7551f973383ec031a2201533905c40b3bc49357ded8",
+    "scale/scale.cpp": "16fb773ae49a08f5fae219240dbf0c6e1625b000692e7246ac16bf9499e9c6f4",
+    "accelerated.py": "1ca38b31df56d6987ec0e6e5cb5afbc4f04e38194a552e058701857210c17989",
+    "native.cpp": "9a92eedb5c64ff083cc57b893c2f77950ece0c2f3ef9673ea31e8a47eb8e2a17",
+    "numerics/terminal.py": "62431a696ce10d613b330e48884ed5729755dbad7841bdd168062b27def9ad01",
+    "pipeline.py": "4326aff94b19c136fa3593ed2642298ab47128c96f016897366442f95f52bcf0",
+    "../phase3c/arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "../phase3c/checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "../phase3d/compare.cpp": "ac5374fd0c0e35b0240a64d6c57b9433673588f8785ab9d91194c9a627c6eb48",
+    "../phase3d2/windows.cpp": "0de31cd7d2fbc6fb0f1d537b2a64995758fb087a735885c4e6e8d76df505c9d9",
+    "../phase3d2/rebuild.py": "6023a94ef41fd57aadb4f7f79c25ef6b023f58ad47eb9bdf12ff739cc2b8e3fe",
+    "../phase3d/coeff.py": "306aa7bd712e13b10485e39ade0fc5bb28a57002749d78f54c13621f57122006",
+    "verification/sparse_review/audit.py": "9155b0a663e4cfe74d4c9013caa6c908d7611cf2e9ba55779e1a393ec1229f44",
+    "verification/sparse_review/tap.cpp": "08f2c178b5d5743a4a9bf5fa2683a30b763c3641bce8217eabdaac298ac4d678",
+    "verification/sparse_review/gate_check.py": "749040f6e1b96038850fa0ae3ee86aa1578765d1e3e23e160c75fb3070875e65",
+    "verification/sparse_review/series.py": "20efd3c7ad47014b40fb201d7b5019cc7bf1efa460731a0a4d82fb29c6d61198",
+    "verification/sparse_review/wirecheck.py": "ba57cc638f12e6950263c52e998fa0630f6f88085dfb02ea9ab9015c289fced3",
+    "verification/sparse_review/columns_check.py": "03dab4c4f51bb36a788c4e6fc744c8bc626f93ebca8a380bcc958497a95614f5",
+    "verification/sparse_review/geometry.py": "a13c68321ee4021302b2ace77a53571f5ab67c800a4d03707438f178b4934d1e"
+  },
+  "checks": {
+    "standard": {
+      "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-mavx2",
+        "-mpopcnt",
+        "-mno-fma",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-mfpmath=sse",
+        "-shared",
+        "-static"
+      ],
+      "standalone": null,
+      "fma": false
+    },
+    "geometry": {
+      "queries": 306,
+      "slices": 6006,
+      "atoms": 142998,
+      "reverse": 74033,
+      "terminal": 63921,
+      "omitted": 5044,
+      "rectangles": 11471,
+      "omission_queries": 196,
+      "tag_queries": 12936,
+      "tag_accepted": 301,
+      "superset_accepted": 89,
+      "required_missing": 304,
+      "malformed": 1568,
+      "large_queries": 9,
+      "large_input_count": 51130368,
+      "large_tables_resized": 2,
+      "high_mutations": 18,
+      "digest": "101d4f99b5a8c21de1d34ef249925e05dd8045918341cd3c09f23953b84cc370"
+    },
+    "wire": {
+      "fixtures": 30,
+      "atoms": 8475,
+      "replaced_by_singletons": 6585,
+      "recursive_splits": 1021,
+      "proved": 3268,
+      "refuted": 3289,
+      "ties": 1918,
+      "wrong_verdict": 27,
+      "lost_rival": 27,
+      "omitted_cells": 3,
+      "claim_count": 3,
+      "raw_rejected": 5040,
+      "syntax_invalid": 6,
+      "scope_invalid": 8,
+      "duplicate": 1,
+      "digest": "1be4a049570fbb565fe1fc14caa4e7cfb8d00b5a3b6aa045564083e8b4027d29"
+    },
+    "series": {
+      "grid_entries": 4800,
+      "gaps": 326351,
+      "shortcuts": 208,
+      "clamped_low": 176587,
+      "clamped_high": 89,
+      "precision_levels": 54,
+      "invalid_scales": 4
+    },
+    "shared": {
+      "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-mavx2",
+        "-mpopcnt",
+        "-mno-fma",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-mfpmath=sse",
+        "-shared",
+        "-static",
+        "-DTRANSPOSE_V2"
+      ],
+      "standalone": null,
+      "fma": false
+    },
+    "wire_shared": {
+      "fixtures": 30,
+      "atoms": 8475,
+      "replaced_by_singletons": 6585,
+      "recursive_splits": 1021,
+      "proved": 3268,
+      "refuted": 3289,
+      "ties": 1918,
+      "wrong_verdict": 27,
+      "lost_rival": 27,
+      "omitted_cells": 3,
+      "claim_count": 3,
+      "raw_rejected": 5096,
+      "syntax_invalid": 6,
+      "scope_invalid": 8,
+      "duplicate": 1,
+      "digest": "bac6404ab623c8b9132cb692392b0b90ab5fe5293f2af5d6e5a8e95efe262f3d"
+    },
+    "columns": {
+      "checks": {
+        "packed": 6,
+        "individual_columns": 486,
+        "directions": 1648,
+        "strict_projection": 1501,
+        "carry": 739,
+        "min_gap_equalities": 239,
+        "max_gap_equalities": 70,
+        "nested_edges": 3936,
+        "scalar_fallback": 1
+      },
+      "loss": {
+        "pair": 2097150,
+        "column": -3,
+        "full_pair": 6291447,
+        "full_column": -12
+      },
+      "boundary": {
+        "column_code": 0,
+        "scalar_pair_signal": 0,
+        "scalar_pair_loss": 805306418,
+        "raw_signal": 2251799813685248
+      }
+    },
+    "gated": {
+      "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-mavx2",
+        "-mpopcnt",
+        "-mno-fma",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-mfpmath=sse",
+        "-shared",
+        "-static",
+        "-DTRANSPOSE_V2",
+        "-DTOP_GATE"
+      ],
+      "standalone": null,
+      "fma": false
+    },
+    "gate": {
+      "ternary": {
+        "queries": 49152,
+        "roots": 98304,
+        "approved_roots": 1362,
+        "conservative_roots": 0,
+        "input_multiplicity": 442368,
+        "identical_rows": 203092
+      },
+      "samples": {
+        "queries": 289,
+        "roots": 1309,
+        "approved_roots": 22,
+        "conservative_roots": 3,
+        "input_multiplicity": 102326979,
+        "identical_rows": 43800,
+        "v64_cases": 18
+      },
+      "packets": {
+        "redundant_terminal_accepted": 6,
+        "invalid_reverse_rejected": 6,
+        "identical_whole_packets": 6,
+        "packet_atoms": 1695,
+        "bytes": 5774
+      },
+      "boundary": {
+        "domain": 83521,
+        "terminal_count": 4913,
+        "bad_positions": 3
+      }
+    },
+    "standalone": {
+      "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-mavx2",
+        "-mpopcnt",
+        "-mno-fma",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-mfpmath=sse",
+        "-shared",
+        "-static",
+        "-DTRANSPOSE_V2",
+        "-DTOP_GATE"
+      ],
+      "standalone": "8a4b088eec1c3fb16ce8f6e6b3b7040b1a01915943e6614cf5f30b798479284c",
+      "fma": false
+    },
+    "standalone_rows": {
+      "weights": 7936,
+      "queries": 48
+    }
+  }
+}

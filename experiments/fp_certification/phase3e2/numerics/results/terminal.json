@@ -1,0 +1,2971 @@
+{
+  "sources": {
+    "terminal_audit.py": "d495cd5b81de2c3f52cfb563e3a2fd524aa9eae0c84c1dbf9f51e25682223489",
+    "arithmetic.py": "b21e95c2d7422498a024b6d6e5f3e465cbd41492e93bbf1a5a8f05f341da6757",
+    "preflight.py": "6f855e418151a5b37732659eab5b2679f2099d7208e1231a67fa52e1284684d5",
+    "checker.py": "aa48ff955784975b8bd89a2c9bd3c931e2016d2c911f618e2268504c0f0efdf5",
+    "small.py": "699d5540984dc800af55e6859571f1c3b6a1d3878e30d0aeb7994dc96d7bc9ac",
+    "terminal.py": "62431a696ce10d613b330e48884ed5729755dbad7841bdd168062b27def9ad01",
+    "test_terminal.py": "a7be72e77b81bf607d95c32e97a67222958cff471d6477d236a0d946a7d45c83"
+  },
+  "small_domain": {
+    "models": 6,
+    "words": 488,
+    "cells": 6310,
+    "varying_peak": 3608,
+    "resolved_varying": 833,
+    "singletons": 488,
+    "positive": 1825,
+    "visits": 39070,
+    "lost": 903,
+    "unknown": 3582
+  },
+  "midpoints": 106128,
+  "models": [
+    {
+      "name": "old-official-123",
+      "weight": "9dd708a112d3d80b3d1b5205fa328c2eaff387f9d75b89c742aad7fbefb0c482",
+      "choices": "50e8d7895b7ab402891b89ba554ccfade65dac6153cfaf185616fe7a5461a913",
+      "classes": 64,
+      "dim": 32,
+      "k": 4,
+      "counts": {
+        "cells": 30,
+        "varying_peak": 10,
+        "direct": 20,
+        "direct_varying": 0,
+        "visits": 100,
+        "singletons": 20,
+        "unique": 80
+      },
+      "records": [
+        {
+          "axes": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -5
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -5
+        },
+        {
+          "axes": [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              17
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              23
+            ],
+            [
+              2,
+              23
+            ],
+            [
+              2,
+              23
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              23
+            ],
+            [
+              23
+            ],
+            [
+              23
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              31
+            ],
+            [
+              2,
+              31
+            ],
+            [
+              2,
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              38
+            ],
+            [
+              2,
+              38
+            ],
+            [
+              2,
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              47
+            ],
+            [
+              2,
+              47
+            ],
+            [
+              2,
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              52
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              59
+            ],
+            [
+              2,
+              59
+            ],
+            [
+              2,
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2,
+              63
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        }
+      ]
+    },
+    {
+      "name": "old-official-17194",
+      "weight": "4cf9a5f212147d50318a357382c62bfea6d7d41933ea152602c94af3bbaa35f0",
+      "choices": "d77ebdd9ecafc8f75f29008be73c416911ca09c8e8fab821a9158088e4ee78e5",
+      "classes": 64,
+      "dim": 32,
+      "k": 4,
+      "counts": {
+        "cells": 30,
+        "varying_peak": 10,
+        "direct": 20,
+        "direct_varying": 0,
+        "visits": 100,
+        "singletons": 20,
+        "unique": 80
+      },
+      "records": [
+        {
+          "axes": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              23
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              23
+            ],
+            [
+              23
+            ],
+            [
+              23
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              31
+            ],
+            [
+              0,
+              31
+            ],
+            [
+              0,
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              47
+            ],
+            [
+              0,
+              47
+            ],
+            [
+              0,
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              52
+            ],
+            [
+              0,
+              52
+            ],
+            [
+              0,
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              59
+            ],
+            [
+              0,
+              59
+            ],
+            [
+              0,
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              0,
+              63
+            ],
+            [
+              0,
+              63
+            ],
+            [
+              0,
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        }
+      ]
+    },
+    {
+      "name": "old-official-1951",
+      "weight": "9073762f357ee9a99e132e22fb3c9b707332b437eee9d83a1ff67e76584fdfb4",
+      "choices": "8ff49f4c1fe2f997a01f5ce012becbe3362f12c7a335c8e11a56f3a2f1fccd17",
+      "classes": 64,
+      "dim": 32,
+      "k": 4,
+      "counts": {
+        "cells": 30,
+        "varying_peak": 10,
+        "direct": 20,
+        "direct_varying": 0,
+        "visits": 100,
+        "singletons": 20,
+        "unique": 80
+      },
+      "records": [
+        {
+          "axes": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -5
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -5
+        },
+        {
+          "axes": [
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": -10
+        },
+        {
+          "axes": [
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              17
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              22
+            ],
+            [
+              22
+            ],
+            [
+              22
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": -23
+        },
+        {
+          "axes": [
+            [
+              1,
+              31
+            ],
+            [
+              1,
+              31
+            ],
+            [
+              1,
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              38
+            ],
+            [
+              1,
+              38
+            ],
+            [
+              1,
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              47
+            ],
+            [
+              1,
+              47
+            ],
+            [
+              1,
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              52
+            ],
+            [
+              1,
+              52
+            ],
+            [
+              1,
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              59
+            ],
+            [
+              1,
+              59
+            ],
+            [
+              1,
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              63
+            ],
+            [
+              1,
+              63
+            ],
+            [
+              1,
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": 0
+        }
+      ]
+    },
+    {
+      "name": "untrained-synthetic",
+      "weight": "9278db6d75e45b4c24dfd6603b89ba6d2497807c925700cf5249082c0cb0e356",
+      "choices": "91aabf535e7c731136909c47aad73f315656d9875512553adc44c0d9bb3e91dd",
+      "classes": 64,
+      "dim": 32,
+      "k": 5,
+      "counts": {
+        "cells": 30,
+        "varying_peak": 9,
+        "direct": 20,
+        "direct_varying": 0,
+        "visits": 180,
+        "singletons": 20,
+        "unique": 160
+      },
+      "records": [
+        {
+          "axes": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -3
+        },
+        {
+          "axes": [
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "rivals": [
+            2,
+            4
+          ],
+          "varies": false,
+          "result": -3
+        },
+        {
+          "axes": [
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": -8
+        },
+        {
+          "axes": [
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              8
+            ]
+          ],
+          "rivals": [
+            7,
+            9
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              4,
+              11
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": -17
+        },
+        {
+          "axes": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              17
+            ]
+          ],
+          "rivals": [
+            16,
+            18
+          ],
+          "varies": false,
+          "result": -17
+        },
+        {
+          "axes": [
+            [
+              11,
+              16
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": -23
+        },
+        {
+          "axes": [
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              23
+            ]
+          ],
+          "rivals": [
+            22,
+            24
+          ],
+          "varies": false,
+          "result": -23
+        },
+        {
+          "axes": [
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              15
+            ],
+            [
+              15
+            ],
+            [
+              15
+            ],
+            [
+              15
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              26
+            ],
+            [
+              26
+            ],
+            [
+              26
+            ],
+            [
+              26
+            ],
+            [
+              31
+            ]
+          ],
+          "rivals": [
+            30,
+            32
+          ],
+          "varies": false,
+          "result": -31
+        },
+        {
+          "axes": [
+            [
+              5,
+              34
+            ],
+            [
+              5,
+              34
+            ],
+            [
+              5,
+              34
+            ],
+            [
+              5,
+              34
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": -38
+        },
+        {
+          "axes": [
+            [
+              34
+            ],
+            [
+              34
+            ],
+            [
+              34
+            ],
+            [
+              34
+            ],
+            [
+              38
+            ]
+          ],
+          "rivals": [
+            37,
+            39
+          ],
+          "varies": false,
+          "result": -38
+        },
+        {
+          "axes": [
+            [
+              36,
+              40
+            ],
+            [
+              36,
+              40
+            ],
+            [
+              36,
+              40
+            ],
+            [
+              36,
+              40
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              36
+            ],
+            [
+              36
+            ],
+            [
+              36
+            ],
+            [
+              36
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              40
+            ],
+            [
+              40
+            ],
+            [
+              40
+            ],
+            [
+              40
+            ],
+            [
+              47
+            ]
+          ],
+          "rivals": [
+            46,
+            48
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              16,
+              32
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              32
+            ],
+            [
+              32
+            ],
+            [
+              32
+            ],
+            [
+              32
+            ],
+            [
+              52
+            ]
+          ],
+          "rivals": [
+            51,
+            53
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              27
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": 0
+        },
+        {
+          "axes": [
+            [
+              27
+            ],
+            [
+              27
+            ],
+            [
+              27
+            ],
+            [
+              27
+            ],
+            [
+              59
+            ]
+          ],
+          "rivals": [
+            58,
+            60
+          ],
+          "varies": false,
+          "result": -59
+        },
+        {
+          "axes": [
+            [
+              51,
+              52
+            ],
+            [
+              51,
+              52
+            ],
+            [
+              51,
+              52
+            ],
+            [
+              51,
+              52
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": true,
+          "result": null
+        },
+        {
+          "axes": [
+            [
+              51
+            ],
+            [
+              51
+            ],
+            [
+              51
+            ],
+            [
+              51
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": -63
+        },
+        {
+          "axes": [
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              52
+            ],
+            [
+              63
+            ]
+          ],
+          "rivals": [
+            0,
+            62
+          ],
+          "varies": false,
+          "result": -63
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cells": 120,
+    "varying_peak": 39,
+    "direct": 80,
+    "direct_varying": 0,
+    "visits": 480,
+    "singletons": 80,
+    "unique": 400
+  }
+}
