@@ -2,7 +2,7 @@
 
 **How many correct predictions must a proof miss if it accepts or rejects whole groups of inputs?**
 
-[Gross et al. (NeurIPS 2024)](https://proceedings.nips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html) derived accuracy lower bounds for small transformers trained to predict the largest symbol in a sequence (Max-of-$K$). I studied the limits of one way to group those sequences. Each model has one layer and one attention head. A prediction counts as correct only if the maximum symbol strictly outscores every rival under a fixed sequence of FP32 operations.
+[Gross et al. (NeurIPS 2024)](https://proceedings.nips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html) derived accuracy lower bounds for small transformers trained to predict the largest symbol in a sequence (Max-of-K). I studied the limits of one way to group those sequences. Each model has one layer and one attention head. A prediction counts as correct only if the maximum symbol strictly outscores every rival under a fixed sequence of FP32 operations.
 
 Suppose the model gets $(1,2,3,3,3)$ right but fails on $(1,1,3,3,3)$ and $(2,2,3,3,3)$. Group inputs by whichever smaller prefix symbol comes last in a chosen order. Whichever of 1 and 2 comes last, the correct prediction shares a group with a failure. I proved [exactly when every order forces such a collision](experiments/fp_certification/phase3f2/PROOF.en.md#union-criterion-for-individual-coverage).
 

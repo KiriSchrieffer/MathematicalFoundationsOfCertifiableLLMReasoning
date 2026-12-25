@@ -8,25 +8,25 @@
 
 ## Which predictions can share a proof?
 
-A one-layer, one-head transformer of width 32 reads a word of length $K$ over $\{0,\ldots,63\}$. At the final position it scores all 64 possible answers. The task is to output the largest symbol $m$. A **strict win** means the score of $m$ exceeds each rival's score. Ties at the top involving $m$ count as failures. The [ordered FP32 graph](../PROOFS.md) fixes the learned binary32 weights, rounds products and sums separately to nearest with ties to even, sums in index order, retains subnormals and requires correctly rounded division, square root and exponential. There is no fused multiply-add. Scores must come from this finite computation with a positive attention denominator.
+A one-layer, one-head transformer of width 32 reads a word of length $K$ over $\lbrace 0,\ldots,63\rbrace$. At the final position it scores all 64 possible answers. The task is to output the largest symbol $m$. A **strict win** means the score of $m$ exceeds each rival's score. Ties at the top involving $m$ count as failures. The [ordered FP32 graph](../PROOFS.md) fixes the learned binary32 weights, rounds products and sums separately to nearest with ties to even, sums in index order, retains subnormals and requires correctly rounded division, square root and exponential. There is no fused multiply-add. Scores must come from this finite computation with a positive attention denominator.
 
 A block $r=(q,m,n)$ fixes the last symbol, the maximum, and the number of positions below the maximum among the first $K-1$ positions. The **support** $S$ is the set of distinct smaller symbols in that prefix. Choose one total order of the $m$ smaller symbols for the block. The group of a word is the rank of the last element of $S$ in that order. Accept or reject each entire rank. A block with $n=0$ is a singleton, handled separately.
 
-A budget $b$ permits at most $b$ switches between adjacent accept/reject decisions in rank order. The first decision is free. Full budget allows every boundary, at most $m-1$ switches when $n>0$. Orders can differ across blocks and budgets. For $n>0$ and $D=\binom{K-1}{n}$, the block has $Dm^n$ words. Rank $i$ contains $D(i^n-(i-1)^n)$ words, by subtracting the words using only the first $i-1$ symbols from those using the first $i$.
+A budget $b$ permits at most $b$ switches between adjacent accept/reject decisions in rank order. The first decision is free. Full budget allows every boundary, at most $m-1$ switches when $n\gt 0$. Orders can differ across blocks and budgets. For $n\gt 0$ and $D=\binom{K-1}{n}$, the block has $Dm^n$ words. Rank $i$ contains $D(i^n-(i-1)^n)$ words, by subtracting the words using only the first $i-1$ symbols from those using the first $i$.
 
 ### A hypothetical collision
 
-Suppose $(1,2,3,3,3)$ is correct but $(1,1,3,3,3)$ and $(2,2,3,3,3)$ fail. All three are in block $(3,3,2)$ and have supports $\{1,2\}$, $\{1\}$ and $\{2\}$. If 1 comes last among these two symbols, the first word shares a group with the second. If 2 comes last, it shares a group with the third. No safe rank can cover the first word.
+Suppose $(1,2,3,3,3)$ is correct but $(1,1,3,3,3)$ and $(2,2,3,3,3)$ fail. All three are in block $(3,3,2)$ and have supports $\lbrace 1,2\rbrace$, $\lbrace 1\rbrace$ and $\lbrace 2\rbrace$. If 1 comes last among these two symbols, the first word shares a group with the second. If 2 comes last, it shares a group with the third. No safe rank can cover the first word.
 
 ### Union criterion
 
 Let $\mathcal H$ be the family of supports of failing words in the **same block**. One failure suffices to include a support. For a correct word with nonempty support $S$, a collision with a failure occurs under every order if and only if
 
 $$
-S=\bigcup_{E\in\mathcal H,\,E\subseteq S} E .
+S=\bigcup_{E\in\mathcal H, E\subseteq S} E .
 $$
 
-**Proof.** Suppose equality holds. In any order, the last element of $S$ belongs to some failing subset $E$ of $S$. That element is last in $E$ as well. Conversely, if equality fails, choose $a$ outside the union but in $S$. Put $S\setminus\{a\}$ first, then $a$, then the other symbols. A failure sharing the rank of $a$ would have support contained in $S$ and containing $a$. Our choice excluded every such support.
+**Proof.** Suppose equality holds. In any order, the last element of $S$ belongs to some failing subset $E$ of $S$. That element is last in $E$ as well. Conversely, if equality fails, choose $a$ outside the union but in $S$. Put $S\setminus\lbrace a\rbrace$ first, then $a$, then the other symbols. A failure sharing the rank of $a$ would have support contained in $S$ and containing $a$. Our choice excluded every such support.
 
 Hence at full budget or with at least two switches, exact labels permit individual coverage precisely when equality fails. Selecting that single safe rank costs at most two switches. One switch instead requires a safe prefix or suffix containing the word, and zero switches require the entire block to be safe. This statement concerns one word. It permits a different order for the next word. See the [earlier isolated-symbol argument](../phase3e2/distribution/review/README.md).
 
@@ -104,7 +104,7 @@ A single failing word makes the corresponding support forbidden. Removing a poss
 | Stage | Length 4 | Length 5 |
 |---|---:|---:|
 | Singleton blocks, all resolved | 199,680 | 66,560 |
-| Blocks with $n>0$ | 405,216 | 201,600 |
+| Blocks with $n\gt 0$ | 405,216 | 201,600 |
 | Resolved by position bounds | 405,150 | 201,410 |
 | Blocks requiring optimization | 66 | 190 |
 | Words checked by summing directional tables | 123,522 | 5,979,958 |
@@ -135,12 +135,12 @@ For length-five model 62004 the initial width is 157,216 and the true room for i
 
 ### Why two wide intervals have opposite explanations
 
-Consider a block with $n>0$ and just one possible failing support, of size $j$, with no confirmed failure. The optimistic endpoint accepts the entire block. If that support is forbidden, the [single-edge case](GEOMETRY.md) gives the loss
+Consider a block with $n\gt 0$ and just one possible failing support, of size $j$, with no confirmed failure. The optimistic endpoint accepts the entire block. If that support is forbidden, the [single-edge case](GEOMETRY.md) gives the loss
 
 $$
 \Delta_b=D\begin{cases}
 m^n & b=0,\\
-\min\{m^n-(m-1)^n,j^n\} & b=1,\\
+\min\lbrace m^n-(m-1)^n,j^n\rbrace & b=1,\\
 j^n-(j-1)^n & b\ge 2.
 \end{cases}
 $$

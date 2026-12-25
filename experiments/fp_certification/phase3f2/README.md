@@ -15,14 +15,14 @@ This project builds on [Gross et al., *Compact Proofs of Model Performance via M
 
 ## A correct prediction that no order can isolate
 
-Suppose a model predicts the maximum strictly correctly for $(1,2,3,3,3)$ and fails for $(1,1,3,3,3)$ and $(2,2,3,3,3)$. This is a hypothetical example. All three words end in 3, have maximum 3, and have two entries below 3 among their first four positions. They therefore belong to the same **block**.
+Suppose the maximum symbol strictly outscores its rivals on $(1,2,3,3,3)$ but fails to do so on $(1,1,3,3,3)$ and $(2,2,3,3,3)$. This is a hypothetical example. All three words end in 3, have maximum 3, and have two entries below 3 among their first four positions. They therefore belong to the same **block**.
 
-For each word, collect the distinct symbols below the maximum in its prefix. These **supports** are $\{1,2\}$, $\{1\}$ and $\{2\}$. Order the smaller symbols once for the whole block. Group words by the last member of their support in this order. If 1 comes after 2, the correct word shares a group with the second word. If 2 comes after 1, it shares a group with the third. Either way, accepting its whole group would certify a failure.
+For each word, collect the distinct symbols below the maximum in its prefix. These **supports** are $\lbrace 1,2\rbrace$, $\lbrace 1\rbrace$ and $\lbrace 2\rbrace$. Order the smaller symbols once for the whole block. Group words by the last member of their support in this order. If 1 comes after 2, the correct word shares a group with the second word. If 2 comes after 1, it shares a group with the third. Either way, accepting its whole group would certify a failure.
 
 **Union criterion.** Fix a block. Let $\mathcal F$ consist of supports realized by at least one failure in that block. For a correct word with nonempty support $S$, every order forces a collision with a failure exactly when
 
 $$
-S=\bigcup_{\substack{E\in\mathcal F\\ E\subseteq S}} E .
+S=\bigcup_{E\in\mathcal F, E\subseteq S} E .
 $$
 
 **Proof.** If equality holds, the last member of $S$ belongs to a failing subset of $S$. It is last in that subset too. Conversely, if equality fails, choose an element of $S$ absent from every such subset. Put all other members of $S$ first, then this element, then all outside symbols. A failure in its group would have support contained in $S$ and contain the chosen element, a contradiction.

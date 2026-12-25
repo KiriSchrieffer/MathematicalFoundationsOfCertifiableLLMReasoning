@@ -8,31 +8,31 @@ This note gives the arguments behind the [FC2.1 verifier](rankcheck/api.py) at t
 
 ## 1. The task, an obstruction and its converse
 
-A word $x$ of length $K$ over a vocabulary of size $V$ belongs to $\mathcal D=\{0,\ldots,V-1\}^K$. The model has one transformer layer with one attention head. At the last position it computes one score (logit) per symbol. Its target is $m=\max_i x_i$. The prediction is **strictly correct** if $\widehat y_m(x)>\widehat y_j(x)$ for every $j\ne m$. A tie for first place counts as a failure. Write $P$ for the set of strictly correct inputs under the fixed floating-point evaluation in Section 2.
+A word $x$ of length $K$ over a vocabulary of size $V$ belongs to $\mathcal D=\lbrace 0,\ldots,V-1\rbrace^K$. The model has one transformer layer with one attention head. At the last position it computes one score (logit) per symbol. Its target is $m=\max_i x_i$. The prediction is **strictly correct** if $\widehat y_m(x)\gt \widehat y_j(x)$ for every $j\ne m$. A tie for first place counts as a failure. Write $P$ for the set of strictly correct inputs under the fixed floating-point evaluation in Section 2.
 
-Partition the words into blocks, called *roots* in the code. The key $r=(q,m,n)$ records the last symbol $q$, maximum $m$ and number $n$ of positions **among the first $K-1$** whose symbol is below $m$. For a word in this block let its *support* $S$ be the set of distinct smaller symbols in that prefix. Choose one total order on $\{0,\ldots,m-1\}$ for the block. For nonempty $S$, group all words by the rank of the last member of $S$ in that order. Accept or reject the entire rank. Only groups consisting entirely of strictly correct words may be accepted. An empty $S$ has its own singleton block.
+Partition the words into blocks, called *roots* in the code. The key $r=(q,m,n)$ records the last symbol $q$, maximum $m$ and number $n$ of positions **among the first $K-1$** whose symbol is below $m$. For a word in this block let its *support* $S$ be the set of distinct smaller symbols in that prefix. Choose one total order on $\lbrace 0,\ldots,m-1\rbrace$ for the block. For nonempty $S$, group all words by the rank of the last member of $S$ in that order. Accept or reject the entire rank. Only groups consisting entirely of strictly correct words may be accepted. An empty $S$ has its own singleton block.
 
 ### A hypothetical example
 
-Suppose the model is strictly correct on $(1,2,3,3,3)$ and fails on both $(1,1,3,3,3)$ and $(2,2,3,3,3)$. All three have key $(3,3,2)$. Their supports are $\{1,2\}$, $\{1\}$ and $\{2\}$. If 1 comes last among 1 and 2, the first word shares a rank with the second. Otherwise it shares a rank with the third. Even an exact table of predictions cannot make that rank safe.
+Suppose the model is strictly correct on $(1,2,3,3,3)$ and fails on both $(1,1,3,3,3)$ and $(2,2,3,3,3)$. All three have key $(3,3,2)$. Their supports are $\lbrace 1,2\rbrace$, $\lbrace 1\rbrace$ and $\lbrace 2\rbrace$. If 1 comes last among 1 and 2, the first word shares a rank with the second. Otherwise it shares a rank with the third. Even an exact table of predictions cannot make that rank safe.
 
 ### Union criterion for individual coverage
 
 Fix a block and let $F$ be the set of supports of **all** failing words in that block. One failing word suffices to put a support in $F$, even if other words with that support are correct. For a correct word with nonempty support $S$, every order places it in a group with a failure **if and only if**
 
 $$
-S=\bigcup_{E\in F,\,E\subseteq S} E .
+S=\bigcup_{E\in F, E\subseteq S} E .
 $$
 
 **Proof.** Under equality, take any order and let $a$ be the last member of $S$. Some failing support $E\subseteq S$ contains $a$. Thus $a$ is also last in $E$ and the two words share a rank.
 
-If equality fails, choose $a\in S$ outside the union. Place $S\setminus\{a\}$ first, then $a$, then all symbols outside $S$. Every word in the rank of $a$ has support contained in $S$ and containing $a$. No such support belongs to $F$. Hence this whole rank is safe. $\square$
+If equality fails, choose $a\in S$ outside the union. Place $S\setminus\lbrace a\rbrace$ first, then $a$, then all symbols outside $S$. Every word in the rank of $a$ has support contained in $S$ and containing $a$. No such support belongs to $F$. Hence this whole rank is safe. $\square$
 
 The collision statement allows **all** total orders. For the converse to yield actual coverage we also need permission to accept a safe rank by itself, which costs at most two switches, and an exact correctness test. The criterion therefore describes individual reachability at full budget. Smaller budgets, a restricted list of orders or a conservative numerical test can prevent acceptance. One order need not realize the union of all individually reachable inputs. See the [distribution argument](../phase3f1/MEASURES.md).
 
 ### Counting words and charging switches
 
-The admissible keys satisfy $0\le q\le m<V$ and $0\le n\le K-1-\mathbf{1}_{q<m}$, with $n=0$ if $m=0$. When $q<m$ the prefix must contain $m$. For $n>0$ choose the $n$ low positions in $D_r=\binom{K-1}{n}$ ways, then fill them with any smaller symbols, allowing repetitions. The block contains $D_r m^n$ words. For $n=0$ it contains one. Rank $i$ has weight
+The admissible keys satisfy $0\le q\le m\lt V$ and $0\le n\le K-1-\mathbf{1}_{q\lt m}$, with $n=0$ if $m=0$. When $q\lt m$ the prefix must contain $m$. For $n\gt 0$ choose the $n$ low positions in $D_r=\binom{K-1}{n}$ ways, then fill them with any smaller symbols, allowing repetitions. The block contains $D_r m^n$ words. For $n=0$ it contains one. Rank $i$ has weight
 
 $$
 w_i=D_r\bigl(i^n-(i-1)^n\bigr),\qquad 1\le i\le m ,
@@ -40,7 +40,7 @@ $$
 
 by subtracting the count using the first $i-1$ symbols from that using the first $i$. The weights increase strictly for $n\ge2$ and are equal for $n=1$.
 
-An acceptance vector $z\in\{0,1\}^m$ costs $\sum_{i=1}^{m-1}|z_{i+1}-z_i|$ cuts. There is no charge for its first bit, for the choice of order, or for the singleton case. A budget $b$ is an upper bound on this cost. Full budget permits every vector ($b\ge m-1$ for $n>0$). At each budget the order may change, independently in every block. Write $C_r(b)$ for the largest count of words an admissible policy can accept with exact labels. Coverage divides the accepted count by the domain size. Strict accuracy instead counts all members of $P$ in the numerator.
+An acceptance vector $z\in\lbrace 0,1\rbrace^m$ costs $\sum_{i=1}^{m-1}|z_{i+1}-z_i|$ cuts. There is no charge for its first bit, for the choice of order, or for the singleton case. A budget $b$ is an upper bound on this cost. Full budget permits every vector ($b\ge m-1$ for $n\gt 0$). At each budget the order may change, independently in every block. Write $C_r(b)$ for the largest count of words an admissible policy can accept with exact labels. Coverage divides the accepted count by the domain size. Strict accuracy instead counts all members of $P$ in the numerator.
 
 ## 2. What the arithmetic proves
 
@@ -56,7 +56,7 @@ $$
 \qquad Q=2^{44}.
 $$
 
-Here $M(x)$ is the actual maximum attention score, $c$ bounds it by taking the largest score over allowed prefix symbols and the fixed final symbol, and $\widehat D$ is the rounded sum of shifted exponentials. The peak contributes one, so $\widehat D>0$. The derivation bounds rounding along the value and residual paths, rounds the signal downward and the error allowance upward, and encloses the scaled attention factors outward. Multiplication by the common positive factor preserves the sign. Replacing $M(x)$ by $c$ **inside** the network would change the computation. For the reverse direction swap readout columns before rounding. Negating a lower bound would give an upper bound.
+Here $M(x)$ is the actual maximum attention score, $c$ bounds it by taking the largest score over allowed prefix symbols and the fixed final symbol, and $\widehat D$ is the rounded sum of shifted exponentials. The peak contributes one, so $\widehat D\gt 0$. The derivation bounds rounding along the value and residual paths, rounds the signal downward and the error allowance upward, and encloses the scaled attention factors outward. Multiplication by the common positive factor preserves the sign. Replacing $M(x)$ by $c$ **inside** the network would change the computation. For the reverse direction swap readout columns before rounding. Negating a lower bound would give an upper bound.
 
 Define $S^-$ by requiring the forward sum for $m$ against **every** rival to be at least 16. Let $N$ contain words with **some** reverse sum at least 16. Thus
 
@@ -81,7 +81,7 @@ $$
 
 **Step 1. Check positive ranks and negative witnesses.** The [reader](rankcheck/bounds.py) requires each root exactly once, in order. It checks weight binding, peaks, permutations, masks, counts and budget breakpoints. The [batch kernel](rankcheck/panel.cpp) reconstructs the integer costs. Each claimed positive rank must pass the forward test for every placement, repetition and rival. Each negative obligation needs one strict defeat. A pure witness uses just one distinct low symbol. A mixed witness allows only the specified pair and forces the endpoint without a pure reverse witness to occur. An all-low-positions copy of that endpoint alone would contradict the pure check, so both symbols occur. A whole-block witness can have any support. Unused witnesses and safe ranks may be omitted, which can widen the interval.
 
-To see how the kernel checks a rank, fix a rival and use the all-$m$ prefix as the baseline. Let $x_i$ be the best increment at prefix position $i$ among allowed low symbols and $y_i$ the increment for the symbol that must occur. For $n\ge1$ let $t$ be the value at position $n$ when the $x_i$ are sorted in descending order. The greatest increment for exactly $n$ low positions with this occurrence is
+To see how the kernel checks a rank, fix a rival and use a prefix consisting entirely of $m$ as the baseline. Let $x_i$ be the best increment at prefix position $i$ among allowed low symbols and $y_i$ the increment for the symbol that must occur. For $n\ge1$ let $t$ be the value at position $n$ when the $x_i$ are sorted in descending order. The greatest increment for exactly $n$ low positions with this occurrence is
 
 $$
 nt+\sum_i (x_i-t)_+ + \max_i\bigl(y_i-\max(x_i,t)\bigr).
@@ -101,7 +101,7 @@ $$
 
 These distinct positions form the ones of a mask $u$. Every feasible $z$ satisfies $z\preceq u$, so maximizing under that relaxed condition gives $U_r(b)$. A verified whole-block failure forces $U_r(0)=0$, since zero cuts allow only constant vectors. For $n=1$ all ranks have the same weight and one cut separates all safe labels from the rest after reordering. For $n=0$ use the singleton's positive and negative flags directly.
 
-**Step 4. Verify every budget.** The producer optimizes position by position. The [checker](rankcheck/logic.py) uses runs of rejected ranks. Write the zero positions of a mask as $d_1<\cdots<d_t$. The suffix constraints require ordered rejected positions at least this far right. Group consecutive obligations into runs. A run at either end costs one cut and an interior run two. The all-zero vector costs zero. For example, an interior run covering obligations $i+1,\ldots,j$ has least loss
+**Step 4. Verify every budget.** The producer optimizes position by position. The [checker](rankcheck/logic.py) uses runs of rejected ranks. Write the zero positions of a mask as $d_1\lt\cdots\lt d_t$. The suffix constraints require ordered rejected positions at least this far right. Group consecutive obligations into runs. A run at either end costs one cut and an interior run two. The all-zero vector costs zero. For example, an interior run covering obligations $i+1,\ldots,j$ has least loss
 
 $$
 D_r\bigl(d_j^n-(d_j-j+i)^n\bigr).
@@ -145,8 +145,8 @@ The information model fixes the initial two-sided S1 evidence. Every unresolved 
 
 Suppose the submitted list leaves families $\mathcal K_{\star},\mathcal J_{\star}$ with common value vector $v$. To prove `min`, the checker can verify the following counterfactuals without reading any other true labels.
 
-* For a newly proved failing support $t$, find some budget $b$ with $V_b(\mathcal J_{\star}\setminus\{t\})>v_b$. For every compatible true completion, deleting $t$ leaves a subset of this obstacle family, so the optimum increases. Without a nonpositive witness one could make every member of $t$ positive. At least one such witness is necessary even if many failures exist.
-* For a newly proved safe support $t$, find some $b$ with $V_b(\mathcal K_{\star}\cup\{t\})<v_b$. Turning any unobserved member into a failure gives a superset of this obstacle family, so the optimum decreases. Every initially unresolved member of $t$ must be checked.
+* For a newly proved failing support $t$, find some budget $b$ with $V_b(\mathcal J_{\star}\setminus\lbrace t\rbrace)\gt v_b$. For every compatible true completion, deleting $t$ leaves a subset of this obstacle family, so the optimum increases. Without a nonpositive witness one could make every member of $t$ positive. At least one such witness is necessary even if many failures exist.
+* For a newly proved safe support $t$, find some $b$ with $V_b(\mathcal K_{\star}\cup\lbrace t\rbrace)\lt v_b$. Turning any unobserved member into a failure gives a superset of this obstacle family, so the optimum decreases. Every initially unresolved member of $t$ must be checked.
 
 Supports have disjoint members. If each claimed support satisfies its inequality and the list uses just one negative record or all required positive records respectively, these lower bounds add up to the submitted cost. Failure to find such an inequality gives no proof that a shorter list exists.
 
@@ -176,11 +176,11 @@ The closure's nonempty generators that cannot be written as unions of other memb
 
 ## 7. From residual blocks to a model
 
-Why do roots with matching base bounds need no further point records, even for other distributions? For $n\ge2$ and $m>1$, full-budget equality in Step 4 accepts every label outside $B_0$ at the bounding positions. Each such label can have at most its compatible members of $B_0$ before it. Equality in the sum of positions forces every label to have **all** those compatible predecessors.
+Why do roots with matching base bounds need no further point records, even for other distributions? For $n\ge2$ and $m\gt 1$, full-budget equality in Step 4 accepts every label outside $B_0$ at the bounding positions. Each such label can have at most its compatible members of $B_0$ before it. Equality in the sum of positions forces every label to have **all** those compatible predecessors.
 
 If another order allowed by the outer evidence could accept a word missed by this policy, its last symbol would change from some rejected $t\in B_0$ to an accepted $a\notin B_0$. Initially $a$ precedes $t$, so they must be incompatible. In the new order $t$ precedes $a$, making the mixed failure end in the purportedly safe rank of $a$. This contradiction shows that every feasible set under the outer evidence lies inside the verified positive set. Its own policy therefore works under the inner evidence at its original budget, for any input masses.
 
-For $n=1$ the inner set of safe labels is contained in the outer one, so equality of counts forces equality of the sets. For $m=1,n>0$ a whole-block failure rules out the only rank even without a separate pure flag. For $n=0$ the single word is decided. Thus only residual blocks need supplemental records. If every block's curve is required and cross-block inference is excluded, their minimum counts add. Different starting thresholds or additional inference rules can change the minimum.
+For $n=1$ the inner set of safe labels is contained in the outer one, so equality of counts forces equality of the sets. For $m=1,n\gt 0$ a whole-block failure rules out the only rank even without a separate pure flag. For $n=0$ the single word is decided. Thus only residual blocks need supplemental records. If every block's curve is required and cross-block inference is excluded, their minimum counts add. Different starting thresholds or additional inference rules can change the minimum.
 
 ## Check one archived proof
 

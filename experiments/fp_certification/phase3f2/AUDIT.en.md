@@ -10,7 +10,7 @@ This is the retrospective FC2.1 audit at `0f49314910b49ec66613df6f8909b7c10b4966
 
 Each model has one transformer layer, one attention head and width 32. From a sequence of $K$ symbols drawn from $0,\ldots,V-1$, the final position predicts the largest symbol $m$. A word is **strictly correct** if the output score for $m$ exceeds every rival score under the prescribed binary32 evaluation. A tie for first is nonpositive.
 
-A block (called a *root* in the files) fixes the final symbol $q$, the maximum $m$ and the number $n$ of prefix positions below $m$. A word's *support* is the set of distinct lower symbols in its prefix. For $n>0$, order the $m$ possible lower symbols and group words by the last-ranked member of their support. Each rank is accepted or rejected as a whole. For $n=0$ the block is a singleton. Each switch between adjacent rank decisions costs one cut. An order can be chosen separately for each block and budget. Full budget permits every switch, up to $m-1$ when $n>0$.
+A block (called a *root* in the files) fixes the final symbol $q$, the maximum $m$ and the number $n$ of prefix positions below $m$. A word's *support* is the set of distinct lower symbols in its prefix. For $n\gt 0$, order the $m$ possible lower symbols and group words by the last-ranked member of their support. Each rank is accepted or rejected as a whole. For $n=0$ the block is a singleton. Each switch between adjacent rank decisions costs one cut. An order can be chosen separately for each block and budget. Full budget permits every switch, up to $m-1$ when $n\gt 0$.
 
 For block $r$ at budget $b$, $L_r(b)$ is a verified feasible count, $C_r(b)$ is the maximum count under exact correctness labels and $U_r(b)$ is an upper bound from verified counterexamples. For every vector of block budgets, the [bound proved for the base certificate](PROOF.en.md) gives
 
@@ -38,7 +38,7 @@ The checker reports $H$ as `simultaneous_gap`. Replacing $U_r$ by $C_r$ gives `a
 
 A block remains open if its lower and upper counts differ at any budget. For each model the width below is $100H/V^K$ in percentage points (pp). The threshold column counts models whose initial width was at most 0.01 pp.
 
-| Length, vocabulary | Models | Open blocks with $n>0$ | Open singletons | Within 0.01 pp | Mean width (pp) | Maximum (pp) |
+| Length, vocabulary | Models | Open blocks with $n\gt 0$ | Open singletons | Within 0.01 pp | Mean width (pp) | Maximum (pp) |
 |---|---:|---:|---:|---:|---:|---:|
 | 4, 64 | 96 | 66 | 0 | 92/96 | 0.001288 | 0.043023 |
 | 5, 64 | 32 | 190 | 0 | 30/32 | 0.001146 | 0.014642 |

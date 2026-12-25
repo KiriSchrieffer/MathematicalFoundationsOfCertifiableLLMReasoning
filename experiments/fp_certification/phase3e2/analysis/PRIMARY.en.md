@@ -8,7 +8,7 @@ The [protocol](../configs/PROSPECTIVE.md) and [local lock](../configs/PROSPECTIV
 
 ## The experiment
 
-The starting point is the Max-of-$K$ task studied by [Gross et al. (NeurIPS 2024)](https://proceedings.nips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html). Here the question is how the proof's choice of groups affects what it can certify under a fixed floating-point evaluation.
+The starting point is the Max-of-K task studied by [Gross et al. (NeurIPS 2024)](https://proceedings.nips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html). Here the question is how the proof's choice of groups affects what it can certify under a fixed floating-point evaluation.
 
 Each width-32 transformer has one attention layer and one head. The final position queries all positions. Its attention output is added to its input representation, then a linear map gives one score per symbol. The model has no biases, normalization or feed-forward block. Each model took 3,000 AdamW updates using batches of 128 sequences sampled with replacement. Training and test streams were separate. The same training procedure was adapted to each input length $K$ and vocabulary size $V$.
 
@@ -18,9 +18,9 @@ The certificate concerns the seven learned matrices evaluated under [graph F](..
 
 ### One order per block
 
-For example, suppose the model is correct on $(1,2,3,3,3)$ but fails on $(1,1,3,3,3)$ and $(2,2,3,3,3)$. All three have final symbol 3, maximum 3 and two smaller prefix entries. Their sets of distinct smaller symbols are $\{1,2\}$, $\{1\}$ and $\{2\}$. Whichever of 1 and 2 comes last in the order, the correct input shares that last symbol with a failure. This is a hypothetical example.
+For example, suppose the model is correct on $(1,2,3,3,3)$ but fails on $(1,1,3,3,3)$ and $(2,2,3,3,3)$. All three have final symbol 3, maximum 3 and two smaller prefix entries. Their sets of distinct smaller symbols are $\lbrace 1,2\rbrace$, $\lbrace 1\rbrace$ and $\lbrace 2\rbrace$. Whichever of 1 and 2 comes last in the order, the correct input shares that last symbol with a failure. This is a hypothetical example.
 
-In general, a block (called a *root* in the data) fixes the last symbol $q$, maximum $m$ and number $n$ of prefix entries below $m$. For $n>0$, order the symbols $0,\ldots,m-1$ and group by the last-ranked member of the set of smaller prefix symbols. Ranks start at one. Group $r$ has size
+In general, a block (called a *root* in the data) fixes the last symbol $q$, maximum $m$ and number $n$ of prefix entries below $m$. For $n\gt 0$, order the symbols $0,\ldots,m-1$ and group by the last-ranked member of the set of smaller prefix symbols. Ranks start at one. Group $r$ has size
 
 $$
 w_r=\binom{K-1}{n}\bigl(r^n-(r-1)^n\bigr).
@@ -42,7 +42,7 @@ Choose the largest verified count **within each block**, breaking ties in the or
 
 ## Three prespecified tests
 
-The model is the statistical unit. Each shape $K$–$V$ is analyzed separately. Inputs, groups, rivals and repeated timings from one model do not supply independent replicates. The protocol required complete data, a 95% interval entirely on the favorable side of the threshold, and a one-sided exact sign test with Holm-adjusted $p\le 0.05$ across the three tests.
+The model is the statistical unit. Each combination of length $K$ and vocabulary size $V$ is analyzed separately. Inputs, groups, rivals and repeated timings from one model do not supply independent replicates. The protocol required complete data, a 95% interval entirely on the favorable side of the threshold, and a one-sided exact sign test with Holm-adjusted $p\le 0.05$ across the three tests.
 
 | Endpoint and threshold | Estimate | 95% model interval | Strictly favorable | Adjusted $p$ |
 |---|---:|---:|---:|---:|
@@ -74,7 +74,7 @@ All 208 models gained and 168 reached 0.1 pp. These are descriptive counts. The 
 | 20–64 | 15.453 | 1.610 | 8.375 | 826,066.5 |
 | 10–128 | 39.563 | 7.776 | 23.349 | 4,040,081 |
 
-The review reconstructed 14,336 query rows. Of 3,399,248 blocks with $n>0$, 3,363,374 attained the full-budget C1 bound and retained the other checked orders' certified sets there. Count equality at one or two cuts can still lose inputs. The long domains have combinatorial coverage lower bounds and independent dynamic-programming checks. Across all five cohorts, 53,248 uniform and 1,716 targeted checks followed sealing. The targeted checks are stress tests. None of these samples establishes exact accuracy on a long domain.
+The review reconstructed 14,336 query rows. Of 3,399,248 blocks with $n\gt 0$, 3,363,374 attained the full-budget C1 bound and retained the other checked orders' certified sets there. Count equality at one or two cuts can still lose inputs. The long domains have combinatorial coverage lower bounds and independent dynamic-programming checks. Across all five cohorts, 53,248 uniform and 1,716 targeted checks followed sealing. The targeted checks are stress tests. None of these samples establishes exact accuracy on a long domain.
 
 ### Reading the length-five gap
 
@@ -126,7 +126,7 @@ The older signal-H tree missed 69 strict wins at length four. Its frontier refin
 
 The last row was paid during initial sealing and excluded from the paired call. Local checks share a native loop with generation. The [timing receipts](../results/confirm_v1/timing/) record the stages. The certificate contains no subsequent F0 labels. The roughly 125-fold reciprocal ratio at length five is descriptive, based on one pair per model on this machine.
 
-The build scenario adds measured compilation times of 2.032 s for the proof and 2.138 s for the scan. The [timing review](review_timing/README.md) checked all 320 pairs, reconstructed non-strict IDs from binary proofs, and replicated the three statistical tests. If only the proof incurs compilation, the simulated median first-use ratio at length four is 1.332765 (slower on every model), falling to 0.820124 over two uses (faster on every model). At length five the first-use ratio is 0.023919. With build cost $B$ and precompiled proof and scan times $P<S$, the proof costs less over $h$ identical calls if $h>B/(S-P)$. These scenarios use arithmetic on recorded times.
+The build scenario adds measured compilation times of 2.032 s for the proof and 2.138 s for the scan. The [timing review](review_timing/README.md) checked all 320 pairs, reconstructed non-strict IDs from binary proofs, and replicated the three statistical tests. If only the proof incurs compilation, the simulated median first-use ratio at length four is 1.332765 (slower on every model), falling to 0.820124 over two uses (faster on every model). At length five the first-use ratio is 0.023919. With build cost $B$ and precompiled proof and scan times $P\lt S$, the proof costs less over $h$ identical calls if $h\gt B/(S-P)$. These scenarios use arithmetic on recorded times.
 
 A [separate memory probe](resources/summary.json) on one model of each short shape measured proof and scan peaks of 92.33 and 61.04 MiB at length four, 105.29 and 201.96 MiB at length five. These include interpreter and libraries. The five main cohort maxima, in coverage-table order, were about 1,002, 258, 126, 187 and 573 MiB, below the 4 GiB limit. Evidence for a general memory saving is insufficient.
 
